@@ -1,1 +1,15 @@
-
+{
+  "name": "Investment Command Center",
+  "short_name": "Portfolio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3310/3310624.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
