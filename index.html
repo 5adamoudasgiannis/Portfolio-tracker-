@@ -1,1 +1,242 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0F19" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Portfolio Command Center</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <h1 id="page-title">ΧΑΡΤΟΦΥΛΑΚΙΟ</h1>
+      <span id="sync-badge" class="sync-badge">Sync...</span>
+    </div>
+    <div class="quick-search-wrap">
+      <input type="text" id="global-ticker-search" placeholder="Γρήγορος έλεγχος ticker (π.χ. ETN)..." autocomplete="off" />
+    </div>
+  </header>
 
+  <main class="app-main">
+    <!-- ΣΕΛΙΔΑ 1: ΧΑΡΤΟΦΥΛΑΚΙΟ -->
+    <section id="view-portfolio" class="tab-view active">
+      <div id="alert-banner" class="alert-banner hidden"></div>
+
+      <div class="hero-card">
+        <div class="hero-label">Συνολική Αξία Χαρτοφυλακίου</div>
+        <div id="hero-total-value" class="hero-value">€0.00</div>
+        <div id="hero-gain" class="hero-gain positive">+0.00% (+€0.00)</div>
+        <div id="hero-benchmark" class="hero-benchmark">vs S&amp;P 500: +0.0%</div>
+
+        <div class="period-pills" id="period-pills">
+          <button data-period="1M">1Μ</button>
+          <button data-period="3M">3Μ</button>
+          <button data-period="YTD" class="active">YTD</button>
+          <button data-period="1Y">1Ε</button>
+          <button data-period="ALL">Σύνολο</button>
+        </div>
+      </div>
+
+      <div class="metrics-grid-2x2">
+        <div class="mini-card">
+          <span class="mini-label">Portfolio Beta</span>
+          <strong id="metric-beta" class="mini-val">0.00</strong>
+        </div>
+        <div class="mini-card">
+          <span class="mini-label">Μεταβλητότητα</span>
+          <strong id="metric-vol" class="mini-val">0.0%</strong>
+        </div>
+        <div class="mini-card">
+          <span class="mini-label">MVP Περιόδου</span>
+          <strong id="metric-mvp" class="mini-val green">—</strong>
+        </div>
+        <div class="mini-card">
+          <span class="mini-label">Laggard Περιόδου</span>
+          <strong id="metric-laggard" class="mini-val red">—</strong>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2>Οι Θέσεις μου</h2>
+        <span id="positions-count" class="muted-text">5 θέσεις</span>
+      </div>
+      <div id="positions-list" class="stack-list"></div>
+
+      <button id="btn-open-dca" class="primary-glow-btn">Smart DCA (Νέα Κατάθεση)</button>
+    </section>
+
+    <!-- ΣΕΛΙΔΑ 2: WATCHLISTS & RADAR -->
+    <section id="view-watchlists" class="tab-view">
+      <div class="filter-pills" id="watchlist-filters">
+        <button data-cat="core" class="active">Core <span id="cnt-core">0</span></button>
+        <button data-cat="growth">Growth <span id="cnt-growth">0</span></button>
+        <button data-cat="radar">Radar <span id="cnt-radar">0</span></button>
+      </div>
+      <div id="watchlist-cards" class="stack-list"></div>
+    </section>
+
+    <!-- ΣΕΛΙΔΑ 3: QUICK SCREENER -->
+    <section id="view-screener" class="tab-view">
+      <div class="screener-bar">
+        <input type="text" id="screener-input" placeholder="Ticker (π.χ. ETN, ABBN.SW, JNJ)" autocomplete="off" />
+        <button id="btn-run-screener" class="btn-blue">Ανάλυση</button>
+      </div>
+      <div id="recent-chips" class="chips-row"></div>
+
+      <div id="screener-loading" class="loading-box hidden">
+        Ανάλυση θεμελιωδών &amp; High Thinking συλλογισμός...
+      </div>
+
+      <div id="screener-results" class="hidden">
+        <div id="screener-verdict" class="verdict-banner"></div>
+
+        <div class="ai-box">
+          <div class="ai-box-title">✦ Gemini AI (High Thinking)</div>
+          <p id="screener-ai-text"></p>
+        </div>
+
+        <div class="section-header">
+          <h2>Οι 15 Δείκτες (Επεξεργάσιμοι)</h2>
+          <button id="btn-recalc-screener" class="btn-sm">Επανυπολογισμός</button>
+        </div>
+        <div id="screener-metrics-grid" class="screener-blocks"></div>
+
+        <div class="screener-actions">
+          <button class="btn-save-wl" data-target="core">+ Core</button>
+          <button class="btn-save-wl" data-target="growth">+ Growth</button>
+          <button class="btn-save-wl" data-target="radar">+ Radar</button>
+          <button id="btn-open-compare" class="btn-outline">Σύγκριση 1v1</button>
+        </div>
+
+        <div id="compare-box" class="ai-box hidden">
+          <div class="compare-header">
+            <span>Σύγκριση με:</span>
+            <select id="compare-select"></select>
+            <button id="btn-run-compare" class="btn-sm btn-blue">Σύγκρινε</button>
+          </div>
+          <p id="compare-result-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ΣΕΛΙΔΑ 4: ΡΥΘΜΙΣΕΙΣ & ΔΕΔΟΜΕΝΑ -->
+    <section id="view-settings" class="tab-view">
+      <div class="card-panel">
+        <div class="panel-head">
+          <h3>Επεξεργασία Θέσεων</h3>
+          <span id="target-sum-badge" class="badge-green">Σύνολο: 100%</span>
+        </div>
+        <div id="settings-positions-list"></div>
+        <button id="btn-add-position" class="btn-outline full-w">+ Προσθήκη Θέσης</button>
+      </div>
+
+      <div class="card-panel">
+        <h3>Κεφάλαιο &amp; Ισοτιμίες FX</h3>
+        <div class="form-row">
+          <label>Καθαρό Επενδυμένο (€):</label>
+          <input type="number" id="input-net-invested" step="0.01" />
+        </div>
+        <div id="fx-rates-display" class="fx-grid"></div>
+      </div>
+
+      <div class="card-panel">
+        <h3>Κλειδιά API &amp; Cloud Sync (Τοπικά)</h3>
+        <div class="form-col">
+          <label>Gemini API Key (Google AI Studio)</label>
+          <input type="password" id="input-gemini-key" placeholder="AIzaSy..." />
+        </div>
+        <div class="form-col">
+          <label>GitHub Fine-Grained Token (Προαιρετικό για auto-sync)</label>
+          <input type="password" id="input-gh-token" placeholder="github_pat_..." />
+        </div>
+        <div class="form-col">
+          <label>Private Repo (user/repo)</label>
+          <input type="text" id="input-gh-repo" placeholder="5adamoudasgiannis/portfolio-tracker" />
+        </div>
+        <button id="btn-save-settings" class="btn-blue full-w">Αποθήκευση &amp; Συγχρονισμός</button>
+      </div>
+
+      <div class="card-panel">
+        <h3>Backup Δεδομένων</h3>
+        <div class="btn-row">
+          <button id="btn-export-json" class="btn-outline">Export JSON</button>
+          <label class="btn-outline file-label">
+            Import JSON
+            <input type="file" id="input-import-json" accept=".json" hidden />
+          </label>
+        </div>
+        <button id="btn-clear-cache" class="btn-ghost full-w">Καθαρισμός Cache Screener</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: SMART DCA -->
+  <div id="modal-dca" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-head">
+        <h3>Smart DCA Κατανομή</h3>
+        <button class="modal-close" data-close="modal-dca">✕</button>
+      </div>
+      <div class="form-col">
+        <label>Ποσό Νέας Κατάθεσης (€)</label>
+        <input type="number" id="dca-amount" value="100" step="10" />
+      </div>
+      <div id="dca-breakdown" class="dca-list"></div>
+      <div class="fx-exposure-wrap">
+        <div class="mini-label">Συναλλαγματική Έκθεση Χαρτοφυλακίου</div>
+        <div id="fx-exposure-bar" class="fx-bar-text"></div>
+      </div>
+      <button id="btn-apply-dca" class="btn-blue full-w">Καταχώριση Κατάθεσης στο Κεφάλαιο</button>
+    </div>
+  </div>
+
+  <!-- MODAL: ΕΠΕΞΕΡΓΑΣΙΑ WATCHLIST -->
+  <div id="modal-wl-edit" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-head">
+        <h3 id="wl-edit-title">Επεξεργασία</h3>
+        <button class="modal-close" data-close="modal-wl-edit">✕</button>
+      </div>
+      <input type="hidden" id="wl-edit-ticker" />
+      <div class="form-col">
+        <label>Target Price (από Excel — στο νόμισμα μετοχής)</label>
+        <input type="number" id="wl-edit-target" step="0.01" />
+      </div>
+      <div class="form-col">
+        <label>Επενδυτική Θέση / Trigger (2 γραμμές)</label>
+        <textarea id="wl-edit-notes" rows="3"></textarea>
+      </div>
+      <button id="btn-save-wl-edit" class="btn-blue full-w">Αποθήκευση</button>
+    </div>
+  </div>
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-tab="view-portfolio" data-title="ΧΑΡΤΟΦΥΛΑΚΙΟ">
+      <span class="nav-icon">◫</span>
+      <span>Χαρτοφυλάκιο</span>
+    </button>
+    <button class="nav-item" data-tab="view-watchlists" data-title="WATCHLISTS & RADAR">
+      <span class="nav-icon">◈</span>
+      <span>Watchlists</span>
+    </button>
+    <button class="nav-item" data-tab="view-screener" data-title="QUICK SCREENER">
+      <span class="nav-icon">⌕</span>
+      <span>Screener</span>
+    </button>
+    <button class="nav-item" data-tab="view-settings" data-title="ΡΥΘΜΙΣΕΙΣ">
+      <span class="nav-icon">⚙</span>
+      <span>Ρυθμίσεις</span>
+    </button>
+  </nav>
+
+  <script src="screener.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
