@@ -83,7 +83,7 @@ async function callGeminiEndpoint(prompt, apiKey) {
 }
 
 async function analyzeTickerWithGemini(ticker, apiKey) {
-  const cacheKey = `scr_cache_${ticker}`;
+  const cacheKey = `scr_cache_v2_${ticker}`;
   const cached = localStorage.getItem(cacheKey);
   if (cached) {
     const parsed = JSON.parse(cached);
@@ -91,7 +91,7 @@ async function analyzeTickerWithGemini(ticker, apiKey) {
   }
 
   const prompt = `Δώσε τα πιο πρόσφατα γνωστά TTM χρηματοοικονομικά στοιχεία για την εισηγμένη εταιρεία "${ticker}".
-Επίστρεψε ΑΠΟΚΛΕΙΣΤΙΚΑ ένα JSON block σε μορφή \`\`\`json ... \`\`\` με ακριβώς αυτά τα κλειδιά (αριθμοί μόνο, χωρίς σύμβολα):
+Επίστρεψε ΑΠΟΚΛΕΙΣΤΙΚΑ ένα JSON block σε μορφή \`\`\`json ... \`\`\` με ακριβώς αυτά τα κλειδιά (αριθμοί μόνο, χωρίς σύμβολα — τα ocf, capex, fcf υποχρεωτικά σε ΕΚΑΤΟΜΜΥΡΙΑ / Millions, π.χ. 61000 για 61B):
 {
   "name": "Πλήρες όνομα εταιρείας",
   "currency": "USD ή EUR ή GBP ή CHF",
@@ -121,6 +121,12 @@ async function analyzeTickerWithGemini(ticker, apiKey) {
   if (!jsonStr) throw new Error("Δεν βρέθηκαν δομημένα οικονομικά στοιχεία. Δοκίμασε με το ticker (π.χ. NVDA).");
 
   const data = JSON.parse(jsonStr);
+  ["ocf", "capex", "fcf"].forEach(k => {
+    if (typeof data[k] === "number" && Math.abs(data[k]) >= 1000000) {
+      data[k] = Math.round((data[k] / 1000000) * 100) / 100;
+    }
+  });
+
   localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), data }));
   return data;
 }
