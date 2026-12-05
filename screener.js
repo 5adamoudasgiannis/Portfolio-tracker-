@@ -61,8 +61,8 @@ function evaluateScreenerVerdict(m) {
   return { color: "red", title: "Κόκκινο — Εκτός Κριτηρίων", reason: "Δεν καλύπτει τα όρια αποτίμησης, κερδοφορίας ή ισολογισμού." };
 }
 
-async function callGeminiEndpoint(prompt, apiKey, budget) {
-  const url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
+async function callGeminiEndpoint(prompt, apiKey) {
+  const url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent";
   const res = await fetch(url, {
     method: "POST",
     headers: {
@@ -71,10 +71,7 @@ async function callGeminiEndpoint(prompt, apiKey, budget) {
     },
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }],
-      generationConfig: {
-        thinkingConfig: { thinkingBudget: budget }
-      }
+      tools: [{ google_search: {} }]
     })
   });
 
@@ -118,7 +115,7 @@ async function analyzeTickerWithGemini(ticker, apiKey) {
   "aiComment": "Αυστηρή, αντικειμενική επενδυτική κριτική 4-5 προτάσεων στα Ελληνικά. Εστίασε στη μετατροπή κερδών σε FCF, την πειθαρχία CapEx, το χρέος και τυχόν αντιφάσεις."
 }`;
 
-  const rawText = await callGeminiEndpoint(prompt, apiKey, 2048);
+  const rawText = await callGeminiEndpoint(prompt, apiKey);
   const fenced = rawText.match(/```json\s*([\s\S]*?)```/);
   const fallback = rawText.match(/\{[\s\S]*\}/);
   const jsonStr = fenced ? fenced[1] : (fallback ? fallback[0] : null);
@@ -133,5 +130,5 @@ async function compareStocksWithGemini(tickerA, metricsA, tickerB, apiKey) {
   const prompt = `Σύγκρινε 1-προς-1 την εταιρεία ${tickerA} (δεδομένα: ${JSON.stringify(metricsA)}) με την ${tickerB}.
 Γράψε 4 σύντομες, περιεκτικές προτάσεις στα Ελληνικά συγκρίνοντας ROIC, FCF conversion (CapEx/OCF), ισολογισμό και αποτίμηση, καταλήγοντας ποια υπερτερεί ποιοτικά.`;
 
-  return await callGeminiEndpoint(prompt, apiKey, 1024);
+  return await callGeminiEndpoint(prompt, apiKey);
 }
