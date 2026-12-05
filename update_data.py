@@ -18,8 +18,10 @@ FUND_KEYS = [
 
 
 def to_yf_symbol(ticker: str) -> str:
+    # Μετατροπή μόνο αμερικανικών share classes (.A, .B, .C -> -A, -B, -C),
+    # ώστε να μην αλλοιώνονται χρηματιστήρια 1 γράμματος όπως το Λονδίνο (RR.L)
     parts = ticker.split(".")
-    if len(parts) == 2 and len(parts[1]) == 1:
+    if len(parts) == 2 and parts[1] in ("A", "B", "C"):
         return f"{parts[0]}-{parts[1]}"
     return ticker
 
