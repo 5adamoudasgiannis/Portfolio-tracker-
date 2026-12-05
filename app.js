@@ -139,9 +139,28 @@ function renderPortfolio() {
     weightedVol += w * item.info.volatility;
   });
 
-    const banner = document.getElementById("alert-banner");
+   const banner = document.getElementById("alert-banner");
   if (alerts.length > 0) {
     banner.textContent = "⚡ " + alerts.join(" • ");
+    banner.style.cursor = "pointer";
+    banner.onclick = () => {
+      const urgent = enriched.find(i => (i.info.earnings_days !== null && i.info.earnings_days <= 7) || Math.abs(i.info.day_chg) >= 4);
+      if (urgent) jumpToScreener(urgent.ticker);
+    };
+    banner.classList.remove("hidden");
+  } else if (enriched.length > 0) {
+    const withNews = [...enriched]
+      .filter(i => i.info.alert_news && i.info.alert_news.trim() !== "")
+      .sort((a, b) => Math.abs(b.info.day_chg) - Math.abs(a.info.day_chg));
+
+    const lead = withNews[0] || [...enriched].sort((a, b) => Math.abs(b.info.day_chg) - Math.abs(a.info.day_chg))[0];
+    const chgStr = `${lead.info.day_chg >= 0 ? "+" : ""}${lead.info.day_chg}%`;
+
+    banner.textContent = lead.info.alert_news
+      ? `📰 ${lead.ticker} (${chgStr}): ${lead.info.alert_news}`
+      : `📈 Κίνηση ημέρας: ${lead.ticker} (${chgStr})`;
+    banner.style.cursor = "pointer";
+    banner.onclick = () => jumpToScreener(lead.ticker);
     banner.classList.remove("hidden");
   } else {
     banner.classList.add("hidden");
@@ -152,13 +171,19 @@ function renderPortfolio() {
   const netGainPct = effectiveCost > 0 ? (netGainEur / effectiveCost) * 100 : 0;
 
   let displayPct = netGainPct;
+  let displayGainEur = netGainEur;
   if (currentPeriod !== "ALL") {
-    displayPct = enriched.reduce((acc, i) => acc + (totalEur > 0 ? (i.valEur / totalEur) * i.periodRet : 0), 0);
+    const startTotalEur = enriched.reduce((acc, i) => {
+      const factor = 1 + (i.periodRet / 100);
+      return acc + (factor > 0.01 ? i.valEur / factor : i.valEur);
+    }, 0);
+    displayGainEur = totalEur - startTotalEur;
+    displayPct = startTotalEur > 0 ? (displayGainEur / startTotalEur) * 100 : 0;
   }
 
   document.getElementById("hero-total-value").textContent = `€${totalEur.toLocaleString("el-GR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   const gainEl = document.getElementById("hero-gain");
-  gainEl.textContent = `${displayPct >= 0 ? "+" : ""}${displayPct.toFixed(2)}% (${netGainEur >= 0 ? "+" : ""}€${netGainEur.toFixed(2)})`;
+  gainEl.textContent = `${displayPct >= 0 ? "+" : ""}${displayPct.toFixed(2)}% (${displayGainEur >= 0 ? "+" : ""}€${displayGainEur.toFixed(2)})`;
   gainEl.className = `hero-gain ${displayPct >= 0 ? "positive" : "negative"}`;
   document.getElementById("hero-benchmark").textContent = `vs S&P 500 (${currentPeriod}): ${spPeriodRet >= 0 ? "+" : ""}${spPeriodRet.toFixed(1)}%`;
 
