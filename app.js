@@ -139,7 +139,7 @@ function renderPortfolio() {
     weightedVol += w * item.info.volatility;
   });
 
-  const banner = document.getElementById("alert-banner");
+    const banner = document.getElementById("alert-banner");
   if (alerts.length > 0) {
     banner.textContent = "⚡ " + alerts.join(" • ");
     banner.classList.remove("hidden");
