@@ -1,5 +1,5 @@
 {
-  "updated_at": "05/12 15:27 UTC",
+  "updated_at": "05/12 16:24 UTC",
   "fx": {
     "EUR": 1.0,
     "USD": 1.08131,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 23.1,
+        "forwardPe": 23.2,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -85,7 +85,7 @@
         "netDebtEbitda": -2.14,
         "currentRatio": null,
         "interestCov": 19.1,
-        "dilution": 0.03,
+        "dilution": -1.34,
         "forwardPe": 25.5,
         "psgRatio": null,
         "cashRunway": null
@@ -132,8 +132,8 @@
         "netDebtEbitda": -0.39,
         "currentRatio": 2.79,
         "interestCov": 51.0,
-        "dilution": 1.35,
-        "forwardPe": 18.7,
+        "dilution": 1.8,
+        "forwardPe": 18.5,
         "psgRatio": 0.49,
         "cashRunway": null
       },
@@ -176,7 +176,7 @@
         "netDebtEbitda": 1.02,
         "currentRatio": 1.02,
         "interestCov": 25.9,
-        "dilution": 0.82,
+        "dilution": 0.04,
         "forwardPe": 23.2,
         "psgRatio": 1.07,
         "cashRunway": null
@@ -220,7 +220,7 @@
         "netDebtEbitda": 6.43,
         "currentRatio": 0.53,
         "interestCov": 1.8,
-        "dilution": 1.32,
+        "dilution": 0.71,
         "forwardPe": 20.0,
         "psgRatio": 0.59,
         "cashRunway": null
@@ -256,17 +256,17 @@
       },
       "fundamentals": {
         "revGrowth": 65.47,
-        "grossMargin": 71.07,
-        "opMargin": 60.38,
-        "roic": 42.19,
+        "grossMargin": 74.67,
+        "opMargin": 65.21,
+        "roic": 63.23,
         "ocf": 134360.0,
         "capex": 7354.0,
         "fcf": 127006.0,
         "capexOcfRatio": 5.5,
-        "netDebtEbitda": -0.17,
+        "netDebtEbitda": -0.1,
         "currentRatio": 4.59,
-        "interestCov": 503.4,
-        "dilution": -1.21,
+        "interestCov": 426.7,
+        "dilution": -0.82,
         "forwardPe": 8.4,
         "psgRatio": 0.14,
         "cashRunway": null
@@ -276,16 +276,7 @@
         "financial_currency": "USD",
         "rev_growth_basis": "annual_yoy",
         "rev_growth_period_end": "2026-01-31",
-        "annual_fallback": [
-          "EBITDA",
-          "Gross Profit",
-          "Interest Expense",
-          "Operating Income",
-          "Pretax Income",
-          "Reconciled Depreciation",
-          "Tax Provision",
-          "Total Revenue"
-        ],
+        "annual_fallback": [],
         "missing": [
           "cashRunway"
         ]
@@ -319,7 +310,7 @@
         "netDebtEbitda": 0.0,
         "currentRatio": 8.55,
         "interestCov": -10.5,
-        "dilution": 23.37,
+        "dilution": 25.44,
         "forwardPe": 781.4,
         "psgRatio": 1.12,
         "cashRunway": 169.8
@@ -331,6 +322,63 @@
         "rev_growth_period_end": "2025-12-31",
         "annual_fallback": [],
         "missing": []
+      }
+    },
+    "RR.L": {
+      "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
+      "currency": "GBP",
+      "price": 14.06,
+      "price_eur": 16.8627,
+      "day_chg": -1.29,
+      "beta": 1.27,
+      "volatility": 39.74,
+      "earnings_days": null,
+      "alert_news": "",
+      "returns": {
+        "1M": 13.44,
+        "3M": -5.05,
+        "YTD": 17.49,
+        "1Y": 26.58
+      },
+      "fundamentals": {
+        "revGrowth": 12.15,
+        "grossMargin": 29.12,
+        "opMargin": 20.8,
+        "roic": 67.41,
+        "ocf": 4565.0,
+        "capex": 985.0,
+        "fcf": 3580.0,
+        "capexOcfRatio": 21.6,
+        "netDebtEbitda": -0.27,
+        "currentRatio": 1.24,
+        "interestCov": 14.6,
+        "dilution": null,
+        "forwardPe": 27.7,
+        "psgRatio": 0.41,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2025-12-31",
+        "financial_currency": "GBP",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [
+          "Capital Expenditure",
+          "EBITDA",
+          "Free Cash Flow",
+          "Gross Profit",
+          "Interest Expense",
+          "Operating Cash Flow",
+          "Operating Income",
+          "Pretax Income",
+          "Reconciled Depreciation",
+          "Tax Provision",
+          "Total Revenue"
+        ],
+        "missing": [
+          "dilution",
+          "cashRunway"
+        ]
       }
     }
   },
@@ -357,7 +405,8 @@
         "JNJ": 248.1157,
         "NEE": 80.8649,
         "NVDA": 128.3721,
-        "RKLB": 51.7243
+        "RKLB": 51.7243,
+        "RR.L": 16.8627
       },
       "sp500": 7297.06982421875
     }
