@@ -432,16 +432,15 @@ def main():
             except Exception:
                 pass
 
-            # Τίτλος είδησης μόνο αν η κίνηση ξεπερνά το ±4%
+                        # Κορυφαίος τίτλος είδησης ημέρας για κάθε μετοχή
             alert_news = ""
-            if abs(day_chg) >= 4.0:
-                try:
-                    news_list = tk.news or []
-                    if news_list:
-                        content = news_list[0].get("content") or news_list[0]
-                        alert_news = content.get("title", "")
-                except Exception:
-                    pass
+            try:
+                news_list = tk.news or []
+                if news_list:
+                    content = news_list[0].get("content") or news_list[0]
+                    alert_news = (content.get("title") or "").strip()
+            except Exception:
+                pass
 
             # Θεμελιώδη (15 TTM δείκτες)
             fundamentals, fmeta = None, None
