@@ -1,11 +1,11 @@
 const DEFAULT_USER_STATE = {
-  netInvested: 10000,
+  netInvested: 261.25,
   positions: [
-    { ticker: "NVDA", shares: 15, avgPrice: 110, targetPct: 20, thesisStamp: "AI infrastructure μονοπώλιο με κορυφαίο ROIC." },
-    { ticker: "GOOGL", shares: 14, avgPrice: 155, targetPct: 20, thesisStamp: "Search + Cloud cash engine σε λογική αποτίμηση." },
-    { ticker: "BRK.B", shares: 5, avgPrice: 410, targetPct: 20, thesisStamp: "Αμυντικός πυλώνας με τεράστια ρευστότητα." },
-    { ticker: "RR.L", shares: 350, avgPrice: 4.80, targetPct: 20, thesisStamp: "Ανάκαμψη περιθωρίων σε πολιτική αεροπορία & άμυνα." },
-    { ticker: "NEE", shares: 25, avgPrice: 68, targetPct: 20, thesisStamp: "Ηγέτης καθαρής ενέργειας και δικτύων στις ΗΠΑ." }
+    { ticker: "GOOGL", shares: 0.07572879, avgPrice: 322.07, thesisStamp: "Search + Cloud cash engine σε λογική αποτίμηση." },
+    { ticker: "BRK.B", shares: 0.11575447, avgPrice: 509.70, thesisStamp: "Αμυντικός πυλώνας με τεράστια ρευστότητα." },
+    { ticker: "NEE", shares: 0.90855405, avgPrice: 83.41, thesisStamp: "Ηγέτης καθαρής ενέργειας και δικτύων στις ΗΠΑ." },
+    { ticker: "NVDA", shares: 0.54658774, avgPrice: 178.12, thesisStamp: "AI infrastructure μονοπώλιο με κορυφαίο ROIC." },
+    { ticker: "RR.L", shares: 3.14751564, avgPrice: 11.075, thesisStamp: "Ανάκαμψη περιθωρίων σε πολιτική αεροπορία & άμυνα." }
   ],
   watchlists: [
     { ticker: "ABBN.SW", name: "ABB Ltd", category: "core", targetPrice: 49, notes: "Ισχυρός πυλώνας ηλεκτροδότησης & αυτοματισμού, αναμονή για dip.", metrics: { fcfYield: "5.2%", roic: "18.4%", debtEbitda: "0.7x", beta: "1.05" } },
@@ -14,7 +14,20 @@ const DEFAULT_USER_STATE = {
   ]
 };
 
-let userState = JSON.parse(localStorage.getItem("user_portfolio_state")) || DEFAULT_USER_STATE;
+function loadInitialUserState() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("user_portfolio_state"));
+    const isLegacyDemo = saved && saved.netInvested === 10000 && saved.positions?.[0]?.shares === 15;
+    if (saved && !isLegacyDemo && Array.isArray(saved.positions)) {
+      return saved;
+    }
+  } catch (e) {}
+  const freshState = JSON.parse(JSON.stringify(DEFAULT_USER_STATE));
+  localStorage.setItem("user_portfolio_state", JSON.stringify(freshState));
+  return freshState;
+}
+
+let userState = loadInitialUserState();
 let marketData = { updated_at: "—", fx: { EUR: 1, USD: 1.08, GBP: 0.85, CHF: 0.94 }, sp500: { "1M": 0, "3M": 0, YTD: 0, "1Y": 0 }, stocks: {}, snapshots: [] };
 let currentPeriod = "YTD";
 let currentWlCat = "core";
@@ -53,7 +66,6 @@ async function initApp() {
   purgeLegacyScreenerCache();
 
   try {
-    // loadMarketData (screener.js): cache: "no-store" + timestamp → πάντα φρέσκο data.json
     const fresh = await loadMarketData(true);
     if (fresh && fresh.stocks) marketData = fresh;
   } catch (e) {
@@ -92,25 +104,33 @@ function getStockInfo(ticker) {
 
 function renderPortfolio() {
   let totalEur = 0;
+  let totalCostEur = 0;
   let weightedBeta = 0;
   let weightedVol = 0;
   const alerts = [];
 
+  const spPeriodRet = currentPeriod === "ALL" ? (marketData.sp500["1Y"] ?? 0) : (marketData.sp500[currentPeriod] ?? 0);
+
   const enriched = userState.positions.map(pos => {
     const info = getStockInfo(pos.ticker);
+    const fxRate = marketData.fx[info.currency] || 1;
     const valEur = pos.shares * info.price_eur;
-    const costEur = (pos.shares * pos.avgPrice) / (marketData.fx[info.currency] || 1);
+    const costEur = (pos.shares * pos.avgPrice) / fxRate;
+    const gainEur = valEur - costEur;
     const totalRetPct = costEur > 0 ? ((valEur / costEur) - 1) * 100 : 0;
     const periodRet = currentPeriod === "ALL" ? totalRetPct : (info.returns[currentPeriod] ?? 0);
+    const alphaVsSp = periodRet - spPeriodRet;
 
     totalEur += valEur;
+    totalCostEur += costEur;
+
     if (info.earnings_days !== null && info.earnings_days <= 7) {
       alerts.push(`Αποτελέσματα ${pos.ticker} σε ${info.earnings_days} ημέρες.`);
     }
     if (Math.abs(info.day_chg) >= 4) {
       alerts.push(`${pos.ticker} (${info.day_chg > 0 ? "+" : ""}${info.day_chg}%): ${info.alert_news || "Έντονη ημερήσια κίνηση"}`);
     }
-    return { ...pos, info, valEur, costEur, periodRet };
+    return { ...pos, info, valEur, costEur, gainEur, totalRetPct, periodRet, alphaVsSp };
   });
 
   enriched.forEach(item => {
@@ -127,21 +147,20 @@ function renderPortfolio() {
     banner.classList.add("hidden");
   }
 
-  const netGainEur = totalEur - userState.netInvested;
-  const netGainPct = userState.netInvested > 0 ? (netGainEur / userState.netInvested) * 100 : 0;
+  const effectiveCost = userState.netInvested > 0 ? userState.netInvested : totalCostEur;
+  const netGainEur = totalEur - effectiveCost;
+  const netGainPct = effectiveCost > 0 ? (netGainEur / effectiveCost) * 100 : 0;
 
   let displayPct = netGainPct;
-  let spPct = marketData.sp500["1Y"] || 0;
   if (currentPeriod !== "ALL") {
     displayPct = enriched.reduce((acc, i) => acc + (totalEur > 0 ? (i.valEur / totalEur) * i.periodRet : 0), 0);
-    spPct = marketData.sp500[currentPeriod] ?? 0;
   }
 
   document.getElementById("hero-total-value").textContent = `€${totalEur.toLocaleString("el-GR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   const gainEl = document.getElementById("hero-gain");
   gainEl.textContent = `${displayPct >= 0 ? "+" : ""}${displayPct.toFixed(2)}% (${netGainEur >= 0 ? "+" : ""}€${netGainEur.toFixed(2)})`;
   gainEl.className = `hero-gain ${displayPct >= 0 ? "positive" : "negative"}`;
-  document.getElementById("hero-benchmark").textContent = `vs S&P 500 (${currentPeriod}): ${spPct >= 0 ? "+" : ""}${spPct.toFixed(1)}%`;
+  document.getElementById("hero-benchmark").textContent = `vs S&P 500 (${currentPeriod}): ${spPeriodRet >= 0 ? "+" : ""}${spPeriodRet.toFixed(1)}%`;
 
   document.getElementById("metric-beta").textContent = weightedBeta.toFixed(2);
   document.getElementById("metric-vol").textContent = `${weightedVol.toFixed(1)}%`;
@@ -158,10 +177,20 @@ function renderPortfolio() {
   const list = document.getElementById("positions-list");
   list.innerHTML = enriched.map(item => {
     const actualPct = totalEur > 0 ? (item.valEur / totalEur) * 100 : 0;
-    const barWidth = Math.min(100, (actualPct / Math.max(1, item.targetPct)) * 50);
-    const badge = item.info.earnings_days !== null && item.info.earnings_days <= 7
-      ? `<span class="badge-pill">Earnings ${item.info.earnings_days}d</span>`
-      : (Math.abs(item.info.day_chg) >= 4 ? `<span class="badge-pill">Κίνηση ${item.info.day_chg}%</span>` : "");
+    const isUnderperforming = item.totalRetPct <= -15 || item.alphaVsSp <= -15;
+
+    let badge = "";
+    if (isUnderperforming) {
+      badge = `<span class="badge-pill" style="background:rgba(239,68,68,0.16);color:#f87171;border:1px solid rgba(239,68,68,0.35);">⚠ Υποαπόδοση (${item.alphaVsSp >= 0 ? "+" : ""}${item.alphaVsSp.toFixed(0)}% vs S&P)</span>`;
+    } else if (item.info.earnings_days !== null && item.info.earnings_days <= 7) {
+      badge = `<span class="badge-pill">Earnings ${item.info.earnings_days}d</span>`;
+    } else if (Math.abs(item.info.day_chg) >= 4) {
+      badge = `<span class="badge-pill">Κίνηση ${item.info.day_chg}%</span>`;
+    }
+
+    const periodLabel = currentPeriod === "ALL"
+      ? `Alpha vs S&P (1Y): ${item.alphaVsSp >= 0 ? "+" : ""}${item.alphaVsSp.toFixed(1)}%`
+      : `${currentPeriod}: ${item.periodRet >= 0 ? "+" : ""}${item.periodRet.toFixed(1)}% (vs S&P: ${item.alphaVsSp >= 0 ? "+" : ""}${item.alphaVsSp.toFixed(1)}%)`;
 
     return `
       <div class="pos-card" onclick="this.querySelector('.pos-drawer').classList.toggle('hidden')">
@@ -172,8 +201,8 @@ function renderPortfolio() {
           </div>
           <div class="pos-right">
             <div><strong>€${item.valEur.toFixed(2)}</strong></div>
-            <div class="${item.periodRet >= 0 ? "green" : "red"}" style="font-size:0.82rem;">
-              ${item.periodRet >= 0 ? "+" : ""}${item.periodRet.toFixed(1)}%
+            <div class="${item.totalRetPct >= 0 ? "green" : "red"}" style="font-size:0.82rem;">
+              ${item.gainEur >= 0 ? "+" : ""}€${item.gainEur.toFixed(2)} (${item.totalRetPct >= 0 ? "+" : ""}${item.totalRetPct.toFixed(1)}%)
             </div>
             ${badge}
           </div>
@@ -181,16 +210,20 @@ function renderPortfolio() {
         <div class="weight-bar-wrap">
           <div class="weight-labels">
             <span>Βάρος: ${actualPct.toFixed(1)}%</span>
-            <span>Στόχος: ${item.targetPct}%</span>
+            <span class="${item.alphaVsSp >= 0 ? "green" : "red"}">${periodLabel}</span>
           </div>
-          <div class="progress-track"><div class="progress-fill" style="width:${barWidth}%"></div></div>
+          <div class="progress-track"><div class="progress-fill" style="width:${Math.min(100, actualPct)}%"></div></div>
         </div>
         <div class="pos-drawer hidden">
-          <div>Μετοχές: <strong>${item.shares}</strong></div>
+          <div>Μετοχές: <strong>${Number(item.shares.toFixed(6))}</strong></div>
           <div>Μέση Τιμή: <strong>${item.avgPrice} ${item.info.currency}</strong></div>
-          <div>Ατομικό Beta: <strong>${item.info.beta}</strong></div>
+          <div>Κόστος Κτήσης: <strong>€${item.costEur.toFixed(2)}</strong></div>
           <div>Τρέχουσα: <strong>${item.info.price} ${item.info.currency}</strong></div>
           ${item.thesisStamp ? `<div class="thesis-note">📌 ${item.thesisStamp}</div>` : ""}
+          <div style="grid-column:1/-1;display:flex;gap:8px;margin-top:6px;">
+            <button type="button" class="btn-sm" style="flex:1;padding:7px 10px;" onclick="event.stopPropagation(); openDepositForTicker('${item.ticker}')">+ Προσθήκη Αγοράς (€)</button>
+            <button type="button" class="btn-sm" style="flex:1;padding:7px 10px;" onclick="event.stopPropagation(); jumpToScreener('${item.ticker}')">Screener →</button>
+          </div>
         </div>
       </div>
     `;
@@ -241,23 +274,20 @@ function renderWatchlists() {
 
 function renderSettings() {
   const container = document.getElementById("settings-positions-list");
-  let sumPct = 0;
-  container.innerHTML = userState.positions.map((p, idx) => {
-    sumPct += Number(p.targetPct || 0);
-    return `
-      <div class="set-pos-row">
-        <input type="text" value="${p.ticker}" onchange="updatePosField(${idx}, 'ticker', this.value.toUpperCase())" />
-        <input type="number" step="0.001" value="${p.shares}" placeholder="Shares" onchange="updatePosField(${idx}, 'shares', parseFloat(this.value))" />
-        <input type="number" step="0.01" value="${p.avgPrice}" placeholder="Avg" onchange="updatePosField(${idx}, 'avgPrice', parseFloat(this.value))" />
-        <input type="number" step="1" value="${p.targetPct}" placeholder="%" onchange="updatePosField(${idx}, 'targetPct', parseFloat(this.value))" />
-        <button class="btn-sm" onclick="removePosition(${idx})">✕</button>
-      </div>
-    `;
-  }).join("");
+  container.innerHTML = userState.positions.map((p, idx) => `
+    <div class="set-pos-row">
+      <input type="text" value="${p.ticker}" onchange="updatePosField(${idx}, 'ticker', this.value.toUpperCase())" />
+      <input type="number" step="0.000001" value="${p.shares}" placeholder="Shares" onchange="updatePosField(${idx}, 'shares', parseFloat(this.value))" />
+      <input type="number" step="0.001" value="${p.avgPrice}" placeholder="Avg" onchange="updatePosField(${idx}, 'avgPrice', parseFloat(this.value))" />
+      <button class="btn-sm" onclick="removePosition(${idx})">✕</button>
+    </div>
+  `).join("");
 
   const badge = document.getElementById("target-sum-badge");
-  badge.textContent = `Σύνολο: ${sumPct}%`;
-  badge.style.color = sumPct === 100 ? "var(--green)" : "var(--amber)";
+  if (badge) {
+    badge.textContent = `${userState.positions.length} ενεργές θέσεις`;
+    badge.style.color = "var(--muted)";
+  }
 
   document.getElementById("input-net-invested").value = userState.netInvested;
   document.getElementById("input-gemini-key").value = localStorage.getItem("gemini_api_key") || "";
@@ -302,39 +332,115 @@ function promoteToPortfolio(ticker) {
     ticker: item.ticker,
     shares: 0,
     avgPrice: info.price,
-    targetPct: 10,
     thesisStamp: `Target ${item.targetPrice} ${info.currency} | ${item.notes}`
   });
   userState.watchlists.splice(idx, 1);
   saveLocalState();
   renderAll();
-  alert(`${ticker} μεταφέρθηκε στο Χαρτοφυλάκιο. Όρισε μετοχές & % στις Ρυθμίσεις.`);
+  alert(`${ticker} μεταφέρθηκε στο Χαρτοφυλάκιο. Πάτα "+ Προσθήκη Αγοράς (€)" για να περάσεις την αγορά σου.`);
 }
 
-function calculateSmartDCA() {
-  const deposit = parseFloat(document.getElementById("dca-amount").value) || 0;
+function openDepositForTicker(ticker) {
+  const dcaInput = document.getElementById("dca-amount");
+  if (dcaInput) dcaInput.value = "";
+  calculateSmartDCA(ticker);
+  document.getElementById("modal-dca").classList.remove("hidden");
+  setTimeout(() => {
+    const targetInput = document.querySelector(`#dca-breakdown input[data-buy-eur="${ticker}"]`);
+    if (targetInput) targetInput.focus();
+  }, 50);
+}
+
+function updateDepositPreviews() {
+  let totalAddedEur = 0;
+  document.querySelectorAll("#dca-breakdown .buy-row-item").forEach(row => {
+    const ticker = row.dataset.ticker;
+    const pos = userState.positions.find(p => p.ticker === ticker);
+    const info = getStockInfo(ticker);
+    const fxRate = marketData.fx[info.currency] || 1;
+    const eurVal = parseFloat(row.querySelector("input[data-buy-eur]").value) || 0;
+    const execPrice = parseFloat(row.querySelector("input[data-buy-price]").value) || info.price;
+    const previewEl = row.querySelector(".buy-preview-line");
+
+    if (eurVal > 0 && execPrice > 0 && pos) {
+      totalAddedEur += eurVal;
+      const nativeSpent = eurVal * fxRate;
+      const addedShares = nativeSpent / execPrice;
+      const newShares = pos.shares + addedShares;
+      const newAvg = ((pos.shares * pos.avgPrice) + nativeSpent) / newShares;
+      previewEl.textContent = `+${addedShares.toFixed(6)} μετ. · Νέα μέση τιμή: ${newAvg.toFixed(2)} ${info.currency}`;
+      previewEl.style.color = "var(--green)";
+    } else {
+      previewEl.textContent = `Τρέχον: ${Number(pos.shares.toFixed(5))} μετ. @ ${pos.avgPrice} ${info.currency}`;
+      previewEl.style.color = "var(--muted)";
+    }
+  });
+
+  const dcaInput = document.getElementById("dca-amount");
+  if (dcaInput && totalAddedEur > 0) {
+    dcaInput.value = totalAddedEur.toFixed(2);
+  }
+}
+
+function distributeEqualDeposit() {
+  const total = parseFloat(document.getElementById("dca-amount").value) || 0;
+  if (total <= 0 || userState.positions.length === 0) return;
+  const perStock = (total / userState.positions.length).toFixed(2);
+  document.querySelectorAll("#dca-breakdown input[data-buy-eur]").forEach(inp => {
+    inp.value = perStock;
+  });
+  updateDepositPreviews();
+}
+
+function calculateSmartDCA(focusTicker = null) {
   let currentTotal = 0;
   const currencyTotals = {};
 
-  const rows = userState.positions.map(p => {
+  userState.positions.forEach(p => {
     const info = getStockInfo(p.ticker);
     const val = p.shares * info.price_eur;
     currentTotal += val;
     currencyTotals[info.currency] = (currencyTotals[info.currency] || 0) + val;
-    return { ...p, val };
   });
 
-  const futureTotal = currentTotal + deposit;
-  let totalDeficit = 0;
-  rows.forEach(r => {
-    r.deficit = Math.max(0, futureTotal * (r.targetPct / 100) - r.val);
-    totalDeficit += r.deficit;
-  });
+  const depositVal = parseFloat(document.getElementById("dca-amount")?.value) || 0;
+  const quickDistBtn = depositVal > 0
+    ? `<button type="button" class="btn-sm" style="width:100%;margin-bottom:10px;padding:7px;" onclick="distributeEqualDeposit()">Ισόποση κατανομή €${depositVal.toFixed(2)} σε όλες (${userState.positions.length} μετοχές)</button>`
+    : "";
 
-  document.getElementById("dca-breakdown").innerHTML = rows.map(r => {
-    const alloc = totalDeficit > 0 ? (r.deficit / totalDeficit) * deposit : deposit / Math.max(1, rows.length);
-    return `<div class="dca-row"><span>${r.ticker} (Στόχος ${r.targetPct}%)</span><strong>+€${alloc.toFixed(2)}</strong></div>`;
+  const rowsHtml = userState.positions.map(p => {
+    const info = getStockInfo(p.ticker);
+    const isFocused = focusTicker === p.ticker;
+    return `
+      <div class="buy-row-item" data-ticker="${p.ticker}" style="padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.07);${isFocused ? "background:rgba(59,130,246,0.08);border-radius:8px;padding:8px;" : ""}">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div style="min-width:64px;">
+            <strong>${p.ticker}</strong>
+            <div style="font-size:0.72rem;color:var(--muted);">${info.currency}</div>
+          </div>
+          <div style="flex:1;">
+            <label style="display:block;font-size:0.68rem;color:var(--muted);">Ποσό (€)</label>
+            <input type="number" step="0.01" min="0" placeholder="0.00" data-buy-eur="${p.ticker}" oninput="updateDepositPreviews()" style="width:100%;padding:6px 8px;" />
+          </div>
+          <div style="flex:1;">
+            <label style="display:block;font-size:0.68rem;color:var(--muted);">Τιμή (${info.currency})</label>
+            <input type="number" step="0.001" min="0" value="${info.price}" data-buy-price="${p.ticker}" oninput="updateDepositPreviews()" style="width:100%;padding:6px 8px;" />
+          </div>
+        </div>
+        <div class="buy-preview-line" style="font-size:0.73rem;color:var(--muted);margin-top:4px;">
+          Τρέχον: ${Number(p.shares.toFixed(5))} μετ. @ ${p.avgPrice} ${info.currency}
+        </div>
+      </div>
+    `;
   }).join("");
+
+  document.getElementById("dca-breakdown").innerHTML = `
+    <div style="font-size:0.76rem;color:var(--muted);margin-bottom:8px;">
+      Γράψε το ποσό (€) στη μετοχή που αγόρασες. Τα τεμάχια και η μέση τιμή ενημερώνονται αυτόματα:
+    </div>
+    ${quickDistBtn}
+    ${rowsHtml}
+  `;
 
   const fxText = Object.entries(currencyTotals)
     .map(([c, v]) => `${c} ${currentTotal > 0 ? ((v / currentTotal) * 100).toFixed(0) : 0}%`)
@@ -362,7 +468,6 @@ function renderRecentChips() {
     .join("");
 }
 
-// Τιμές ocf/capex/fcf είναι ΠΑΝΤΑ σε εκατομμύρια (π.χ. 61000 → "61B")
 function formatMetricValue(key, rawVal) {
   if (rawVal === null || rawVal === undefined || rawVal === "") return "";
   const num = parseFloat(rawVal);
@@ -374,7 +479,6 @@ function formatMetricValue(key, rawVal) {
   return num;
 }
 
-// Κενό πεδίο → null (όχι 0), ώστε να μη "γεμίζει" σιωπηλά ο κανόνας αξιολόγησης
 function parseMetricInput(key, rawStr) {
   const str = String(rawStr ?? "").trim().toUpperCase();
   if (str === "") return null;
@@ -398,7 +502,6 @@ async function runScreener(rawTicker) {
   document.getElementById("screener-results").classList.add("hidden");
 
   try {
-    // data.json (yfinance) πρώτα· Gemini μόνο για σχόλιο ή ως fallback
     activeScreenerResult = await analyzeTicker(ticker, apiKey);
     const recent = [ticker, ...JSON.parse(localStorage.getItem("scr_recent") || "[]").filter(t => t !== ticker)].slice(0, 6);
     localStorage.setItem("scr_recent", JSON.stringify(recent));
@@ -518,15 +621,48 @@ function setupListeners() {
   });
 
   document.getElementById("btn-open-dca").addEventListener("click", () => {
+    const dcaInput = document.getElementById("dca-amount");
+    if (dcaInput) dcaInput.value = "";
     calculateSmartDCA();
     document.getElementById("modal-dca").classList.remove("hidden");
   });
-  document.getElementById("dca-amount").addEventListener("input", calculateSmartDCA);
+
+  document.getElementById("dca-amount").addEventListener("input", () => {
+    const hasIndividual = [...document.querySelectorAll("#dca-breakdown input[data-buy-eur]")].some(i => (parseFloat(i.value) || 0) > 0);
+    if (!hasIndividual) calculateSmartDCA();
+  });
+
   document.getElementById("btn-apply-dca").addEventListener("click", () => {
-    const dep = parseFloat(document.getElementById("dca-amount").value) || 0;
-    userState.netInvested = Number((userState.netInvested + dep).toFixed(2));
-    saveLocalState();
-    renderAll();
+    let totalAppliedEur = 0;
+    document.querySelectorAll("#dca-breakdown .buy-row-item").forEach(row => {
+      const ticker = row.dataset.ticker;
+      const pos = userState.positions.find(p => p.ticker === ticker);
+      const info = getStockInfo(ticker);
+      const fxRate = marketData.fx[info.currency] || 1;
+      const eurVal = parseFloat(row.querySelector("input[data-buy-eur]").value) || 0;
+      const execPrice = parseFloat(row.querySelector("input[data-buy-price]").value) || info.price;
+
+      if (eurVal > 0 && execPrice > 0 && pos) {
+        const nativeSpent = eurVal * fxRate;
+        const addedShares = nativeSpent / execPrice;
+        const newShares = pos.shares + addedShares;
+        const newAvg = ((pos.shares * pos.avgPrice) + nativeSpent) / newShares;
+
+        pos.shares = Number(newShares.toFixed(8));
+        pos.avgPrice = Number(newAvg.toFixed(4));
+        totalAppliedEur += eurVal;
+      }
+    });
+
+    if (totalAppliedEur === 0) {
+      totalAppliedEur = parseFloat(document.getElementById("dca-amount").value) || 0;
+    }
+
+    if (totalAppliedEur > 0) {
+      userState.netInvested = Number((userState.netInvested + totalAppliedEur).toFixed(2));
+      saveLocalState();
+      renderAll();
+    }
     document.getElementById("modal-dca").classList.add("hidden");
   });
 
@@ -553,7 +689,6 @@ function setupListeners() {
   document.getElementById("btn-recalc-screener").addEventListener("click", () => {
     if (!activeScreenerResult) return;
     let changed = false;
-    // Ενημερώνονται ΜΟΝΟ τα πεδία που άλλαξες εσύ (τα υπόλοιπα κρατούν την ακρίβεια του yfinance)
     document.querySelectorAll("#screener-metrics-grid input").forEach(inp => {
       if (inp.value === inp.dataset.orig) return;
       activeScreenerResult[inp.dataset.mkey] = parseMetricInput(inp.dataset.mkey, inp.value);
@@ -611,7 +746,7 @@ function setupListeners() {
   });
 
   document.getElementById("btn-add-position").addEventListener("click", () => {
-    userState.positions.push({ ticker: "NEW", shares: 0, avgPrice: 0, targetPct: 0, thesisStamp: "" });
+    userState.positions.push({ ticker: "NEW", shares: 0, avgPrice: 0, thesisStamp: "" });
     renderSettings();
   });
 
