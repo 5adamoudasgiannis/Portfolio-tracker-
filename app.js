@@ -50,11 +50,14 @@ async function syncToGitHubPrivateRepo() {
 }
 
 async function initApp() {
+  purgeLegacyScreenerCache();
+
   try {
-    const res = await fetch(`./data.json?t=${Date.now()}`);
-    if (res.ok) marketData = await res.json();
+    // loadMarketData (screener.js): cache: "no-store" + timestamp → πάντα φρέσκο data.json
+    const fresh = await loadMarketData(true);
+    if (fresh && fresh.stocks) marketData = fresh;
   } catch (e) {
-    console.warn("Using fallback market data.");
+    console.warn("Using fallback market data.", e);
   }
 
   const token = localStorage.getItem("gh_token");
@@ -359,51 +362,44 @@ function renderRecentChips() {
     .join("");
 }
 
+// Τιμές ocf/capex/fcf είναι ΠΑΝΤΑ σε εκατομμύρια (π.χ. 61000 → "61B")
 function formatMetricValue(key, rawVal) {
-  let num = parseFloat(rawVal);
-  if (isNaN(num)) return rawVal;
-  if (["ocf", "capex", "fcf"].includes(key)) {
-    if (Math.abs(num) >= 1000000) num = num / 1000000;
-    if (Math.abs(num) >= 1000) {
-      return `${parseFloat((num / 1000).toFixed(1))}B`;
-    }
+  if (rawVal === null || rawVal === undefined || rawVal === "") return "";
+  const num = parseFloat(rawVal);
+  if (!Number.isFinite(num)) return "";
+  if (CASH_KEYS.includes(key)) {
+    if (Math.abs(num) >= 1000) return `${parseFloat((num / 1000).toFixed(1))}B`;
     return `${parseFloat(num.toFixed(1))}M`;
   }
   return num;
 }
 
+// Κενό πεδίο → null (όχι 0), ώστε να μη "γεμίζει" σιωπηλά ο κανόνας αξιολόγησης
 function parseMetricInput(key, rawStr) {
-  const str = String(rawStr).trim().toUpperCase();
-  if (["ocf", "capex", "fcf"].includes(key)) {
-    const num = parseFloat(str.replace(/[^0-9.-]/g, "")) || 0;
+  const str = String(rawStr ?? "").trim().toUpperCase();
+  if (str === "") return null;
+  if (CASH_KEYS.includes(key)) {
+    const num = parseFloat(str.replace(/[^0-9.-]/g, ""));
+    if (!Number.isFinite(num)) return null;
     if (str.endsWith("B")) return num * 1000;
-    if (Math.abs(num) >= 1000000) return num / 1000000;
+    if (str.endsWith("T")) return num * 1000000;
     return num;
   }
-  return parseFloat(str) || 0;
+  const n = parseFloat(str);
+  return Number.isFinite(n) ? n : null;
 }
 
 async function runScreener(rawTicker) {
-  const ticker = rawTicker.trim().toUpperCase();
+  const ticker = normalizeTicker(rawTicker);
   if (!ticker) return;
-  const apiKey = localStorage.getItem("gemini_api_key");
-  if (!apiKey) {
-    alert("Πρόσθεσε πρώτα το Gemini API Key στην καρτέλα Ρυθμίσεις.");
-    switchTab("view-settings", "ΡΥΘΜΙΣΕΙΣ");
-    return;
-  }
+  const apiKey = (localStorage.getItem("gemini_api_key") || "").trim();
 
   document.getElementById("screener-loading").classList.remove("hidden");
   document.getElementById("screener-results").classList.add("hidden");
 
   try {
-    const data = await analyzeTickerWithGemini(ticker, apiKey);
-    ["ocf", "capex", "fcf"].forEach(k => {
-      if (typeof data[k] === "number" && Math.abs(data[k]) >= 1000000) {
-        data[k] = data[k] / 1000000;
-      }
-    });
-    activeScreenerResult = { ticker, ...data };
+    // data.json (yfinance) πρώτα· Gemini μόνο για σχόλιο ή ως fallback
+    activeScreenerResult = await analyzeTicker(ticker, apiKey);
     const recent = [ticker, ...JSON.parse(localStorage.getItem("scr_recent") || "[]").filter(t => t !== ticker)].slice(0, 6);
     localStorage.setItem("scr_recent", JSON.stringify(recent));
     renderRecentChips();
@@ -415,21 +411,63 @@ async function runScreener(rawTicker) {
   }
 }
 
+function renderSourceBadge(r) {
+  const el = document.getElementById("screener-source");
+  if (!el) return;
+  const missingCount = FUND_KEYS.filter(k => !isNum(r[k])).length;
+  const palette = {
+    yfinance: ["rgba(34,197,94,0.14)", "#4ade80"],
+    ai: ["rgba(245,158,11,0.14)", "#fbbf24"],
+    manual: ["rgba(148,163,184,0.14)", "#cbd5e1"]
+  };
+  const [bg, fg] = palette[r.source] || palette.manual;
+
+  let text;
+  if (r.source === "yfinance") {
+    text = `📊 Πηγή: yfinance / data.json · TTM έως ${r.asOf || "n/a"} · sync ${r.syncedAt || "n/a"}`;
+    if (r.stale) text += " · ⚠ παλιά δεδομένα (το τελευταίο update απέτυχε)";
+    const basisLabel = {
+      ttm_yoy: "TTM vs προηγ. TTM",
+      annual_yoy: "πλήρης χρήση (FY)",
+      latest_quarter_yoy: "⚠ μόνο τελευταίο τρίμηνο",
+      yahoo_info: "⚠ Yahoo (τρίμηνο)"
+    }[r.revBasis];
+    if (basisLabel) text += ` · Rev Growth: ${basisLabel}${r.revPeriod ? " έως " + r.revPeriod : ""}`;
+  } else if (r.source === "ai") {
+    text = `⚠ Πηγή: Εκτίμηση AI (Gemini) — ΟΧΙ επαληθευμένα δεδομένα (${r.note || "εκτός data.json"})`;
+  } else {
+    text = `✍ Πηγή: Χειροκίνητη συμπλήρωση (${r.note || "εκτός data.json"})`;
+  }
+  if (r.edited) text += " · ✎ επεξεργασμένο από εσένα";
+  if (missingCount) text += ` · λείπουν ${missingCount}/${FUND_KEYS.length} δείκτες`;
+
+  el.style.cssText = `background:${bg};color:${fg};font-size:0.74rem;line-height:1.35;padding:6px 10px;border-radius:8px;margin-bottom:8px;`;
+  el.textContent = text;
+}
+
 function renderScreenerOutput() {
-  if (!activeScreenerResult) return;
-  const verdict = evaluateScreenerVerdict(activeScreenerResult);
+  const r = activeScreenerResult;
+  if (!r) return;
+
+  renderSourceBadge(r);
+
+  const verdict = evaluateScreenerVerdict(r);
   const vEl = document.getElementById("screener-verdict");
   vEl.className = `verdict-banner verdict-${verdict.color}`;
+  vEl.removeAttribute("style");
+  if (verdict.color === "gray") {
+    vEl.style.cssText = "background:rgba(148,163,184,0.14);color:#cbd5e1;border:1px solid rgba(148,163,184,0.35);";
+  }
   vEl.innerHTML = `${verdict.title}<div style="font-size:0.78rem;font-weight:400;margin-top:4px;">${verdict.reason}</div>`;
 
-  document.getElementById("screener-ai-text").textContent = activeScreenerResult.aiComment || "";
+  document.getElementById("screener-ai-text").textContent = r.aiComment || "";
   document.getElementById("screener-metrics-grid").innerHTML = SCREENER_FIELDS.map(f => {
-    const isCash = ["ocf", "capex", "fcf"].includes(f.key);
-    const displayVal = formatMetricValue(f.key, activeScreenerResult[f.key] ?? 0);
+    const isCash = CASH_KEYS.includes(f.key);
+    const displayVal = formatMetricValue(f.key, r[f.key]);
     return `
       <div class="metric-edit-item">
         <label>${f.label}</label>
-        <input type="${isCash ? "text" : "number"}" step="0.1" data-mkey="${f.key}" value="${displayVal}" />
+        <input type="${isCash ? "text" : "number"}" step="0.1" placeholder="—" data-mkey="${f.key}" data-orig="${displayVal}" value="${displayVal}" />
       </div>
     `;
   }).join("");
@@ -514,28 +552,35 @@ function setupListeners() {
 
   document.getElementById("btn-recalc-screener").addEventListener("click", () => {
     if (!activeScreenerResult) return;
+    let changed = false;
+    // Ενημερώνονται ΜΟΝΟ τα πεδία που άλλαξες εσύ (τα υπόλοιπα κρατούν την ακρίβεια του yfinance)
     document.querySelectorAll("#screener-metrics-grid input").forEach(inp => {
+      if (inp.value === inp.dataset.orig) return;
       activeScreenerResult[inp.dataset.mkey] = parseMetricInput(inp.dataset.mkey, inp.value);
+      changed = true;
     });
+    if (changed) activeScreenerResult.edited = true;
     renderScreenerOutput();
   });
 
   document.querySelectorAll(".btn-save-wl").forEach(btn => {
     btn.addEventListener("click", () => {
-      if (!activeScreenerResult) return;
+      const r = activeScreenerResult;
+      if (!r) return;
       const cat = btn.dataset.target;
-      userState.watchlists = userState.watchlists.filter(w => w.ticker !== activeScreenerResult.ticker);
+      const fmt = (v, suffix) => (isNum(v) ? `${v}${suffix}` : "—");
+      userState.watchlists = userState.watchlists.filter(w => w.ticker !== r.ticker);
       userState.watchlists.push({
-        ticker: activeScreenerResult.ticker,
-        name: activeScreenerResult.name,
+        ticker: r.ticker,
+        name: r.name,
         category: cat,
-        targetPrice: activeScreenerResult.price,
-        notes: (activeScreenerResult.aiComment || "").slice(0, 120),
+        targetPrice: r.price || 0,
+        notes: (r.aiComment || "").slice(0, 120),
         metrics: {
-          "Rev Gr": `${activeScreenerResult.revGrowth}%`,
-          "ROIC": `${activeScreenerResult.roic}%`,
-          "CapEx/OCF": `${activeScreenerResult.capexOcfRatio}%`,
-          "Debt/EB": `${activeScreenerResult.netDebtEbitda}x`
+          "Rev Gr": fmt(r.revGrowth, "%"),
+          "ROIC": fmt(r.roic, "%"),
+          "CapEx/OCF": fmt(r.capexOcfRatio, "%"),
+          "Debt/EB": fmt(r.netDebtEbitda, "x")
         }
       });
       saveLocalState();
@@ -549,11 +594,20 @@ function setupListeners() {
   });
 
   document.getElementById("btn-run-compare").addEventListener("click", async () => {
-    const apiKey = localStorage.getItem("gemini_api_key");
+    const apiKey = (localStorage.getItem("gemini_api_key") || "").trim();
     const targetTicker = document.getElementById("compare-select").value;
     const out = document.getElementById("compare-result-text");
+    if (!apiKey) {
+      out.textContent = "Πρόσθεσε Gemini API Key στις Ρυθμίσεις.";
+      return;
+    }
+    if (!activeScreenerResult) return;
     out.textContent = "Σύγκριση σε εξέλιξη...";
-    out.textContent = await compareStocksWithGemini(activeScreenerResult.ticker, activeScreenerResult, targetTicker, apiKey);
+    try {
+      out.textContent = await compareStocksWithGemini(activeScreenerResult.ticker, activeScreenerResult, targetTicker, apiKey);
+    } catch (err) {
+      out.textContent = `⚠ ${err.message}`;
+    }
   });
 
   document.getElementById("btn-add-position").addEventListener("click", () => {
@@ -592,9 +646,17 @@ function setupListeners() {
     reader.readAsText(file);
   });
 
-  document.getElementById("btn-clear-cache").addEventListener("click", () => {
-    Object.keys(localStorage).filter(k => k.startsWith("scr_cache_")).forEach(k => localStorage.removeItem(k));
-    alert("Η προσωρινή μνήμη του Screener καθαρίστηκε.");
+  document.getElementById("btn-clear-cache").addEventListener("click", async () => {
+    purgeScreenerCaches();
+    try {
+      const fresh = await loadMarketData(true);
+      if (fresh && fresh.stocks) {
+        marketData = fresh;
+        document.getElementById("sync-badge").textContent = `Sync: ${marketData.updated_at}`;
+        renderAll();
+      }
+    } catch (e) {}
+    alert("Η προσωρινή μνήμη του Screener καθαρίστηκε και το data.json ξαναφορτώθηκε.");
   });
 }
 
