@@ -1,5 +1,5 @@
 {
-  "updated_at": "05/12 16:38 UTC",
+  "updated_at": "05/12 16:48 UTC",
   "fx": {
     "EUR": 1.0,
     "USD": 1.08131,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 23.2,
+        "forwardPe": 23.1,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -85,7 +85,7 @@
         "netDebtEbitda": -2.14,
         "currentRatio": null,
         "interestCov": 19.1,
-        "dilution": -1.34,
+        "dilution": 0.03,
         "forwardPe": 25.5,
         "psgRatio": null,
         "cashRunway": null
@@ -132,8 +132,8 @@
         "netDebtEbitda": -0.39,
         "currentRatio": 2.79,
         "interestCov": 51.0,
-        "dilution": 1.8,
-        "forwardPe": 18.5,
+        "dilution": 1.35,
+        "forwardPe": 18.7,
         "psgRatio": 0.49,
         "cashRunway": null
       },
@@ -176,7 +176,7 @@
         "netDebtEbitda": 1.02,
         "currentRatio": 1.02,
         "interestCov": 25.9,
-        "dilution": 0.04,
+        "dilution": 0.82,
         "forwardPe": 23.2,
         "psgRatio": 1.07,
         "cashRunway": null
@@ -220,7 +220,7 @@
         "netDebtEbitda": 6.43,
         "currentRatio": 0.53,
         "interestCov": 1.8,
-        "dilution": 0.71,
+        "dilution": 1.32,
         "forwardPe": 20.0,
         "psgRatio": 0.59,
         "cashRunway": null
@@ -256,17 +256,17 @@
       },
       "fundamentals": {
         "revGrowth": 65.47,
-        "grossMargin": 74.67,
-        "opMargin": 65.21,
-        "roic": 63.23,
+        "grossMargin": 71.07,
+        "opMargin": 60.38,
+        "roic": 42.19,
         "ocf": 134360.0,
         "capex": 7354.0,
         "fcf": 127006.0,
         "capexOcfRatio": 5.5,
-        "netDebtEbitda": -0.1,
+        "netDebtEbitda": -0.17,
         "currentRatio": 4.59,
-        "interestCov": 426.7,
-        "dilution": -0.82,
+        "interestCov": 503.4,
+        "dilution": -1.21,
         "forwardPe": 8.4,
         "psgRatio": 0.14,
         "cashRunway": null
@@ -276,7 +276,16 @@
         "financial_currency": "USD",
         "rev_growth_basis": "annual_yoy",
         "rev_growth_period_end": "2026-01-31",
-        "annual_fallback": [],
+        "annual_fallback": [
+          "EBITDA",
+          "Gross Profit",
+          "Interest Expense",
+          "Operating Income",
+          "Pretax Income",
+          "Reconciled Depreciation",
+          "Tax Provision",
+          "Total Revenue"
+        ],
         "missing": [
           "cashRunway"
         ]
@@ -310,7 +319,7 @@
         "netDebtEbitda": 0.0,
         "currentRatio": 8.55,
         "interestCov": -10.5,
-        "dilution": 25.44,
+        "dilution": 23.37,
         "forwardPe": 781.4,
         "psgRatio": 1.12,
         "cashRunway": 169.8
@@ -353,7 +362,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.7,
+        "forwardPe": 27.6,
         "psgRatio": 0.41,
         "cashRunway": null
       },
