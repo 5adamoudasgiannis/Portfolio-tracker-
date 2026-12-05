@@ -68,7 +68,7 @@
       </div>
       <div id="positions-list" class="stack-list"></div>
 
-      <button id="btn-open-dca" class="primary-glow-btn">Smart DCA (Νέα Κατάθεση)</button>
+      <button id="btn-open-dca" class="primary-glow-btn">+ Καταχώρηση Αγοράς (€)</button>
     </section>
 
     <!-- ΣΕΛΙΔΑ 2: WATCHLISTS & RADAR -->
@@ -131,7 +131,7 @@
       <div class="card-panel">
         <div class="panel-head">
           <h3>Επεξεργασία Θέσεων</h3>
-          <span id="target-sum-badge" class="badge-green">Σύνολο: 100%</span>
+          <span id="target-sum-badge" class="badge-green">5 ενεργές θέσεις</span>
         </div>
         <div id="settings-positions-list"></div>
         <button id="btn-add-position" class="btn-outline full-w">+ Προσθήκη Θέσης</button>
@@ -177,23 +177,23 @@
     </section>
   </main>
 
-  <!-- MODAL: SMART DCA -->
+  <!-- MODAL: ΚΑΤΑΧΩΡΗΣΗ ΑΓΟΡΑΣ -->
   <div id="modal-dca" class="modal hidden">
     <div class="modal-content">
       <div class="modal-head">
-        <h3>Smart DCA Κατανομή</h3>
+        <h3>Καταχώρηση Αγοράς (€)</h3>
         <button class="modal-close" data-close="modal-dca">✕</button>
       </div>
       <div class="form-col">
-        <label>Ποσό Νέας Κατάθεσης (€)</label>
-        <input type="number" id="dca-amount" value="100" step="10" />
+        <label>Συνολικό Ποσό Κατάθεσης (€)</label>
+        <input type="number" id="dca-amount" placeholder="π.χ. 100" step="0.01" />
       </div>
       <div id="dca-breakdown" class="dca-list"></div>
       <div class="fx-exposure-wrap">
         <div class="mini-label">Συναλλαγματική Έκθεση Χαρτοφυλακίου</div>
         <div id="fx-exposure-bar" class="fx-bar-text"></div>
       </div>
-      <button id="btn-apply-dca" class="btn-blue full-w">Καταχώριση Κατάθεσης στο Κεφάλαιο</button>
+      <button id="btn-apply-dca" class="btn-blue full-w">Ενημέρωση Θέσεων &amp; Κεφαλαίου</button>
     </div>
   </div>
 
@@ -238,6 +238,6 @@
   </nav>
 
   <script src="screener.js?v=20261205a"></script>
-  <script src="app.js?v=20261205a"></script>
+  <script src="app.js?v=20261205b"></script>
 </body>
 </html>
