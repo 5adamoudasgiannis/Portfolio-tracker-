@@ -1,5 +1,5 @@
 {
-  "updated_at": "05/12 11:31 UTC",
+  "updated_at": "05/12 15:27 UTC",
   "fx": {
     "EUR": 1.0,
     "USD": 1.08131,
@@ -28,6 +28,33 @@
         "3M": -12.92,
         "YTD": 16.86,
         "1Y": 22.71
+      },
+      "fundamentals": {
+        "revGrowth": 8.62,
+        "grossMargin": 40.12,
+        "opMargin": 17.6,
+        "roic": 20.45,
+        "ocf": 5990.0,
+        "capex": 1077.0,
+        "fcf": 4913.0,
+        "capexOcfRatio": 18.0,
+        "netDebtEbitda": 0.28,
+        "currentRatio": 1.43,
+        "interestCov": 29.7,
+        "dilution": -0.98,
+        "forwardPe": 23.1,
+        "psgRatio": 0.4,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-09-30",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [],
+        "missing": [
+          "cashRunway"
+        ]
       }
     },
     "BRK.B": {
@@ -45,6 +72,36 @@
         "3M": 15.0,
         "YTD": 17.13,
         "1Y": 15.39
+      },
+      "fundamentals": {
+        "revGrowth": -3.23,
+        "grossMargin": null,
+        "opMargin": 23.07,
+        "roic": 9.15,
+        "ocf": 45106.0,
+        "capex": 22339.0,
+        "fcf": 22767.0,
+        "capexOcfRatio": 49.5,
+        "netDebtEbitda": -2.14,
+        "currentRatio": null,
+        "interestCov": 19.1,
+        "dilution": 0.03,
+        "forwardPe": 25.5,
+        "psgRatio": null,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-09-30",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [],
+        "missing": [
+          "grossMargin",
+          "currentRatio",
+          "psgRatio",
+          "cashRunway"
+        ]
       }
     },
     "GOOGL": {
@@ -62,6 +119,33 @@
         "3M": -15.68,
         "YTD": -9.27,
         "1Y": -10.94
+      },
+      "fundamentals": {
+        "revGrowth": 15.09,
+        "grossMargin": 60.86,
+        "opMargin": 33.32,
+        "roic": 16.39,
+        "ocf": 179551.0,
+        "capex": 159804.0,
+        "fcf": 19747.0,
+        "capexOcfRatio": 89.0,
+        "netDebtEbitda": -0.39,
+        "currentRatio": 2.79,
+        "interestCov": 51.0,
+        "dilution": 1.35,
+        "forwardPe": 18.7,
+        "psgRatio": 0.49,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-09-30",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [],
+        "missing": [
+          "cashRunway"
+        ]
       }
     },
     "JNJ": {
@@ -79,6 +163,33 @@
         "3M": -2.04,
         "YTD": 32.13,
         "1Y": 35.67
+      },
+      "fundamentals": {
+        "revGrowth": 6.05,
+        "grossMargin": 67.56,
+        "opMargin": 25.7,
+        "roic": 18.36,
+        "ocf": 26159.0,
+        "capex": 6564.0,
+        "fcf": 19595.0,
+        "capexOcfRatio": 25.1,
+        "netDebtEbitda": 1.02,
+        "currentRatio": 1.02,
+        "interestCov": 25.9,
+        "dilution": 0.82,
+        "forwardPe": 23.2,
+        "psgRatio": 1.07,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-09-30",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [],
+        "missing": [
+          "cashRunway"
+        ]
       }
     },
     "NEE": {
@@ -96,6 +207,35 @@
         "3M": 5.58,
         "YTD": 11.21,
         "1Y": 8.27
+      },
+      "fundamentals": {
+        "revGrowth": 10.74,
+        "grossMargin": 60.17,
+        "opMargin": 28.97,
+        "roic": 4.61,
+        "ocf": 14821.0,
+        "capex": 10732.0,
+        "fcf": 4089.0,
+        "capexOcfRatio": 72.4,
+        "netDebtEbitda": 6.43,
+        "currentRatio": 0.53,
+        "interestCov": 1.8,
+        "dilution": 1.32,
+        "forwardPe": 20.0,
+        "psgRatio": 0.59,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-09-30",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [
+          "Interest Expense"
+        ],
+        "missing": [
+          "cashRunway"
+        ]
       }
     },
     "NVDA": {
@@ -107,12 +247,48 @@
       "beta": 2.46,
       "volatility": 53.02,
       "earnings_days": null,
-      "alert_news": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+      "alert_news": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
       "returns": {
         "1M": -30.53,
         "3M": -39.58,
         "YTD": -26.21,
         "1Y": -23.6
+      },
+      "fundamentals": {
+        "revGrowth": 65.47,
+        "grossMargin": 71.07,
+        "opMargin": 60.38,
+        "roic": 42.19,
+        "ocf": 134360.0,
+        "capex": 7354.0,
+        "fcf": 127006.0,
+        "capexOcfRatio": 5.5,
+        "netDebtEbitda": -0.17,
+        "currentRatio": 4.59,
+        "interestCov": 503.4,
+        "dilution": -1.21,
+        "forwardPe": 8.4,
+        "psgRatio": 0.14,
+        "cashRunway": null
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-07-31",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2026-01-31",
+        "annual_fallback": [
+          "EBITDA",
+          "Gross Profit",
+          "Interest Expense",
+          "Operating Income",
+          "Pretax Income",
+          "Reconciled Depreciation",
+          "Tax Provision",
+          "Total Revenue"
+        ],
+        "missing": [
+          "cashRunway"
+        ]
       }
     },
     "RKLB": {
@@ -124,12 +300,37 @@
       "beta": 3.54,
       "volatility": 97.05,
       "earnings_days": null,
-      "alert_news": "Rocket Lab vs. AST SpaceMobile – Why This Analyst Says Buy One Space Stock, While Hold the Other",
+      "alert_news": "2 Things Every Rocket Lab Investor Should Know Heading Into 2027",
       "returns": {
         "1M": 6.8,
         "3M": -12.96,
         "YTD": -26.4,
         "1Y": 14.01
+      },
+      "fundamentals": {
+        "revGrowth": 37.96,
+        "grossMargin": 36.21,
+        "opMargin": -27.64,
+        "roic": -3.32,
+        "ocf": -191.8,
+        "capex": 133.8,
+        "fcf": -325.6,
+        "capexOcfRatio": 999.0,
+        "netDebtEbitda": 0.0,
+        "currentRatio": 8.55,
+        "interestCov": -10.5,
+        "dilution": 23.37,
+        "forwardPe": 781.4,
+        "psgRatio": 1.12,
+        "cashRunway": 169.8
+      },
+      "fundamentals_meta": {
+        "as_of": "2026-09-30",
+        "financial_currency": "USD",
+        "rev_growth_basis": "annual_yoy",
+        "rev_growth_period_end": "2025-12-31",
+        "annual_fallback": [],
+        "missing": []
       }
     }
   },
