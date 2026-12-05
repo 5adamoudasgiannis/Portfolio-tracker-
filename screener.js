@@ -70,8 +70,7 @@ async function callGeminiEndpoint(prompt, apiKey) {
       "x-goog-api-key": apiKey.trim()
     },
     body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }]
+      contents: [{ parts: [{ text: prompt }] }]
     })
   });
 
@@ -91,7 +90,7 @@ async function analyzeTickerWithGemini(ticker, apiKey) {
     if (Date.now() - parsed.ts < 86400000) return parsed.data;
   }
 
-  const prompt = `Αναζήτησε τα πιο πρόσφατα TTM χρηματοοικονομικά στοιχεία για την εισηγμένη εταιρεία "${ticker}".
+  const prompt = `Δώσε τα πιο πρόσφατα γνωστά TTM χρηματοοικονομικά στοιχεία για την εισηγμένη εταιρεία "${ticker}".
 Επίστρεψε ΑΠΟΚΛΕΙΣΤΙΚΑ ένα JSON block σε μορφή \`\`\`json ... \`\`\` με ακριβώς αυτά τα κλειδιά (αριθμοί μόνο, χωρίς σύμβολα):
 {
   "name": "Πλήρες όνομα εταιρείας",
