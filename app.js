@@ -386,6 +386,17 @@ async function runScreener(rawTicker) {
   }
 }
 
+function formatMetricUnit(unit, rawVal) {
+  const num = parseFloat(rawVal) || 0;
+  if (unit === "M") {
+    if (Math.abs(num) >= 1000) {
+      return `${(num / 1000).toFixed(2)} B`;
+    }
+    return "M";
+  }
+  return unit || "";
+}
+
 function renderScreenerOutput() {
   if (!activeScreenerResult) return;
   const verdict = evaluateScreenerVerdict(activeScreenerResult);
@@ -394,12 +405,20 @@ function renderScreenerOutput() {
   vEl.innerHTML = `${verdict.title}<div style="font-size:0.78rem;font-weight:400;margin-top:4px;">${verdict.reason}</div>`;
 
   document.getElementById("screener-ai-text").textContent = activeScreenerResult.aiComment || "";
-  document.getElementById("screener-metrics-grid").innerHTML = SCREENER_FIELDS.map(f => `
-    <div class="metric-edit-item">
-      <label>${f.label}</label>
-      <input type="number" step="0.1" data-mkey="${f.key}" value="${activeScreenerResult[f.key] ?? 0}" />
-    </div>
-  `).join("");
+  document.getElementById("screener-metrics-grid").innerHTML = SCREENER_FIELDS.map(f => {
+    const val = activeScreenerResult[f.key] ?? 0;
+    const badgeText = formatMetricUnit(f.unit, val);
+    return `
+      <div class="metric-edit-item">
+        <label>${f.label}</label>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <input type="number" step="0.1" data-mkey="${f.key}" data-unit="${f.unit || ""}" value="${val}" style="flex:1;min-width:0;"
+            oninput="this.nextElementSibling.textContent = formatMetricUnit(this.dataset.unit, this.value)" />
+          <span style="font-size:0.78rem;font-weight:600;color:#60a5fa;white-space:nowrap;">${badgeText}</span>
+        </div>
+      </div>
+    `;
+  }).join("");
 
   const allTickers = [...new Set([
     ...userState.positions.map(p => p.ticker),
