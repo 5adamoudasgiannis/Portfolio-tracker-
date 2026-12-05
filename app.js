@@ -359,6 +359,30 @@ function renderRecentChips() {
     .join("");
 }
 
+function formatMetricValue(key, rawVal) {
+  let num = parseFloat(rawVal);
+  if (isNaN(num)) return rawVal;
+  if (["ocf", "capex", "fcf"].includes(key)) {
+    if (Math.abs(num) >= 1000000) num = num / 1000000;
+    if (Math.abs(num) >= 1000) {
+      return `${parseFloat((num / 1000).toFixed(1))}B`;
+    }
+    return `${parseFloat(num.toFixed(1))}M`;
+  }
+  return num;
+}
+
+function parseMetricInput(key, rawStr) {
+  const str = String(rawStr).trim().toUpperCase();
+  if (["ocf", "capex", "fcf"].includes(key)) {
+    const num = parseFloat(str.replace(/[^0-9.-]/g, "")) || 0;
+    if (str.endsWith("B")) return num * 1000;
+    if (Math.abs(num) >= 1000000) return num / 1000000;
+    return num;
+  }
+  return parseFloat(str) || 0;
+}
+
 async function runScreener(rawTicker) {
   const ticker = rawTicker.trim().toUpperCase();
   if (!ticker) return;
@@ -374,6 +398,11 @@ async function runScreener(rawTicker) {
 
   try {
     const data = await analyzeTickerWithGemini(ticker, apiKey);
+    ["ocf", "capex", "fcf"].forEach(k => {
+      if (typeof data[k] === "number" && Math.abs(data[k]) >= 1000000) {
+        data[k] = data[k] / 1000000;
+      }
+    });
     activeScreenerResult = { ticker, ...data };
     const recent = [ticker, ...JSON.parse(localStorage.getItem("scr_recent") || "[]").filter(t => t !== ticker)].slice(0, 6);
     localStorage.setItem("scr_recent", JSON.stringify(recent));
@@ -386,17 +415,6 @@ async function runScreener(rawTicker) {
   }
 }
 
-function formatMetricUnit(unit, rawVal) {
-  const num = parseFloat(rawVal) || 0;
-  if (unit === "M") {
-    if (Math.abs(num) >= 1000) {
-      return `${(num / 1000).toFixed(2)} B`;
-    }
-    return "M";
-  }
-  return unit || "";
-}
-
 function renderScreenerOutput() {
   if (!activeScreenerResult) return;
   const verdict = evaluateScreenerVerdict(activeScreenerResult);
@@ -406,16 +424,12 @@ function renderScreenerOutput() {
 
   document.getElementById("screener-ai-text").textContent = activeScreenerResult.aiComment || "";
   document.getElementById("screener-metrics-grid").innerHTML = SCREENER_FIELDS.map(f => {
-    const val = activeScreenerResult[f.key] ?? 0;
-    const badgeText = formatMetricUnit(f.unit, val);
+    const isCash = ["ocf", "capex", "fcf"].includes(f.key);
+    const displayVal = formatMetricValue(f.key, activeScreenerResult[f.key] ?? 0);
     return `
       <div class="metric-edit-item">
         <label>${f.label}</label>
-        <div style="display:flex;align-items:center;gap:6px;">
-          <input type="number" step="0.1" data-mkey="${f.key}" data-unit="${f.unit || ""}" value="${val}" style="flex:1;min-width:0;"
-            oninput="this.nextElementSibling.textContent = formatMetricUnit(this.dataset.unit, this.value)" />
-          <span style="font-size:0.78rem;font-weight:600;color:#60a5fa;white-space:nowrap;">${badgeText}</span>
-        </div>
+        <input type="${isCash ? "text" : "number"}" step="0.1" data-mkey="${f.key}" value="${displayVal}" />
       </div>
     `;
   }).join("");
@@ -501,7 +515,7 @@ function setupListeners() {
   document.getElementById("btn-recalc-screener").addEventListener("click", () => {
     if (!activeScreenerResult) return;
     document.querySelectorAll("#screener-metrics-grid input").forEach(inp => {
-      activeScreenerResult[inp.dataset.mkey] = parseFloat(inp.value) || 0;
+      activeScreenerResult[inp.dataset.mkey] = parseMetricInput(inp.dataset.mkey, inp.value);
     });
     renderScreenerOutput();
   });
