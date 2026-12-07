@@ -1,10 +1,10 @@
 {
-  "updated_at": "05/12 16:48 UTC",
+  "updated_at": "07/12 10:43 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.08131,
-    "GBP": 0.83391,
-    "CHF": 0.9231
+    "USD": 1.08648,
+    "GBP": 0.83575,
+    "CHF": 0.92469
   },
   "sp500": {
     "1M": -5.09,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.52,
-      "price_eur": 76.3948,
-      "day_chg": -1.48,
+      "price": 70.0,
+      "price_eur": 75.701,
+      "day_chg": -0.74,
       "beta": 1.05,
-      "volatility": 31.39,
+      "volatility": 31.44,
       "earnings_days": null,
-      "alert_news": "ABB shares rise 2% as Citi sees datacentre slowdown fears overdone",
+      "alert_news": "What ABB Holders Got Right",
       "returns": {
-        "1M": 4.47,
-        "3M": -12.92,
-        "YTD": 16.86,
-        "1Y": 22.71
+        "1M": 4.51,
+        "3M": -10.62,
+        "YTD": 16.0,
+        "1Y": 19.83
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 23.1,
+        "forwardPe": 22.9,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 581.95,
-      "price_eur": 538.1898,
+      "price_eur": 535.6288,
       "day_chg": 1.3,
       "beta": 0.07,
       "volatility": 15.21,
       "earnings_days": null,
-      "alert_news": "Warren Buffett Finished Buying This Stock 31 Years Ago. Here's Why It's My Top Dividend Stock to Buy for 2027.",
+      "alert_news": "'Never bet against America': Warren Buffett bought his first stock with the Dow at 99, then bet billions on the US in the 2008 panic",
       "returns": {
         "1M": 0.49,
         "3M": 15.0,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 285.39,
-      "price_eur": 263.9299,
+      "price_eur": 262.674,
       "day_chg": -2.17,
       "beta": 1.26,
       "volatility": 34.62,
       "earnings_days": null,
-      "alert_news": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "alert_news": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
       "returns": {
         "1M": -1.23,
         "3M": -15.68,
@@ -152,12 +152,12 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 268.29,
-      "price_eur": 248.1157,
+      "price_eur": 246.9351,
       "day_chg": 1.48,
       "beta": -0.06,
       "volatility": 21.75,
       "earnings_days": null,
-      "alert_news": "AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors?",
+      "alert_news": "4 Healthcare Dividend Stocks for the Week Ahead",
       "returns": {
         "1M": -2.42,
         "3M": -2.04,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 87.44,
-      "price_eur": 80.8649,
+      "price_eur": 80.4801,
       "day_chg": 0.0,
       "beta": 0.08,
       "volatility": 21.29,
       "earnings_days": null,
-      "alert_news": "How Many Shares of NextEra Energy, IDACORP or TXNM Energy Pay $1,000 a Month in Dividends?",
+      "alert_news": "Edison Pays a Bigger Dividend, but Dominion Energy May Be the Better Retirement Stock",
       "returns": {
         "1M": -0.42,
         "3M": 5.58,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 138.81,
-      "price_eur": 128.3721,
+      "price_eur": 127.7612,
       "day_chg": -7.81,
       "beta": 2.46,
       "volatility": 53.02,
       "earnings_days": null,
-      "alert_news": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
+      "alert_news": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
       "returns": {
         "1M": -30.53,
         "3M": -39.58,
@@ -295,12 +295,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 55.93,
-      "price_eur": 51.7243,
+      "price_eur": 51.4782,
       "day_chg": -6.98,
       "beta": 3.54,
       "volatility": 97.05,
       "earnings_days": null,
-      "alert_news": "2 Space Stocks That Could Make You Richer in 2027",
+      "alert_news": "Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative Pick to the Test",
       "returns": {
         "1M": 6.8,
         "3M": -12.96,
@@ -336,18 +336,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.06,
-      "price_eur": 16.8627,
-      "day_chg": -1.29,
+      "price": 13.86,
+      "price_eur": 16.5791,
+      "day_chg": -1.46,
       "beta": 1.27,
-      "volatility": 39.74,
+      "volatility": 39.8,
       "earnings_days": null,
-      "alert_news": "The untold stories of Warren Buffett (told by his student)",
+      "alert_news": "European Indexes Largely Fall as AI Stocks Weaken",
       "returns": {
-        "1M": 13.44,
-        "3M": -5.05,
-        "YTD": 17.49,
-        "1Y": 26.58
+        "1M": 9.86,
+        "3M": -4.16,
+        "YTD": 15.77,
+        "1Y": 25.29
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -362,8 +362,8 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.6,
-        "psgRatio": 0.41,
+        "forwardPe": 27.2,
+        "psgRatio": 0.4,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -416,6 +416,20 @@
         "NVDA": 128.3721,
         "RKLB": 51.7243,
         "RR.L": 16.8627
+      },
+      "sp500": 7297.06982421875
+    },
+    {
+      "date": "2026-12-07",
+      "prices_eur": {
+        "ABBN.SW": 75.701,
+        "BRK.B": 535.6288,
+        "GOOGL": 262.674,
+        "JNJ": 246.9351,
+        "NEE": 80.4801,
+        "NVDA": 127.7612,
+        "RKLB": 51.4782,
+        "RR.L": 16.5791
       },
       "sp500": 7297.06982421875
     }
