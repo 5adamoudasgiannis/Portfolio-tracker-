@@ -1,33 +1,33 @@
 {
-  "updated_at": "07/12 16:31 UTC",
+  "updated_at": "07/12 22:28 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.08719,
-    "GBP": 0.83641,
-    "CHF": 0.92639
+    "USD": 1.08731,
+    "GBP": 0.83615,
+    "CHF": 0.92636
   },
   "sp500": {
-    "1M": -1.86,
-    "3M": -5.95,
-    "YTD": 5.23,
-    "1Y": 5.41
+    "1M": -1.78,
+    "3M": -5.88,
+    "YTD": 5.31,
+    "1Y": 5.49
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 69.34,
-      "price_eur": 74.8497,
-      "day_chg": -1.67,
+      "price": 69.4,
+      "price_eur": 74.9169,
+      "day_chg": -1.59,
       "beta": 1.05,
       "volatility": 31.48,
       "earnings_days": null,
       "alert_news": "What ABB Holders Got Right",
       "returns": {
-        "1M": 3.52,
-        "3M": -11.47,
-        "YTD": 14.9,
-        "1Y": 18.7
+        "1M": 3.61,
+        "3M": -11.39,
+        "YTD": 15.0,
+        "1Y": 18.8
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 22.7,
+        "forwardPe": 22.8,
         "psgRatio": 0.39,
         "cashRunway": null
       },
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 576.23,
-      "price_eur": 530.0214,
-      "day_chg": -0.98,
+      "price": 576.28,
+      "price_eur": 530.0053,
+      "day_chg": -0.97,
       "beta": 0.07,
       "volatility": 15.18,
       "earnings_days": null,
       "alert_news": "Why John Morgan spends $700M a year on advertising his law firm",
       "returns": {
-        "1M": 0.68,
-        "3M": 13.92,
-        "YTD": 15.98,
-        "1Y": 15.89
+        "1M": 0.69,
+        "3M": 13.93,
+        "YTD": 15.99,
+        "1Y": 15.9
       },
       "fundamentals": {
         "revGrowth": -3.23,
@@ -85,7 +85,7 @@
         "netDebtEbitda": -2.14,
         "currentRatio": null,
         "interestCov": 19.1,
-        "dilution": 0.03,
+        "dilution": -1.34,
         "forwardPe": 25.3,
         "psgRatio": null,
         "cashRunway": null
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 288.98,
-      "price_eur": 265.8045,
-      "day_chg": 1.26,
-      "beta": 1.24,
-      "volatility": 34.57,
+      "price": 287.75,
+      "price_eur": 264.6439,
+      "day_chg": 0.83,
+      "beta": 1.25,
+      "volatility": 34.56,
       "earnings_days": null,
-      "alert_news": "IBM Well Positioned to Benefit From Transition to Post-Quantum Cryptography, Wedbush Says",
+      "alert_news": "Wall Street is sorting the AI trade by who can pay for it",
       "returns": {
-        "1M": 2.27,
-        "3M": -14.59,
-        "YTD": -8.13,
-        "1Y": -7.71
+        "1M": 1.83,
+        "3M": -14.96,
+        "YTD": -8.52,
+        "1Y": -8.1
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -129,11 +129,11 @@
         "capex": 159804.0,
         "fcf": 19747.0,
         "capexOcfRatio": 89.0,
-        "netDebtEbitda": -0.39,
+        "netDebtEbitda": -0.65,
         "currentRatio": 2.79,
         "interestCov": 51.0,
-        "dilution": 1.35,
-        "forwardPe": 18.9,
+        "dilution": 1.8,
+        "forwardPe": 18.7,
         "psgRatio": 0.5,
         "cashRunway": null
       },
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 268.08,
-      "price_eur": 246.5806,
-      "day_chg": -0.08,
+      "price": 267.91,
+      "price_eur": 246.3971,
+      "day_chg": -0.14,
       "beta": -0.06,
       "volatility": 21.75,
       "earnings_days": null,
-      "alert_news": "I Bonds Now Pay 5.51%, Raising the Bar for 6 Popular Dividend Stocks",
+      "alert_news": "Billionaire Prem Watsa’s Fairfax Made Equinox Gold Its Largest Holding at 24.5%, While Orla Mining and Johnson & Johnson Dropped Out",
       "returns": {
-        "1M": -1.07,
-        "3M": 0.11,
-        "YTD": 32.02,
-        "1Y": 35.78
+        "1M": -1.13,
+        "3M": 0.05,
+        "YTD": 31.94,
+        "1Y": 35.69
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -173,10 +173,10 @@
         "capex": 6564.0,
         "fcf": 19595.0,
         "capexOcfRatio": 25.1,
-        "netDebtEbitda": 1.02,
+        "netDebtEbitda": 0.79,
         "currentRatio": 1.02,
         "interestCov": 25.9,
-        "dilution": 0.82,
+        "dilution": 0.04,
         "forwardPe": 23.2,
         "psgRatio": 1.07,
         "cashRunway": null
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 86.93,
-      "price_eur": 79.9584,
-      "day_chg": -0.58,
+      "price": 87.03,
+      "price_eur": 80.0416,
+      "day_chg": -0.47,
       "beta": 0.08,
       "volatility": 21.06,
       "earnings_days": null,
-      "alert_news": "Edison Pays a Bigger Dividend, but Dominion Energy May Be the Better Retirement Stock",
+      "alert_news": "3 Funds With Electric Utilities Exposure After Data Center Tariff Doubts",
       "returns": {
-        "1M": -0.77,
-        "3M": 4.46,
-        "YTD": 10.56,
-        "1Y": 11.09
+        "1M": -0.66,
+        "3M": 4.58,
+        "YTD": 10.69,
+        "1Y": 11.21
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,10 +217,10 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.43,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
-        "dilution": 1.32,
+        "dilution": 0.71,
         "forwardPe": 19.9,
         "psgRatio": 0.59,
         "cashRunway": null
@@ -241,32 +241,32 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 130.61,
-      "price_eur": 120.1355,
-      "day_chg": -5.91,
+      "price": 130.87,
+      "price_eur": 120.3613,
+      "day_chg": -5.72,
       "beta": 2.48,
-      "volatility": 53.31,
+      "volatility": 53.29,
       "earnings_days": null,
-      "alert_news": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+      "alert_news": "What Vance's call for stronger export controls could mean for open source AI",
       "returns": {
-        "1M": -27.96,
-        "3M": -41.98,
-        "YTD": -30.57,
-        "1Y": -29.33
+        "1M": -27.82,
+        "3M": -41.87,
+        "YTD": -30.43,
+        "1Y": -29.19
       },
       "fundamentals": {
         "revGrowth": 65.47,
-        "grossMargin": 71.07,
-        "opMargin": 60.38,
-        "roic": 42.19,
+        "grossMargin": 74.67,
+        "opMargin": 65.21,
+        "roic": 63.23,
         "ocf": 134360.0,
         "capex": 7354.0,
         "fcf": 127006.0,
         "capexOcfRatio": 5.5,
-        "netDebtEbitda": -0.17,
+        "netDebtEbitda": -0.11,
         "currentRatio": 4.59,
-        "interestCov": 503.4,
-        "dilution": -1.21,
+        "interestCov": 426.7,
+        "dilution": -0.82,
         "forwardPe": 7.9,
         "psgRatio": 0.13,
         "cashRunway": null
@@ -276,16 +276,7 @@
         "financial_currency": "USD",
         "rev_growth_basis": "annual_yoy",
         "rev_growth_period_end": "2026-01-31",
-        "annual_fallback": [
-          "EBITDA",
-          "Gross Profit",
-          "Interest Expense",
-          "Operating Income",
-          "Pretax Income",
-          "Reconciled Depreciation",
-          "Tax Provision",
-          "Total Revenue"
-        ],
+        "annual_fallback": [],
         "missing": [
           "cashRunway"
         ]
@@ -294,18 +285,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 54.54,
-      "price_eur": 50.166,
-      "day_chg": -2.49,
+      "price": 54.49,
+      "price_eur": 50.1145,
+      "day_chg": -2.57,
       "beta": 3.55,
-      "volatility": 96.96,
+      "volatility": 96.97,
       "earnings_days": null,
-      "alert_news": "Why Nvidia, Amazon, and OpenAI Are Buying Blue Origin Stock",
+      "alert_news": "Scott Galloway Wants SpaceX Nationalized: Musk Controls “Two-Thirds of the Active Satellites”",
       "returns": {
-        "1M": 18.59,
-        "3M": -17.2,
-        "YTD": -28.23,
-        "1Y": 5.78
+        "1M": 18.48,
+        "3M": -17.28,
+        "YTD": -28.29,
+        "1Y": 5.68
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +310,8 @@
         "netDebtEbitda": 0.0,
         "currentRatio": 8.55,
         "interestCov": -10.5,
-        "dilution": 23.37,
-        "forwardPe": 761.9,
+        "dilution": 25.44,
+        "forwardPe": 761.2,
         "psgRatio": 1.1,
         "cashRunway": 169.8
       },
@@ -336,18 +327,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 13.7,
-      "price_eur": 16.3783,
-      "day_chg": -2.58,
+      "price": 13.76,
+      "price_eur": 16.4564,
+      "day_chg": -2.15,
       "beta": 1.27,
-      "volatility": 39.86,
+      "volatility": 39.83,
       "earnings_days": null,
       "alert_news": "London’s FTSE 100 Extends Gains, on Pace for Record",
       "returns": {
-        "1M": 8.62,
-        "3M": -5.25,
-        "YTD": 14.45,
-        "1Y": 23.87
+        "1M": 9.1,
+        "3M": -4.83,
+        "YTD": 14.96,
+        "1Y": 24.42
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -358,11 +349,11 @@
         "capex": 985.0,
         "fcf": 3580.0,
         "capexOcfRatio": 21.6,
-        "netDebtEbitda": -0.27,
+        "netDebtEbitda": -0.3,
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 26.9,
+        "forwardPe": 27.1,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -422,16 +413,16 @@
     {
       "date": "2026-12-07",
       "prices_eur": {
-        "ABBN.SW": 74.8497,
-        "BRK.B": 530.0214,
-        "GOOGL": 265.8045,
-        "JNJ": 246.5806,
-        "NEE": 79.9584,
-        "NVDA": 120.1355,
-        "RKLB": 50.166,
-        "RR.L": 16.3783
+        "ABBN.SW": 74.9169,
+        "BRK.B": 530.0053,
+        "GOOGL": 264.6439,
+        "JNJ": 246.3971,
+        "NEE": 80.0416,
+        "NVDA": 120.3613,
+        "RKLB": 50.1145,
+        "RR.L": 16.4564
       },
-      "sp500": 7217.0498046875
+      "sp500": 7222.5400390625
     }
   ]
 }
