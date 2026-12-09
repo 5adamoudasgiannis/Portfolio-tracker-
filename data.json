@@ -1,10 +1,10 @@
 {
-  "updated_at": "08/12 22:23 UTC",
+  "updated_at": "09/12 11:10 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.08672,
-    "GBP": 0.8345,
-    "CHF": 0.9295
+    "USD": 1.08696,
+    "GBP": 0.83418,
+    "CHF": 0.92971
   },
   "sp500": {
     "1M": -1.62,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 69.2,
-      "price_eur": 74.4486,
-      "day_chg": -0.29,
+      "price": 68.76,
+      "price_eur": 73.9585,
+      "day_chg": -0.64,
       "beta": 1.05,
-      "volatility": 31.42,
+      "volatility": 31.41,
       "earnings_days": null,
-      "alert_news": "What ABB Holders Got Right",
+      "alert_news": "What Is ABB (SWX:ABBN) Gaining From Its New U.S. Metal Printing Cell?",
       "returns": {
-        "1M": 0.87,
-        "3M": -11.12,
-        "YTD": 14.67,
-        "1Y": 18.46
+        "1M": -0.32,
+        "3M": -12.59,
+        "YTD": 13.94,
+        "1Y": 18.91
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 22.7,
+        "forwardPe": 22.6,
         "psgRatio": 0.39,
         "cashRunway": null
       },
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 577.37,
-      "price_eur": 531.296,
+      "price_eur": 531.1787,
       "day_chg": 0.19,
       "beta": 0.07,
       "volatility": 15.13,
       "earnings_days": null,
-      "alert_news": "The World Just Lost the Greatest Investor. Here Are Warren Buffett's Most Timeless Investing Lessons.",
+      "alert_news": "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.",
       "returns": {
         "1M": 1.14,
         "3M": 13.94,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 284.55,
-      "price_eur": 261.843,
+      "price_eur": 261.7852,
       "day_chg": -1.11,
       "beta": 1.24,
       "volatility": 34.56,
       "earnings_days": null,
-      "alert_news": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+      "alert_news": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
       "returns": {
         "1M": -0.0,
         "3M": -13.88,
@@ -133,7 +133,7 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.8,
-        "forwardPe": 18.6,
+        "forwardPe": 18.5,
         "psgRatio": 0.49,
         "cashRunway": null
       },
@@ -152,12 +152,12 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 267.84,
-      "price_eur": 246.4664,
+      "price_eur": 246.412,
       "day_chg": -0.03,
       "beta": -0.06,
       "volatility": 21.73,
       "earnings_days": null,
-      "alert_news": "Johnson & Johnson Targets $100 Billion in Drug Sales by 2032, Double-Digit Growth in 2029",
+      "alert_news": "Hedge Funds are Bullish on This Robotics and Automation Stock Heading into 2027",
       "returns": {
         "1M": -2.55,
         "3M": 0.78,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 85.39,
-      "price_eur": 78.5759,
+      "price_eur": 78.5585,
       "day_chg": -1.88,
       "beta": 0.07,
       "volatility": 21.12,
       "earnings_days": null,
-      "alert_news": "Sector Update: Energy Stocks Rise Late Afternoon",
+      "alert_news": "NextEra, Dominion Strike $499 Million South Carolina Merger Settlement",
       "returns": {
         "1M": -1.07,
         "3M": 4.07,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.66,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 0.71,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 129.86,
-      "price_eur": 119.4972,
+      "price_eur": 119.4708,
       "day_chg": -0.77,
       "beta": 2.48,
       "volatility": 53.29,
       "earnings_days": null,
-      "alert_news": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+      "alert_news": "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most",
       "returns": {
         "1M": -30.31,
         "3M": -41.78,
@@ -286,12 +286,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 57.14,
-      "price_eur": 52.5802,
+      "price_eur": 52.5686,
       "day_chg": 4.86,
       "beta": 3.56,
       "volatility": 97.02,
       "earnings_days": null,
-      "alert_news": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+      "alert_news": "RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $37M Price Tag",
       "returns": {
         "1M": 7.67,
         "3M": -9.4,
@@ -327,18 +327,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 13.84,
-      "price_eur": 16.5872,
-      "day_chg": 0.6,
+      "price": 13.98,
+      "price_eur": 16.7614,
+      "day_chg": 1.01,
       "beta": 1.27,
-      "volatility": 39.76,
+      "volatility": 39.77,
       "earnings_days": null,
       "alert_news": "Deutsche Bank names five European aerospace, defence stocks to buy for 2027",
       "returns": {
-        "1M": 4.82,
-        "3M": -3.2,
-        "YTD": 15.65,
-        "1Y": 25.85
+        "1M": 5.06,
+        "3M": -3.88,
+        "YTD": 16.82,
+        "1Y": 27.53
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -353,8 +353,8 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.2,
-        "psgRatio": 0.4,
+        "forwardPe": 27.6,
+        "psgRatio": 0.41,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -435,6 +435,20 @@
         "NVDA": 119.4972,
         "RKLB": 52.5802,
         "RR.L": 16.5872
+      },
+      "sp500": 7257.080078125
+    },
+    {
+      "date": "2026-12-09",
+      "prices_eur": {
+        "ABBN.SW": 73.9585,
+        "BRK.B": 531.1787,
+        "GOOGL": 261.7852,
+        "JNJ": 246.412,
+        "NEE": 78.5585,
+        "NVDA": 119.4708,
+        "RKLB": 52.5686,
+        "RR.L": 16.7614
       },
       "sp500": 7257.080078125
     }
