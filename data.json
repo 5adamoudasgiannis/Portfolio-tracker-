@@ -1,10 +1,10 @@
 {
-  "updated_at": "09/12 22:35 UTC",
+  "updated_at": "10/12 11:05 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.08956,
-    "GBP": 0.83452,
-    "CHF": 0.92911
+    "USD": 1.08755,
+    "GBP": 0.83429,
+    "CHF": 0.93336
   },
   "sp500": {
     "1M": -3.87,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 69.6,
-      "price_eur": 74.9104,
-      "day_chg": 0.58,
+      "price": 69.9,
+      "price_eur": 74.8907,
+      "day_chg": 0.43,
       "beta": 1.05,
       "volatility": 31.4,
       "earnings_days": null,
       "alert_news": "What Is ABB (SWX:ABBN) Gaining From Its New U.S. Metal Printing Cell?",
       "returns": {
-        "1M": 0.9,
-        "3M": -11.52,
-        "YTD": 15.33,
-        "1Y": 20.36
+        "1M": -1.13,
+        "3M": -7.34,
+        "YTD": 15.83,
+        "1Y": 20.55
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,8 +42,8 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 22.9,
-        "psgRatio": 0.39,
+        "forwardPe": 23.0,
+        "psgRatio": 0.4,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 571.49,
-      "price_eur": 524.5145,
+      "price_eur": 525.4839,
       "day_chg": -1.02,
       "beta": 0.07,
       "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "$1,000 Invested in Berkshire Hathaway When Warren Buffett Took Control Is Worth About $70 Million Today",
+      "alert_news": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
       "returns": {
         "1M": -0.65,
         "3M": 12.72,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 282.54,
-      "price_eur": 259.3157,
+      "price_eur": 259.795,
       "day_chg": -0.71,
       "beta": 1.24,
       "volatility": 34.55,
       "earnings_days": null,
-      "alert_news": "Salesforce (CRM) Unveiled Geminiforce For AI Workflows Across Enterprise Apps",
+      "alert_news": "Why the Fed may be 'fighting the wrong battle' with higher rates",
       "returns": {
         "1M": -1.87,
         "3M": -14.99,
@@ -152,12 +152,12 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 266.58,
-      "price_eur": 244.6676,
+      "price_eur": 245.1198,
       "day_chg": -0.47,
       "beta": -0.07,
       "volatility": 21.5,
       "earnings_days": null,
-      "alert_news": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
+      "alert_news": "J&J's stock slides again after another big long-term promise",
       "returns": {
         "1M": -5.03,
         "3M": 0.59,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 84.91,
-      "price_eur": 77.9305,
+      "price_eur": 78.0746,
       "day_chg": -0.56,
       "beta": 0.07,
       "volatility": 21.03,
       "earnings_days": null,
-      "alert_news": "What Could Lift PG&E (PCG) Stock?",
+      "alert_news": "Dominion Energy (D) Reaches Deal To End V.C. Summer Charge Early",
       "returns": {
         "1M": -1.53,
         "3M": 3.75,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.73,
+        "netDebtEbitda": 6.66,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 0.71,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 132.82,
-      "price_eur": 121.9024,
+      "price_eur": 122.1277,
       "day_chg": 2.28,
       "beta": 2.49,
       "volatility": 53.34,
       "earnings_days": null,
-      "alert_news": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
+      "alert_news": "Nvidia-backed CoreWeave prepares for an AI winter",
       "returns": {
         "1M": -25.54,
         "3M": -39.08,
@@ -286,12 +286,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 58.06,
-      "price_eur": 53.2876,
+      "price_eur": 53.3861,
       "day_chg": 1.61,
       "beta": 3.54,
       "volatility": 96.74,
       "earnings_days": null,
-      "alert_news": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
+      "alert_news": "Cathie Wood makes a surprising shift from Nvidia to AMD",
       "returns": {
         "1M": -1.36,
         "3M": -6.29,
@@ -327,18 +327,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.15,
-      "price_eur": 16.9559,
-      "day_chg": 2.23,
+      "price": 14.25,
+      "price_eur": 17.0828,
+      "day_chg": 0.72,
       "beta": 1.27,
       "volatility": 39.81,
       "earnings_days": null,
       "alert_news": "Deutsche Bank names five European aerospace, defence stocks to buy for 2027",
       "returns": {
-        "1M": 6.33,
-        "3M": -2.72,
-        "YTD": 18.22,
-        "1Y": 29.06
+        "1M": 6.15,
+        "3M": 0.1,
+        "YTD": 19.07,
+        "1Y": 27.95
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -353,7 +353,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.9,
+        "forwardPe": 28.0,
         "psgRatio": 0.41,
         "cashRunway": null
       },
@@ -449,6 +449,20 @@
         "NVDA": 121.9024,
         "RKLB": 53.2876,
         "RR.L": 16.9559
+      },
+      "sp500": 7258.06982421875
+    },
+    {
+      "date": "2026-12-10",
+      "prices_eur": {
+        "ABBN.SW": 74.8907,
+        "BRK.B": 525.4839,
+        "GOOGL": 259.795,
+        "JNJ": 245.1198,
+        "NEE": 78.0746,
+        "NVDA": 122.1277,
+        "RKLB": 53.3861,
+        "RR.L": 17.0828
       },
       "sp500": 7258.06982421875
     }
