@@ -1,23 +1,23 @@
 {
-  "updated_at": "11/12 16:58 UTC",
+  "updated_at": "11/12 22:35 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07921,
-    "GBP": 0.83523,
-    "CHF": 0.92973
+    "USD": 1.0791,
+    "GBP": 0.83445,
+    "CHF": 0.93012
   },
   "sp500": {
-    "1M": -6.78,
-    "3M": -6.78,
-    "YTD": 3.57,
-    "1Y": 4.04
+    "1M": -7.26,
+    "3M": -7.27,
+    "YTD": 3.03,
+    "1Y": 3.5
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 68.24,
-      "price_eur": 73.3977,
+      "price_eur": 73.3669,
       "day_chg": -1.61,
       "beta": 1.05,
       "volatility": 31.45,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 561.77,
-      "price_eur": 520.5382,
-      "day_chg": -0.32,
-      "beta": 0.08,
-      "volatility": 15.17,
+      "price": 560.72,
+      "price_eur": 519.6182,
+      "day_chg": -0.5,
+      "beta": 0.09,
+      "volatility": 15.19,
       "earnings_days": null,
-      "alert_news": "Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis",
+      "alert_news": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
       "returns": {
-        "1M": -4.5,
-        "3M": 9.09,
-        "YTD": 13.07,
-        "1Y": 12.46
+        "1M": -4.68,
+        "3M": 8.89,
+        "YTD": 12.85,
+        "1Y": 12.25
       },
       "fundamentals": {
         "revGrowth": -3.23,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 268.27,
-      "price_eur": 248.58,
-      "day_chg": -1.36,
-      "beta": 1.24,
-      "volatility": 34.63,
+      "price": 268.85,
+      "price_eur": 249.1428,
+      "day_chg": -1.15,
+      "beta": 1.25,
+      "volatility": 34.67,
       "earnings_days": null,
-      "alert_news": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus Heading Into Noon Trading",
+      "alert_news": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
       "returns": {
-        "1M": -8.51,
-        "3M": -23.16,
-        "YTD": -14.64,
-        "1Y": -13.03
+        "1M": -8.31,
+        "3M": -22.99,
+        "YTD": -14.46,
+        "1Y": -12.84
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 261.54,
-      "price_eur": 242.3439,
-      "day_chg": 1.69,
+      "price": 258.48,
+      "price_eur": 239.533,
+      "day_chg": 0.5,
       "beta": -0.02,
-      "volatility": 21.77,
+      "volatility": 21.75,
       "earnings_days": null,
-      "alert_news": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here’s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+      "alert_news": "Citi survey shows EP market share expectations for medtech players",
       "returns": {
-        "1M": -6.26,
-        "3M": -1.31,
-        "YTD": 28.8,
-        "1Y": 26.23
+        "1M": -7.36,
+        "3M": -2.46,
+        "YTD": 27.3,
+        "1Y": 24.75
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,8 +177,8 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.04,
-        "forwardPe": 23.2,
-        "psgRatio": 1.05,
+        "forwardPe": 22.9,
+        "psgRatio": 1.04,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 81.31,
-      "price_eur": 75.3421,
-      "day_chg": -1.36,
+      "price": 80.04,
+      "price_eur": 74.1729,
+      "day_chg": -2.9,
       "beta": 0.1,
-      "volatility": 21.24,
+      "volatility": 21.43,
       "earnings_days": null,
       "alert_news": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here’s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
       "returns": {
-        "1M": -4.75,
-        "3M": 0.34,
-        "YTD": 3.42,
-        "1Y": 2.5
+        "1M": -6.24,
+        "3M": -1.23,
+        "YTD": 1.8,
+        "1Y": 0.9
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,12 +217,12 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.66,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 0.71,
-        "forwardPe": 18.6,
-        "psgRatio": 0.55,
+        "forwardPe": 18.3,
+        "psgRatio": 0.54,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 126.34,
-      "price_eur": 117.0671,
-      "day_chg": 0.61,
+      "price": 127.53,
+      "price_eur": 118.1818,
+      "day_chg": 1.56,
       "beta": 2.46,
-      "volatility": 53.49,
+      "volatility": 53.53,
       "earnings_days": null,
-      "alert_news": "Stock market today: Dow, S&P 500, Nasdaq rise as falling oil prices offset AI jitters",
+      "alert_news": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
       "returns": {
-        "1M": -27.16,
-        "3M": -40.02,
-        "YTD": -32.84,
-        "1Y": -27.53
+        "1M": -26.48,
+        "3M": -39.45,
+        "YTD": -32.2,
+        "1Y": -26.85
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 426.7,
         "dilution": -0.82,
-        "forwardPe": 7.6,
+        "forwardPe": 7.7,
         "psgRatio": 0.13,
         "cashRunway": null
       },
@@ -285,18 +285,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 56.03,
-      "price_eur": 51.9222,
-      "day_chg": -1.12,
-      "beta": 3.42,
-      "volatility": 96.03,
+      "price": 55.84,
+      "price_eur": 51.7468,
+      "day_chg": -1.46,
+      "beta": 3.44,
+      "volatility": 96.17,
       "earnings_days": null,
-      "alert_news": "Planet Labs Stock Plunges 17% Despite Beating Estimates",
+      "alert_news": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
       "returns": {
-        "1M": -15.29,
-        "3M": -10.42,
-        "YTD": -26.26,
-        "1Y": -8.87
+        "1M": -15.59,
+        "3M": -10.73,
+        "YTD": -26.52,
+        "1Y": -9.19
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -311,8 +311,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 25.44,
-        "forwardPe": 782.6,
-        "psgRatio": 1.13,
+        "forwardPe": 780.1,
+        "psgRatio": 1.12,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -328,7 +328,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 14.25,
-      "price_eur": 17.0564,
+      "price_eur": 17.0723,
       "day_chg": 0.76,
       "beta": 1.27,
       "volatility": 39.81,
@@ -353,7 +353,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 28.0,
+        "forwardPe": 27.8,
         "psgRatio": 0.41,
         "cashRunway": null
       },
@@ -469,16 +469,16 @@
     {
       "date": "2026-12-11",
       "prices_eur": {
-        "ABBN.SW": 73.3977,
-        "BRK.B": 520.5382,
-        "GOOGL": 248.58,
-        "JNJ": 242.3439,
-        "NEE": 75.3421,
-        "NVDA": 117.0671,
-        "RKLB": 51.9222,
-        "RR.L": 17.0564
+        "ABBN.SW": 73.3669,
+        "BRK.B": 519.6182,
+        "GOOGL": 249.1428,
+        "JNJ": 239.533,
+        "NEE": 74.1729,
+        "NVDA": 118.1818,
+        "RKLB": 51.7468,
+        "RR.L": 17.0723
       },
-      "sp500": 7103.1201171875
+      "sp500": 7066.169921875
     }
   ]
 }
