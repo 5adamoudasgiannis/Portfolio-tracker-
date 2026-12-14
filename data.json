@@ -1,23 +1,23 @@
 {
-  "updated_at": "14/12 17:04 UTC",
+  "updated_at": "14/12 22:42 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07411,
-    "GBP": 0.83562,
-    "CHF": 0.93068
+    "USD": 1.07469,
+    "GBP": 0.8358,
+    "CHF": 0.93067
   },
   "sp500": {
-    "1M": -7.14,
-    "3M": -7.06,
-    "YTD": 2.79,
-    "1Y": 3.43
+    "1M": -8.01,
+    "3M": -7.92,
+    "YTD": 1.84,
+    "1Y": 2.47
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 68.76,
-      "price_eur": 73.8815,
+      "price_eur": 73.8823,
       "day_chg": 0.76,
       "beta": 1.05,
       "volatility": 31.49,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 562.77,
-      "price_eur": 523.9408,
-      "day_chg": 0.37,
+      "price": 561.38,
+      "price_eur": 522.3646,
+      "day_chg": 0.12,
       "beta": 0.09,
-      "volatility": 15.14,
+      "volatility": 15.13,
       "earnings_days": null,
-      "alert_news": "Warren Buffett Made Around $7 Billion Betting On China’s Biggest Car Maker. Now Michael Burry Calls It “The Most Advantaged Car Company In The World” And Says The Stock Is “As Cheap As It Has Been In A Long Time”",
+      "alert_news": "Warren Buffett leaves longtime employees millions",
       "returns": {
-        "1M": -4.59,
-        "3M": 8.9,
-        "YTD": 13.27,
-        "1Y": 11.14
+        "1M": -4.82,
+        "3M": 8.63,
+        "YTD": 12.99,
+        "1Y": 10.86
       },
       "fundamentals": {
         "revGrowth": -3.23,
@@ -86,7 +86,7 @@
         "currentRatio": null,
         "interestCov": 19.1,
         "dilution": -1.34,
-        "forwardPe": 24.7,
+        "forwardPe": 24.6,
         "psgRatio": null,
         "cashRunway": null
       },
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 270.54,
-      "price_eur": 251.8737,
-      "day_chg": 0.63,
+      "price": 266.59,
+      "price_eur": 248.0622,
+      "day_chg": -0.84,
       "beta": 1.24,
       "volatility": 34.68,
       "earnings_days": null,
       "alert_news": "Google's new AI predicts how our cells talk to each other",
       "returns": {
-        "1M": -9.36,
-        "3M": -21.52,
-        "YTD": -13.92,
-        "1Y": -11.99
+        "1M": -10.68,
+        "3M": -22.66,
+        "YTD": -15.18,
+        "1Y": -13.27
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.8,
-        "forwardPe": 17.6,
-        "psgRatio": 0.47,
+        "forwardPe": 17.3,
+        "psgRatio": 0.46,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 261.15,
-      "price_eur": 243.1315,
-      "day_chg": 1.03,
+      "price": 259.54,
+      "price_eur": 241.5022,
+      "day_chg": 0.41,
       "beta": -0.02,
-      "volatility": 21.74,
+      "volatility": 21.72,
       "earnings_days": null,
       "alert_news": "Bristol Myers Squibb stock falls on a stroke trial miss",
       "returns": {
-        "1M": -7.43,
-        "3M": -1.78,
-        "YTD": 28.61,
-        "1Y": 24.51
+        "1M": -8.0,
+        "3M": -2.38,
+        "YTD": 27.82,
+        "1Y": 23.75
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,8 +177,8 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.04,
-        "forwardPe": 23.3,
-        "psgRatio": 1.05,
+        "forwardPe": 23.1,
+        "psgRatio": 1.04,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 80.45,
-      "price_eur": 74.8992,
-      "day_chg": 0.51,
+      "price": 80.28,
+      "price_eur": 74.7006,
+      "day_chg": 0.3,
       "beta": 0.1,
       "volatility": 21.44,
       "earnings_days": null,
-      "alert_news": "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?",
+      "alert_news": "The Wind Farms, Solar Fields and Dams Behind the Grid: $90,000 Across These 3 Clean Power Stocks Pays More Than $4,100 a Year",
       "returns": {
-        "1M": -4.98,
-        "3M": -0.04,
-        "YTD": 2.32,
-        "1Y": 1.42
+        "1M": -5.18,
+        "3M": -0.25,
+        "YTD": 2.11,
+        "1Y": 1.21
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -222,7 +222,7 @@
         "interestCov": 1.8,
         "dilution": 0.71,
         "forwardPe": 18.4,
-        "psgRatio": 0.55,
+        "psgRatio": 0.54,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 126.32,
-      "price_eur": 117.6043,
-      "day_chg": -0.95,
+      "price": 123.62,
+      "price_eur": 115.0285,
+      "day_chg": -3.07,
       "beta": 2.46,
-      "volatility": 53.53,
+      "volatility": 53.61,
       "earnings_days": null,
-      "alert_news": "Nvidia investors may be walking into a dangerous trap",
+      "alert_news": "How China's DeepSeek is moving the AI goalposts",
       "returns": {
-        "1M": -23.87,
-        "3M": -40.37,
-        "YTD": -32.85,
-        "1Y": -28.06
+        "1M": -25.5,
+        "3M": -41.64,
+        "YTD": -34.28,
+        "1Y": -29.6
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 426.7,
         "dilution": -0.82,
-        "forwardPe": 7.6,
+        "forwardPe": 7.4,
         "psgRatio": 0.13,
         "cashRunway": null
       },
@@ -285,18 +285,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 56.64,
-      "price_eur": 52.732,
-      "day_chg": 1.43,
-      "beta": 3.43,
-      "volatility": 95.65,
+      "price": 56.92,
+      "price_eur": 52.9641,
+      "day_chg": 1.93,
+      "beta": 3.4,
+      "volatility": 95.66,
       "earnings_days": null,
-      "alert_news": "Rocket Lab Stock Climbs on $591 Million Viasat Satellite Order",
+      "alert_news": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
       "returns": {
-        "1M": -11.6,
-        "3M": -10.87,
-        "YTD": -25.46,
-        "1Y": 2.22
+        "1M": -11.16,
+        "3M": -10.43,
+        "YTD": -25.1,
+        "1Y": 2.73
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -311,7 +311,7 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 25.44,
-        "forwardPe": 791.3,
+        "forwardPe": 795.2,
         "psgRatio": 1.14,
         "cashRunway": 169.8
       },
@@ -328,7 +328,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 14.14,
-      "price_eur": 16.924,
+      "price_eur": 16.9203,
       "day_chg": -0.73,
       "beta": 1.27,
       "volatility": 39.87,
@@ -483,16 +483,16 @@
     {
       "date": "2026-12-14",
       "prices_eur": {
-        "ABBN.SW": 73.8815,
-        "BRK.B": 523.9408,
-        "GOOGL": 251.8737,
-        "JNJ": 243.1315,
-        "NEE": 74.8992,
-        "NVDA": 117.6043,
-        "RKLB": 52.732,
-        "RR.L": 16.924
+        "ABBN.SW": 73.8823,
+        "BRK.B": 522.3646,
+        "GOOGL": 248.0622,
+        "JNJ": 241.5022,
+        "NEE": 74.7006,
+        "NVDA": 115.0285,
+        "RKLB": 52.9641,
+        "RR.L": 16.9203
       },
-      "sp500": 7050.10986328125
+      "sp500": 6984.580078125
     }
   ]
 }
