@@ -1,10 +1,10 @@
 {
-  "updated_at": "11/12 22:35 UTC",
+  "updated_at": "14/12 11:26 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.0791,
-    "GBP": 0.83445,
-    "CHF": 0.93012
+    "USD": 1.07596,
+    "GBP": 0.83498,
+    "CHF": 0.93066
   },
   "sp500": {
     "1M": -7.26,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 68.24,
-      "price_eur": 73.3669,
-      "day_chg": -1.61,
+      "price": 68.42,
+      "price_eur": 73.5177,
+      "day_chg": 0.26,
       "beta": 1.05,
-      "volatility": 31.45,
+      "volatility": 31.48,
       "earnings_days": null,
-      "alert_news": "What Is ABB (SWX:ABBN) Gaining From Its New U.S. Metal Printing Cell?",
+      "alert_news": "What Does ABB (SWX:ABBN) Winning A Major Port Automation Deal Mean?",
       "returns": {
-        "1M": -3.1,
-        "3M": -11.01,
-        "YTD": 13.08,
-        "1Y": 18.13
+        "1M": -2.2,
+        "3M": -12.57,
+        "YTD": 13.38,
+        "1Y": 17.8
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 560.72,
-      "price_eur": 519.6182,
+      "price_eur": 521.1346,
       "day_chg": -0.5,
       "beta": 0.09,
       "volatility": 15.19,
       "earnings_days": null,
-      "alert_news": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
+      "alert_news": "Warren Buffett Bought $78 Billion of His Favorite Stock Over 6 Years, and His Successor, Greg Abel, Will Likely Spend Billions Purchasing It in 2027",
       "returns": {
         "1M": -4.68,
         "3M": 8.89,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 268.85,
-      "price_eur": 249.1428,
+      "price_eur": 249.8699,
       "day_chg": -1.15,
       "beta": 1.25,
       "volatility": 34.67,
       "earnings_days": null,
-      "alert_news": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
+      "alert_news": "Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right.",
       "returns": {
         "1M": -8.31,
         "3M": -22.99,
@@ -152,12 +152,12 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 258.48,
-      "price_eur": 239.533,
+      "price_eur": 240.232,
       "day_chg": 0.5,
       "beta": -0.02,
       "volatility": 21.75,
       "earnings_days": null,
-      "alert_news": "Citi survey shows EP market share expectations for medtech players",
+      "alert_news": "ASH 2026: J&J’s Imaavy sustains haemoglobin in Phase II/III wAIHA study",
       "returns": {
         "1M": -7.36,
         "3M": -2.46,
@@ -177,7 +177,7 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.04,
-        "forwardPe": 22.9,
+        "forwardPe": 23.0,
         "psgRatio": 1.04,
         "cashRunway": null
       },
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 80.04,
-      "price_eur": 74.1729,
+      "price_eur": 74.3894,
       "day_chg": -2.9,
       "beta": 0.1,
       "volatility": 21.43,
       "earnings_days": null,
-      "alert_news": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here’s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+      "alert_news": "NextEra Energy (NEE) Stock Looks Fully Priced On Its Dividend Outlook",
       "returns": {
         "1M": -6.24,
         "3M": -1.23,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 127.53,
-      "price_eur": 118.1818,
+      "price_eur": 118.5267,
       "day_chg": 1.56,
       "beta": 2.46,
       "volatility": 53.53,
       "earnings_days": null,
-      "alert_news": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
+      "alert_news": "AI trade set for 2 key rebuttals, Lutnick heads for Congress, G20 kicks off: What to watch this week",
       "returns": {
         "1M": -26.48,
         "3M": -39.45,
@@ -286,12 +286,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 55.84,
-      "price_eur": 51.7468,
+      "price_eur": 51.8978,
       "day_chg": -1.46,
       "beta": 3.44,
       "volatility": 96.17,
       "earnings_days": null,
-      "alert_news": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+      "alert_news": "Jefferies Rates SpaceX a Buy With a $210 Target. Is SpaceX’s Selloff Overdone?",
       "returns": {
         "1M": -15.59,
         "3M": -10.73,
@@ -327,18 +327,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.25,
-      "price_eur": 17.0723,
-      "day_chg": 0.76,
+      "price": 14.08,
+      "price_eur": 16.8651,
+      "day_chg": -1.15,
       "beta": 1.27,
-      "volatility": 39.81,
+      "volatility": 39.88,
       "earnings_days": null,
       "alert_news": "How a little-known tech company became one of Britain’s favourite stocks",
       "returns": {
-        "1M": 4.02,
-        "3M": 0.31,
-        "YTD": 19.02,
-        "1Y": 29.76
+        "1M": 4.26,
+        "3M": -2.25,
+        "YTD": 17.65,
+        "1Y": 27.8
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -353,7 +353,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.8,
+        "forwardPe": 27.5,
         "psgRatio": 0.41,
         "cashRunway": null
       },
@@ -477,6 +477,20 @@
         "NVDA": 118.1818,
         "RKLB": 51.7468,
         "RR.L": 17.0723
+      },
+      "sp500": 7066.169921875
+    },
+    {
+      "date": "2026-12-14",
+      "prices_eur": {
+        "ABBN.SW": 73.5177,
+        "BRK.B": 521.1346,
+        "GOOGL": 249.8699,
+        "JNJ": 240.232,
+        "NEE": 74.3894,
+        "NVDA": 118.5267,
+        "RKLB": 51.8978,
+        "RR.L": 16.8651
       },
       "sp500": 7066.169921875
     }
