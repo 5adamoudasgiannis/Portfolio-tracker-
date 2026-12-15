@@ -1,23 +1,23 @@
 {
-  "updated_at": "15/12 16:58 UTC",
+  "updated_at": "15/12 22:44 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07631,
-    "GBP": 0.83796,
-    "CHF": 0.93417
+    "USD": 1.07643,
+    "GBP": 0.83753,
+    "CHF": 0.93315
   },
   "sp500": {
-    "1M": -8.02,
-    "3M": -7.9,
-    "YTD": 1.41,
-    "1Y": 2.28
+    "1M": -8.84,
+    "3M": -8.72,
+    "YTD": 0.51,
+    "1Y": 1.37
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 67.52,
-      "price_eur": 72.2781,
+      "price_eur": 72.3571,
       "day_chg": -1.8,
       "beta": 1.05,
       "volatility": 31.48,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 553.72,
-      "price_eur": 514.4614,
-      "day_chg": -1.36,
+      "price": 554.25,
+      "price_eur": 514.8965,
+      "day_chg": -1.27,
       "beta": 0.09,
-      "volatility": 15.17,
+      "volatility": 15.13,
       "earnings_days": null,
-      "alert_news": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+      "alert_news": "Combs Dishes on Berkshire Hathaway. He Says Munger Ignored Musk and Won.",
       "returns": {
-        "1M": -6.61,
-        "3M": 6.53,
-        "YTD": 11.45,
-        "1Y": 10.78
+        "1M": -6.53,
+        "3M": 6.63,
+        "YTD": 11.55,
+        "1Y": 10.89
       },
       "fundamentals": {
         "revGrowth": -3.23,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 266.08,
-      "price_eur": 247.215,
-      "day_chg": -0.19,
+      "price": 262.57,
+      "price_eur": 243.9267,
+      "day_chg": -1.51,
       "beta": 1.24,
-      "volatility": 34.61,
+      "volatility": 34.71,
       "earnings_days": null,
-      "alert_news": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
+      "alert_news": "Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE",
       "returns": {
-        "1M": -9.97,
-        "3M": -22.34,
-        "YTD": -15.34,
-        "1Y": -12.97
+        "1M": -11.16,
+        "3M": -23.36,
+        "YTD": -16.46,
+        "1Y": -14.12
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.8,
-        "forwardPe": 17.3,
-        "psgRatio": 0.46,
+        "forwardPe": 17.0,
+        "psgRatio": 0.45,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 254.95,
-      "price_eur": 236.8695,
-      "day_chg": -1.77,
-      "beta": -0.02,
-      "volatility": 21.76,
+      "price": 255.67,
+      "price_eur": 237.5166,
+      "day_chg": -1.49,
+      "beta": -0.01,
+      "volatility": 21.65,
       "earnings_days": null,
-      "alert_news": "Why Eli Lilly Shows No Sign of a Stock Split in 2027",
+      "alert_news": "A Retired Couple Wants Income That Keeps Up With Prices. Here’s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month",
       "returns": {
-        "1M": -10.34,
-        "3M": -4.14,
-        "YTD": 25.55,
-        "1Y": 24.38
+        "1M": -10.08,
+        "3M": -3.87,
+        "YTD": 25.91,
+        "1Y": 24.74
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,7 +177,7 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.04,
-        "forwardPe": 22.6,
+        "forwardPe": 22.7,
         "psgRatio": 1.02,
         "cashRunway": null
       },
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 79.64,
-      "price_eur": 73.9889,
-      "day_chg": -0.8,
-      "beta": 0.1,
-      "volatility": 21.41,
+      "price": 79.2,
+      "price_eur": 73.5765,
+      "day_chg": -1.35,
+      "beta": 0.11,
+      "volatility": 21.48,
       "earnings_days": null,
-      "alert_news": "Dominion or Watermark Utilities: Only One Gets My Dividend Dollars for the Next 20 Years",
+      "alert_news": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be",
       "returns": {
-        "1M": -5.76,
-        "3M": -0.19,
-        "YTD": 1.29,
-        "1Y": 0.8
+        "1M": -6.27,
+        "3M": -0.73,
+        "YTD": 0.73,
+        "1Y": 0.25
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,11 +217,11 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.66,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 0.71,
-        "forwardPe": 18.2,
+        "forwardPe": 18.1,
         "psgRatio": 0.54,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 121.98,
-      "price_eur": 113.3317,
-      "day_chg": -1.33,
-      "beta": 2.46,
-      "volatility": 53.51,
+      "price": 119.22,
+      "price_eur": 110.755,
+      "day_chg": -3.56,
+      "beta": 2.47,
+      "volatility": 53.71,
       "earnings_days": null,
-      "alert_news": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+      "alert_news": "Nvidia stock hits lowest level since May 2025",
       "returns": {
-        "1M": -24.98,
-        "3M": -42.88,
-        "YTD": -35.15,
-        "1Y": -31.09
+        "1M": -26.67,
+        "3M": -44.17,
+        "YTD": -36.62,
+        "1Y": -32.65
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 426.7,
         "dilution": -0.82,
-        "forwardPe": 7.3,
+        "forwardPe": 7.2,
         "psgRatio": 0.12,
         "cashRunway": null
       },
@@ -285,18 +285,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 59.73,
-      "price_eur": 55.4952,
-      "day_chg": 4.94,
-      "beta": 3.39,
-      "volatility": 95.58,
+      "price": 57.02,
+      "price_eur": 52.9714,
+      "day_chg": 0.18,
+      "beta": 3.38,
+      "volatility": 95.66,
       "earnings_days": null,
-      "alert_news": "Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027",
+      "alert_news": "3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next",
       "returns": {
-        "1M": -2.93,
-        "3M": -6.23,
-        "YTD": -21.4,
-        "1Y": 7.64
+        "1M": -7.33,
+        "3M": -10.49,
+        "YTD": -24.96,
+        "1Y": 2.76
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -311,8 +311,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 25.44,
-        "forwardPe": 834.2,
-        "psgRatio": 1.2,
+        "forwardPe": 796.6,
+        "psgRatio": 1.15,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -328,7 +328,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 14.09,
-      "price_eur": 16.8194,
+      "price_eur": 16.8281,
       "day_chg": -0.34,
       "beta": 1.27,
       "volatility": 39.79,
@@ -353,7 +353,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.7,
+        "forwardPe": 27.5,
         "psgRatio": 0.41,
         "cashRunway": null
       },
@@ -497,16 +497,16 @@
     {
       "date": "2026-12-15",
       "prices_eur": {
-        "ABBN.SW": 72.2781,
-        "BRK.B": 514.4614,
-        "GOOGL": 247.215,
-        "JNJ": 236.8695,
-        "NEE": 73.9889,
-        "NVDA": 113.3317,
-        "RKLB": 55.4952,
-        "RR.L": 16.8194
+        "ABBN.SW": 72.3571,
+        "BRK.B": 514.8965,
+        "GOOGL": 243.9267,
+        "JNJ": 237.5166,
+        "NEE": 73.5765,
+        "NVDA": 110.755,
+        "RKLB": 52.9714,
+        "RR.L": 16.8281
       },
-      "sp500": 6955.5
+      "sp500": 6893.4599609375
     }
   ]
 }
