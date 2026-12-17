@@ -1,10 +1,10 @@
 {
-  "updated_at": "16/12 22:02 UTC",
+  "updated_at": "17/12 10:12 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06724,
-    "GBP": 0.8363,
-    "CHF": 0.92988
+    "USD": 1.07032,
+    "GBP": 0.83713,
+    "CHF": 0.93006
   },
   "sp500": {
     "1M": -5.97,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 66.56,
-      "price_eur": 71.5791,
-      "day_chg": -1.42,
+      "price": 68.74,
+      "price_eur": 73.9092,
+      "day_chg": 3.28,
       "beta": 1.05,
-      "volatility": 31.5,
+      "volatility": 31.61,
       "earnings_days": null,
       "alert_news": "Which ETFs Give You ABB Without All Of Its Industrial Risk?",
       "returns": {
-        "1M": -2.15,
-        "3M": -16.82,
-        "YTD": 10.3,
-        "1Y": 15.66
+        "1M": 1.12,
+        "3M": -16.31,
+        "YTD": 13.91,
+        "1Y": 21.74
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,8 +42,8 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.98,
-        "forwardPe": 21.9,
-        "psgRatio": 0.38,
+        "forwardPe": 22.7,
+        "psgRatio": 0.39,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 558.17,
-      "price_eur": 523.0032,
+      "price_eur": 521.4982,
       "day_chg": 0.71,
       "beta": 0.1,
       "volatility": 15.12,
       "earnings_days": null,
-      "alert_news": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
+      "alert_news": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
       "returns": {
         "1M": -5.85,
         "3M": 9.62,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 266.0,
-      "price_eur": 249.241,
+      "price_eur": 248.5238,
       "day_chg": 1.31,
       "beta": 1.23,
       "volatility": 34.59,
       "earnings_days": null,
-      "alert_news": "Why AI and cybersecurity are on a collision course",
+      "alert_news": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
       "returns": {
         "1M": -6.17,
         "3M": -23.36,
@@ -152,7 +152,7 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 253.5,
-      "price_eur": 237.5286,
+      "price_eur": 236.8451,
       "day_chg": -0.85,
       "beta": -0.02,
       "volatility": 21.66,
@@ -196,7 +196,7 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 80.09,
-      "price_eur": 75.044,
+      "price_eur": 74.8281,
       "day_chg": 1.12,
       "beta": 0.1,
       "volatility": 21.47,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 123.28,
-      "price_eur": 115.5129,
+      "price_eur": 115.1805,
       "day_chg": 3.41,
       "beta": 2.47,
       "volatility": 53.69,
       "earnings_days": null,
-      "alert_news": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+      "alert_news": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
       "returns": {
         "1M": -20.92,
         "3M": -43.71,
@@ -286,12 +286,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 53.79,
-      "price_eur": 50.401,
+      "price_eur": 50.256,
       "day_chg": -5.66,
       "beta": 3.33,
       "volatility": 95.79,
       "earnings_days": null,
-      "alert_news": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
+      "alert_news": "Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?",
       "returns": {
         "1M": -6.24,
         "3M": -20.69,
@@ -327,18 +327,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 13.88,
-      "price_eur": 16.5969,
-      "day_chg": -1.52,
+      "price": 14.05,
+      "price_eur": 16.786,
+      "day_chg": 1.24,
       "beta": 1.27,
-      "volatility": 39.79,
+      "volatility": 39.81,
       "earnings_days": null,
-      "alert_news": "Airbus Stock Leads A Search For Developed Market Exporters In A Stronger Dollar",
+      "alert_news": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
       "returns": {
-        "1M": 4.63,
-        "3M": -4.28,
-        "YTD": 15.97,
-        "1Y": 18.64
+        "1M": 5.64,
+        "3M": -6.62,
+        "YTD": 17.4,
+        "1Y": 21.67
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -353,8 +353,8 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": null,
-        "forwardPe": 27.3,
-        "psgRatio": 0.4,
+        "forwardPe": 27.6,
+        "psgRatio": 0.41,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -519,6 +519,20 @@
         "NVDA": 115.5129,
         "RKLB": 50.401,
         "RR.L": 16.5969
+      },
+      "sp500": 6974.080078125
+    },
+    {
+      "date": "2026-12-17",
+      "prices_eur": {
+        "ABBN.SW": 73.9092,
+        "BRK.B": 521.4982,
+        "GOOGL": 248.5238,
+        "JNJ": 236.8451,
+        "NEE": 74.8281,
+        "NVDA": 115.1805,
+        "RKLB": 50.256,
+        "RR.L": 16.786
       },
       "sp500": 6974.080078125
     }
