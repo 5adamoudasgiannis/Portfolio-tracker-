@@ -1,23 +1,23 @@
 {
-  "updated_at": "18/12 15:59 UTC",
+  "updated_at": "18/12 21:57 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06815,
-    "GBP": 0.83577,
-    "CHF": 0.92796
+    "USD": 1.06689,
+    "GBP": 0.83499,
+    "CHF": 0.92704
   },
   "sp500": {
-    "1M": -0.65,
-    "3M": -6.3,
-    "YTD": 6.08,
-    "1Y": 6.46
+    "1M": -0.3,
+    "3M": -5.97,
+    "YTD": 6.46,
+    "1Y": 6.83
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 69.2,
-      "price_eur": 74.5722,
+      "price_eur": 74.6462,
       "day_chg": 0.99,
       "beta": 1.05,
       "volatility": 31.56,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 575.61,
-      "price_eur": 538.885,
-      "day_chg": 1.59,
-      "beta": 0.12,
-      "volatility": 15.24,
+      "price": 576.17,
+      "price_eur": 540.0463,
+      "day_chg": 1.69,
+      "beta": 0.13,
+      "volatility": 15.17,
       "earnings_days": null,
       "alert_news": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints",
       "returns": {
-        "1M": 0.17,
-        "3M": 14.66,
-        "YTD": 15.85,
-        "1Y": 16.4
+        "1M": 0.27,
+        "3M": 14.77,
+        "YTD": 15.96,
+        "1Y": 16.51
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -86,7 +86,7 @@
         "currentRatio": null,
         "interestCov": 19.1,
         "dilution": -0.01,
-        "forwardPe": 25.2,
+        "forwardPe": 25.3,
         "psgRatio": null,
         "cashRunway": null
       },
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 281.09,
-      "price_eur": 263.1559,
-      "day_chg": 0.42,
+      "price": 282.49,
+      "price_eur": 264.7789,
+      "day_chg": 0.92,
       "beta": 1.24,
-      "volatility": 34.87,
+      "volatility": 34.91,
       "earnings_days": null,
-      "alert_news": "Another Threat to Its Future, Tesla Robotaxi Crash",
+      "alert_news": "Anthropic is helping pay a Bitcoin miner's interest bill",
       "returns": {
-        "1M": -0.4,
-        "3M": -20.75,
-        "YTD": -10.57,
-        "1Y": -8.24
+        "1M": 0.09,
+        "3M": -20.36,
+        "YTD": -10.12,
+        "1Y": -7.78
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,7 +133,7 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.2,
+        "forwardPe": 18.3,
         "psgRatio": 0.49,
         "cashRunway": null
       },
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 253.96,
-      "price_eur": 237.7522,
-      "day_chg": 0.41,
-      "beta": -0.02,
-      "volatility": 21.6,
+      "price": 254.11,
+      "price_eur": 238.1783,
+      "day_chg": 0.47,
+      "beta": -0.01,
+      "volatility": 21.62,
       "earnings_days": null,
-      "alert_news": "Nanobiotix stock drops after Phase 3 trial timeline extended",
+      "alert_news": "Cummins or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
       "returns": {
-        "1M": -6.41,
-        "3M": -5.29,
-        "YTD": 25.07,
-        "1Y": 25.66
+        "1M": -6.35,
+        "3M": -5.23,
+        "YTD": 25.14,
+        "1Y": 25.74
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 82.37,
-      "price_eur": 77.1146,
-      "day_chg": 1.28,
-      "beta": 0.12,
-      "volatility": 21.5,
+      "price": 82.24,
+      "price_eur": 77.0839,
+      "day_chg": 1.12,
+      "beta": 0.13,
+      "volatility": 21.47,
       "earnings_days": null,
-      "alert_news": "XLU Fell Less In 7 Of 9 Market Falls",
+      "alert_news": "What Moved Constellation Energy Stock?",
       "returns": {
-        "1M": -2.13,
-        "3M": 4.2,
-        "YTD": 4.76,
-        "1Y": 6.6
+        "1M": -2.28,
+        "3M": 4.04,
+        "YTD": 4.6,
+        "1Y": 6.43
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -221,7 +221,7 @@
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 18.9,
+        "forwardPe": 18.8,
         "psgRatio": 0.56,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 136.61,
-      "price_eur": 127.894,
-      "day_chg": -0.84,
+      "price": 141.22,
+      "price_eur": 132.366,
+      "day_chg": 2.5,
       "beta": 2.5,
-      "volatility": 54.86,
+      "volatility": 54.87,
       "earnings_days": null,
-      "alert_news": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
+      "alert_news": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
       "returns": {
-        "1M": -9.36,
-        "3M": -39.82,
-        "YTD": -27.38,
-        "1Y": -24.22
+        "1M": -6.3,
+        "3M": -37.79,
+        "YTD": -24.93,
+        "1Y": -21.67
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 503.4,
         "dilution": -1.21,
-        "forwardPe": 8.2,
+        "forwardPe": 8.5,
         "psgRatio": 0.14,
         "cashRunway": null
       },
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 57.03,
-      "price_eur": 53.3914,
-      "day_chg": 0.49,
-      "beta": 3.23,
-      "volatility": 95.12,
+      "price": 59.93,
+      "price_eur": 56.1726,
+      "day_chg": 5.6,
+      "beta": 3.19,
+      "volatility": 93.82,
       "earnings_days": null,
-      "alert_news": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt",
+      "alert_news": "Rocket Lab Is Down 61% From Its May High. Is Morgan Stanley’s $103 Target Totally Wrong?",
       "returns": {
-        "1M": 7.46,
-        "3M": -18.4,
-        "YTD": -24.95,
-        "1Y": -19.13
+        "1M": 12.93,
+        "3M": -14.25,
+        "YTD": -21.13,
+        "1Y": -15.02
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 796.7,
-        "psgRatio": 1.15,
+        "forwardPe": 837.2,
+        "psgRatio": 1.2,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.29,
-      "price_eur": 17.1028,
-      "day_chg": 0.97,
+      "price": 14.26,
+      "price_eur": 17.0757,
+      "day_chg": 0.72,
       "beta": 1.27,
-      "volatility": 39.68,
+      "volatility": 39.67,
       "earnings_days": null,
       "alert_news": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
       "returns": {
-        "1M": 7.8,
-        "3M": -3.54,
-        "YTD": 19.43,
-        "1Y": 23.23
+        "1M": 7.53,
+        "3M": -3.78,
+        "YTD": 19.12,
+        "1Y": 22.92
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 28.1,
+        "forwardPe": 28.0,
         "psgRatio": 0.41,
         "cashRunway": null
       },
@@ -546,16 +546,16 @@
     {
       "date": "2026-12-18",
       "prices_eur": {
-        "ABBN.SW": 74.5722,
-        "BRK.B": 538.885,
-        "GOOGL": 263.1559,
-        "JNJ": 237.7522,
-        "NEE": 77.1146,
-        "NVDA": 127.894,
-        "RKLB": 53.3914,
-        "RR.L": 17.1028
+        "ABBN.SW": 74.6462,
+        "BRK.B": 540.0463,
+        "GOOGL": 264.7789,
+        "JNJ": 238.1783,
+        "NEE": 77.0839,
+        "NVDA": 132.366,
+        "RKLB": 56.1726,
+        "RR.L": 17.0757
       },
-      "sp500": 7275.7900390625
+      "sp500": 7301.330078125
     }
   ]
 }
