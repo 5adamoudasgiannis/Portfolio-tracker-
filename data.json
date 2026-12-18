@@ -1,33 +1,33 @@
 {
-  "updated_at": "18/12 10:09 UTC",
+  "updated_at": "18/12 15:59 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07227,
-    "GBP": 0.83841,
-    "CHF": 0.92986
+    "USD": 1.06815,
+    "GBP": 0.83577,
+    "CHF": 0.92796
   },
   "sp500": {
-    "1M": -1.96,
-    "3M": -5.93,
-    "YTD": 4.93,
-    "1Y": 6.23
+    "1M": -0.65,
+    "3M": -6.3,
+    "YTD": 6.08,
+    "1Y": 6.46
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 68.98,
-      "price_eur": 74.1832,
-      "day_chg": 0.67,
+      "price": 69.2,
+      "price_eur": 74.5722,
+      "day_chg": 0.99,
       "beta": 1.05,
-      "volatility": 31.55,
+      "volatility": 31.56,
       "earnings_days": null,
       "alert_news": "Which ETFs Give You ABB Without All Of Its Industrial Risk?",
       "returns": {
-        "1M": 1.11,
-        "3M": -16.99,
-        "YTD": 14.31,
-        "1Y": 20.44
+        "1M": 1.44,
+        "3M": -16.73,
+        "YTD": 14.67,
+        "1Y": 20.83
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 22.7,
+        "forwardPe": 22.8,
         "psgRatio": 0.39,
         "cashRunway": null
       },
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 566.62,
-      "price_eur": 528.4303,
-      "day_chg": 1.51,
+      "price": 575.61,
+      "price_eur": 538.885,
+      "day_chg": 1.59,
       "beta": 0.12,
-      "volatility": 15.19,
+      "volatility": 15.24,
       "earnings_days": null,
-      "alert_news": "Berkshire Hathaway's Biggest Buy Last Quarter Wasn't in Its $304 Billion Portfolio",
+      "alert_news": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints",
       "returns": {
-        "1M": -3.43,
-        "3M": 11.15,
-        "YTD": 14.04,
-        "1Y": 12.56
+        "1M": 0.17,
+        "3M": 14.66,
+        "YTD": 15.85,
+        "1Y": 16.4
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -86,7 +86,7 @@
         "currentRatio": null,
         "interestCov": 19.1,
         "dilution": -0.01,
-        "forwardPe": 24.8,
+        "forwardPe": 25.2,
         "psgRatio": null,
         "cashRunway": null
       },
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 279.92,
-      "price_eur": 261.0537,
-      "day_chg": 5.23,
-      "beta": 1.25,
-      "volatility": 34.93,
+      "price": 281.09,
+      "price_eur": 263.1559,
+      "day_chg": 0.42,
+      "beta": 1.24,
+      "volatility": 34.87,
       "earnings_days": null,
-      "alert_news": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+      "alert_news": "Another Threat to Its Future, Tesla Robotaxi Crash",
       "returns": {
-        "1M": -0.02,
-        "3M": -19.86,
-        "YTD": -10.94,
-        "1Y": -7.2
+        "1M": -0.4,
+        "3M": -20.75,
+        "YTD": -10.57,
+        "1Y": -8.24
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -134,7 +134,7 @@
         "interestCov": 51.0,
         "dilution": 1.35,
         "forwardPe": 18.2,
-        "psgRatio": 0.48,
+        "psgRatio": 0.49,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 252.92,
-      "price_eur": 235.8734,
-      "day_chg": -0.23,
+      "price": 253.96,
+      "price_eur": 237.7522,
+      "day_chg": 0.41,
       "beta": -0.02,
-      "volatility": 21.64,
+      "volatility": 21.6,
       "earnings_days": null,
-      "alert_news": "Home Depot or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+      "alert_news": "Nanobiotix stock drops after Phase 3 trial timeline extended",
       "returns": {
-        "1M": -8.8,
-        "3M": -5.86,
-        "YTD": 24.56,
-        "1Y": 23.98
+        "1M": -6.41,
+        "3M": -5.29,
+        "YTD": 25.07,
+        "1Y": 25.66
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,8 +177,8 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.82,
-        "forwardPe": 22.5,
-        "psgRatio": 1.01,
+        "forwardPe": 22.6,
+        "psgRatio": 1.02,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 81.33,
-      "price_eur": 75.8484,
-      "day_chg": 1.55,
+      "price": 82.37,
+      "price_eur": 77.1146,
+      "day_chg": 1.28,
       "beta": 0.12,
-      "volatility": 21.51,
+      "volatility": 21.5,
       "earnings_days": null,
-      "alert_news": "Why NextEra Energy (NEE) Is Getting Attention Today",
+      "alert_news": "XLU Fell Less In 7 Of 9 Market Falls",
       "returns": {
-        "1M": -2.95,
-        "3M": 1.81,
-        "YTD": 3.44,
-        "1Y": 3.54
+        "1M": -2.13,
+        "3M": 4.2,
+        "YTD": 4.76,
+        "1Y": 6.6
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -221,8 +221,8 @@
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 18.6,
-        "psgRatio": 0.55,
+        "forwardPe": 18.9,
+        "psgRatio": 0.56,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 137.77,
-      "price_eur": 128.4844,
-      "day_chg": 11.75,
-      "beta": 2.52,
-      "volatility": 54.96,
+      "price": 136.61,
+      "price_eur": 127.894,
+      "day_chg": -0.84,
+      "beta": 2.5,
+      "volatility": 54.86,
       "earnings_days": null,
-      "alert_news": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+      "alert_news": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
       "returns": {
-        "1M": -11.24,
-        "3M": -37.92,
-        "YTD": -26.76,
-        "1Y": -20.57
+        "1M": -9.36,
+        "3M": -39.82,
+        "YTD": -27.38,
+        "1Y": -24.22
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 503.4,
         "dilution": -1.21,
-        "forwardPe": 8.3,
+        "forwardPe": 8.2,
         "psgRatio": 0.14,
         "cashRunway": null
       },
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 56.75,
-      "price_eur": 52.9251,
-      "day_chg": 5.5,
-      "beta": 3.24,
-      "volatility": 95.31,
+      "price": 57.03,
+      "price_eur": 53.3914,
+      "day_chg": 0.49,
+      "beta": 3.23,
+      "volatility": 95.12,
       "earnings_days": null,
-      "alert_news": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
+      "alert_news": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt",
       "returns": {
-        "1M": 3.09,
-        "3M": -12.11,
-        "YTD": -25.32,
-        "1Y": -5.29
+        "1M": 7.46,
+        "3M": -18.4,
+        "YTD": -24.95,
+        "1Y": -19.13
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 792.8,
-        "psgRatio": 1.14,
+        "forwardPe": 796.7,
+        "psgRatio": 1.15,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.19,
-      "price_eur": 16.9246,
-      "day_chg": 0.24,
+      "price": 14.29,
+      "price_eur": 17.1028,
+      "day_chg": 0.97,
       "beta": 1.27,
-      "volatility": 39.67,
+      "volatility": 39.68,
       "earnings_days": null,
       "alert_news": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
       "returns": {
-        "1M": 7.01,
-        "3M": -4.24,
-        "YTD": 18.55,
-        "1Y": 22.34
+        "1M": 7.8,
+        "3M": -3.54,
+        "YTD": 19.43,
+        "1Y": 23.23
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 27.9,
+        "forwardPe": 28.1,
         "psgRatio": 0.41,
         "cashRunway": null
       },
@@ -546,16 +546,16 @@
     {
       "date": "2026-12-18",
       "prices_eur": {
-        "ABBN.SW": 74.1832,
-        "BRK.B": 528.4303,
-        "GOOGL": 261.0537,
-        "JNJ": 235.8734,
-        "NEE": 75.8484,
-        "NVDA": 128.4844,
-        "RKLB": 52.9251,
-        "RR.L": 16.9246
+        "ABBN.SW": 74.5722,
+        "BRK.B": 538.885,
+        "GOOGL": 263.1559,
+        "JNJ": 237.7522,
+        "NEE": 77.1146,
+        "NVDA": 127.894,
+        "RKLB": 53.3914,
+        "RR.L": 17.1028
       },
-      "sp500": 7196.60009765625
+      "sp500": 7275.7900390625
     }
   ]
 }
