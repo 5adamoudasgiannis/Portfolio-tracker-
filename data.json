@@ -1,33 +1,33 @@
 {
-  "updated_at": "21/12 10:21 UTC",
+  "updated_at": "21/12 16:12 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07055,
-    "GBP": 0.83724,
-    "CHF": 0.92836
+    "USD": 1.07089,
+    "GBP": 0.83768,
+    "CHF": 0.92732
   },
   "sp500": {
-    "1M": -0.3,
-    "3M": -5.97,
-    "YTD": 6.46,
-    "1Y": 6.83
+    "1M": 2.49,
+    "3M": -5.28,
+    "YTD": 7.24,
+    "1Y": 6.92
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 69.94,
-      "price_eur": 75.3372,
-      "day_chg": 1.07,
+      "price": 69.28,
+      "price_eur": 74.7099,
+      "day_chg": 0.12,
       "beta": 1.05,
-      "volatility": 31.63,
+      "volatility": 31.61,
       "earnings_days": null,
       "alert_news": "Which ETFs Give You ABB Without All Of Its Industrial Risk?",
       "returns": {
-        "1M": 7.04,
-        "3M": -15.14,
-        "YTD": 15.9,
-        "1Y": 20.62
+        "1M": 6.03,
+        "3M": -15.94,
+        "YTD": 14.8,
+        "1Y": 19.49
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,8 +42,8 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 23.1,
-        "psgRatio": 0.4,
+        "forwardPe": 22.8,
+        "psgRatio": 0.39,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 576.17,
-      "price_eur": 538.2,
-      "day_chg": 1.69,
+      "price": 576.54,
+      "price_eur": 538.3741,
+      "day_chg": 0.06,
       "beta": 0.13,
-      "volatility": 15.17,
+      "volatility": 15.13,
       "earnings_days": null,
-      "alert_news": "Bank on Berkshire and Buffett’s Favorite Stocks With This New ETF",
+      "alert_news": "Berkshire Hathaway now owns 10% of Delta Air Lines",
       "returns": {
-        "1M": 0.27,
-        "3M": 14.77,
-        "YTD": 15.96,
-        "1Y": 16.51
+        "1M": 0.79,
+        "3M": 14.51,
+        "YTD": 16.04,
+        "1Y": 15.32
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 282.49,
-      "price_eur": 263.8737,
-      "day_chg": 0.92,
-      "beta": 1.24,
-      "volatility": 34.91,
+      "price": 294.87,
+      "price_eur": 275.3504,
+      "day_chg": 4.38,
+      "beta": 1.25,
+      "volatility": 35.18,
       "earnings_days": null,
-      "alert_news": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
+      "alert_news": "Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion",
       "returns": {
-        "1M": 0.09,
-        "3M": -20.36,
-        "YTD": -10.12,
-        "1Y": -7.78
+        "1M": 8.23,
+        "3M": -15.96,
+        "YTD": -6.18,
+        "1Y": -4.55
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.3,
-        "psgRatio": 0.49,
+        "forwardPe": 19.1,
+        "psgRatio": 0.51,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 254.11,
-      "price_eur": 237.364,
-      "day_chg": 0.47,
+      "price": 254.37,
+      "price_eur": 237.5267,
+      "day_chg": 0.1,
       "beta": -0.01,
       "volatility": 21.62,
       "earnings_days": null,
-      "alert_news": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
+      "alert_news": "Veraxa Biotech stock rises on J&J T-cell engager deal",
       "returns": {
-        "1M": -6.35,
-        "3M": -5.23,
-        "YTD": 25.14,
-        "1Y": 25.74
+        "1M": -4.31,
+        "3M": -5.04,
+        "YTD": 25.27,
+        "1Y": 25.29
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 82.24,
-      "price_eur": 76.8203,
-      "day_chg": 1.12,
+      "price": 82.49,
+      "price_eur": 77.0334,
+      "day_chg": 0.31,
       "beta": 0.13,
       "volatility": 21.47,
       "earnings_days": null,
-      "alert_news": "How Many Shares of Alliant Energy, Dominion or Portland General Electric Pay $1,000 a Month in Dividends?",
+      "alert_news": "3 US Utility Stocks Retail Investors Are Watching for AI Power Demand",
       "returns": {
-        "1M": -2.28,
-        "3M": 4.04,
-        "YTD": 4.6,
-        "1Y": 6.43
+        "1M": -0.82,
+        "3M": 4.85,
+        "YTD": 4.92,
+        "1Y": 6.09
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,11 +217,11 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.66,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 18.8,
+        "forwardPe": 18.9,
         "psgRatio": 0.56,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 141.22,
-      "price_eur": 131.9135,
-      "day_chg": 2.5,
+      "price": 142.12,
+      "price_eur": 132.712,
+      "day_chg": 0.64,
       "beta": 2.5,
-      "volatility": 54.87,
+      "volatility": 54.86,
       "earnings_days": null,
-      "alert_news": "Even if you've never bought AI stocks, they're probably in your portfolio",
+      "alert_news": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
       "returns": {
-        "1M": -6.3,
-        "3M": -37.79,
-        "YTD": -24.93,
-        "1Y": -21.67
+        "1M": -2.49,
+        "3M": -37.8,
+        "YTD": -24.45,
+        "1Y": -22.33
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 59.93,
-      "price_eur": 55.9806,
-      "day_chg": 5.6,
-      "beta": 3.19,
-      "volatility": 93.82,
+      "price": 62.33,
+      "price_eur": 58.2063,
+      "day_chg": 4.01,
+      "beta": 3.18,
+      "volatility": 93.38,
       "earnings_days": null,
-      "alert_news": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
+      "alert_news": "Jim Cramer Called This $26 AST SpaceMobile “Very Hard to Own”—Then It Dropped a FirstNet Breakthrough",
       "returns": {
-        "1M": 12.93,
-        "3M": -14.25,
-        "YTD": -21.13,
-        "1Y": -15.02
+        "1M": 22.24,
+        "3M": -13.4,
+        "YTD": -17.97,
+        "1Y": -19.62
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 837.2,
-        "psgRatio": 1.2,
+        "forwardPe": 870.9,
+        "psgRatio": 1.25,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.62,
-      "price_eur": 17.4645,
-      "day_chg": 2.55,
+      "price": 14.74,
+      "price_eur": 17.5986,
+      "day_chg": 3.39,
       "beta": 1.27,
-      "volatility": 39.74,
+      "volatility": 39.8,
       "earnings_days": null,
-      "alert_news": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
+      "alert_news": "FTSE 100 today: Stocks reverse losses as defense offsets retail slump",
       "returns": {
-        "1M": 14.9,
-        "3M": -2.73,
-        "YTD": 22.17,
-        "1Y": 27.21
+        "1M": 15.84,
+        "3M": -1.93,
+        "YTD": 23.17,
+        "1Y": 28.26
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,8 +361,8 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 28.7,
-        "psgRatio": 0.42,
+        "forwardPe": 28.8,
+        "psgRatio": 0.43,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -560,16 +560,16 @@
     {
       "date": "2026-12-21",
       "prices_eur": {
-        "ABBN.SW": 75.3372,
-        "BRK.B": 538.2,
-        "GOOGL": 263.8737,
-        "JNJ": 237.364,
-        "NEE": 76.8203,
-        "NVDA": 131.9135,
-        "RKLB": 55.9806,
-        "RR.L": 17.4645
+        "ABBN.SW": 74.7099,
+        "BRK.B": 538.3741,
+        "GOOGL": 275.3504,
+        "JNJ": 237.5267,
+        "NEE": 77.0334,
+        "NVDA": 132.712,
+        "RKLB": 58.2063,
+        "RR.L": 17.5986
       },
-      "sp500": 7301.330078125
+      "sp500": 7354.740234375
     }
   ]
 }
