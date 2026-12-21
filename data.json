@@ -1,10 +1,10 @@
 {
-  "updated_at": "18/12 21:57 UTC",
+  "updated_at": "21/12 10:21 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06689,
-    "GBP": 0.83499,
-    "CHF": 0.92704
+    "USD": 1.07055,
+    "GBP": 0.83724,
+    "CHF": 0.92836
   },
   "sp500": {
     "1M": -0.3,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 69.2,
-      "price_eur": 74.6462,
-      "day_chg": 0.99,
+      "price": 69.94,
+      "price_eur": 75.3372,
+      "day_chg": 1.07,
       "beta": 1.05,
-      "volatility": 31.56,
+      "volatility": 31.63,
       "earnings_days": null,
       "alert_news": "Which ETFs Give You ABB Without All Of Its Industrial Risk?",
       "returns": {
-        "1M": 1.44,
-        "3M": -16.73,
-        "YTD": 14.67,
-        "1Y": 20.83
+        "1M": 7.04,
+        "3M": -15.14,
+        "YTD": 15.9,
+        "1Y": 20.62
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,8 +42,8 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 22.8,
-        "psgRatio": 0.39,
+        "forwardPe": 23.1,
+        "psgRatio": 0.4,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 576.17,
-      "price_eur": 540.0463,
+      "price_eur": 538.2,
       "day_chg": 1.69,
       "beta": 0.13,
       "volatility": 15.17,
       "earnings_days": null,
-      "alert_news": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints",
+      "alert_news": "Bank on Berkshire and Buffett’s Favorite Stocks With This New ETF",
       "returns": {
         "1M": 0.27,
         "3M": 14.77,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 282.49,
-      "price_eur": 264.7789,
+      "price_eur": 263.8737,
       "day_chg": 0.92,
       "beta": 1.24,
       "volatility": 34.91,
       "earnings_days": null,
-      "alert_news": "Anthropic is helping pay a Bitcoin miner's interest bill",
+      "alert_news": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
       "returns": {
         "1M": 0.09,
         "3M": -20.36,
@@ -152,12 +152,12 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 254.11,
-      "price_eur": 238.1783,
+      "price_eur": 237.364,
       "day_chg": 0.47,
       "beta": -0.01,
       "volatility": 21.62,
       "earnings_days": null,
-      "alert_news": "Cummins or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+      "alert_news": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
       "returns": {
         "1M": -6.35,
         "3M": -5.23,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 82.24,
-      "price_eur": 77.0839,
+      "price_eur": 76.8203,
       "day_chg": 1.12,
       "beta": 0.13,
       "volatility": 21.47,
       "earnings_days": null,
-      "alert_news": "What Moved Constellation Energy Stock?",
+      "alert_news": "How Many Shares of Alliant Energy, Dominion or Portland General Electric Pay $1,000 a Month in Dividends?",
       "returns": {
         "1M": -2.28,
         "3M": 4.04,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 141.22,
-      "price_eur": 132.366,
+      "price_eur": 131.9135,
       "day_chg": 2.5,
       "beta": 2.5,
       "volatility": 54.87,
       "earnings_days": null,
-      "alert_news": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+      "alert_news": "Even if you've never bought AI stocks, they're probably in your portfolio",
       "returns": {
         "1M": -6.3,
         "3M": -37.79,
@@ -294,12 +294,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 59.93,
-      "price_eur": 56.1726,
+      "price_eur": 55.9806,
       "day_chg": 5.6,
       "beta": 3.19,
       "volatility": 93.82,
       "earnings_days": null,
-      "alert_news": "Rocket Lab Is Down 61% From Its May High. Is Morgan Stanley’s $103 Target Totally Wrong?",
+      "alert_news": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
       "returns": {
         "1M": 12.93,
         "3M": -14.25,
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.26,
-      "price_eur": 17.0757,
-      "day_chg": 0.72,
+      "price": 14.62,
+      "price_eur": 17.4645,
+      "day_chg": 2.55,
       "beta": 1.27,
-      "volatility": 39.67,
+      "volatility": 39.74,
       "earnings_days": null,
       "alert_news": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
       "returns": {
-        "1M": 7.53,
-        "3M": -3.78,
-        "YTD": 19.12,
-        "1Y": 22.92
+        "1M": 14.9,
+        "3M": -2.73,
+        "YTD": 22.17,
+        "1Y": 27.21
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,8 +361,8 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 28.0,
-        "psgRatio": 0.41,
+        "forwardPe": 28.7,
+        "psgRatio": 0.42,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -554,6 +554,20 @@
         "NVDA": 132.366,
         "RKLB": 56.1726,
         "RR.L": 17.0757
+      },
+      "sp500": 7301.330078125
+    },
+    {
+      "date": "2026-12-21",
+      "prices_eur": {
+        "ABBN.SW": 75.3372,
+        "BRK.B": 538.2,
+        "GOOGL": 263.8737,
+        "JNJ": 237.364,
+        "NEE": 76.8203,
+        "NVDA": 131.9135,
+        "RKLB": 55.9806,
+        "RR.L": 17.4645
       },
       "sp500": 7301.330078125
     }
