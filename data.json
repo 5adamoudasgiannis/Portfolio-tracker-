@@ -1,10 +1,10 @@
 {
-  "updated_at": "21/12 22:00 UTC",
+  "updated_at": "22/12 10:13 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07021,
-    "GBP": 0.83772,
-    "CHF": 0.92641
+    "USD": 1.07193,
+    "GBP": 0.83831,
+    "CHF": 0.92603
   },
   "sp500": {
     "1M": 2.42,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 69.26,
-      "price_eur": 74.7617,
-      "day_chg": 0.09,
+      "price": 68.98,
+      "price_eur": 74.49,
+      "day_chg": -0.4,
       "beta": 1.05,
-      "volatility": 31.61,
+      "volatility": 31.55,
       "earnings_days": null,
       "alert_news": "Which ETFs Give You ABB Without All Of Its Industrial Risk?",
       "returns": {
-        "1M": 6.0,
-        "3M": -15.97,
-        "YTD": 14.77,
-        "1Y": 19.45
+        "1M": 0.97,
+        "3M": -14.31,
+        "YTD": 14.31,
+        "1Y": 18.97
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 22.8,
+        "forwardPe": 22.7,
         "psgRatio": 0.39,
         "cashRunway": null
       },
@@ -61,7 +61,7 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 577.74,
-      "price_eur": 539.838,
+      "price_eur": 538.9718,
       "day_chg": 0.27,
       "beta": 0.13,
       "volatility": 15.14,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 290.16,
-      "price_eur": 271.1244,
+      "price_eur": 270.6893,
       "day_chg": 2.72,
       "beta": 1.24,
       "volatility": 35.01,
       "earnings_days": null,
-      "alert_news": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+      "alert_news": "Big Tech's AI spending kept growing this year: Chart",
       "returns": {
         "1M": 6.5,
         "3M": -17.31,
@@ -152,7 +152,7 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 254.43,
-      "price_eur": 237.7384,
+      "price_eur": 237.3569,
       "day_chg": 0.13,
       "beta": -0.01,
       "volatility": 21.62,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 82.23,
-      "price_eur": 76.8354,
+      "price_eur": 76.7121,
       "day_chg": -0.01,
       "beta": 0.13,
       "volatility": 21.47,
       "earnings_days": null,
-      "alert_news": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
+      "alert_news": "Is Dominion Energy (D) Stock Priced Right After The Surcharge Deal?",
       "returns": {
         "1M": -1.14,
         "3M": 4.51,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 141.44,
-      "price_eur": 132.161,
+      "price_eur": 131.9489,
       "day_chg": 0.16,
       "beta": 2.5,
       "volatility": 54.85,
       "earnings_days": null,
-      "alert_news": "Stocks close higher to start the holiday week",
+      "alert_news": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
       "returns": {
         "1M": -2.96,
         "3M": -38.1,
@@ -294,12 +294,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 61.12,
-      "price_eur": 57.1103,
+      "price_eur": 57.0186,
       "day_chg": 1.99,
       "beta": 3.17,
       "volatility": 93.32,
       "earnings_days": null,
-      "alert_news": "Musk Moved Starship to “Tomorrow.” SpaceX Then Disclosed a “Significant Leak.” Today’s Double Catch Matters More Than the Date",
+      "alert_news": "SpaceX Just Flew 24 Amazon Leo Satellites on a 30th-Flight Booster. Amazon’s Starlink Rival Still Can’t Do Without It",
       "returns": {
         "1M": 19.87,
         "3M": -15.09,
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.77,
-      "price_eur": 17.6288,
-      "day_chg": 3.58,
+      "price": 14.79,
+      "price_eur": 17.6416,
+      "day_chg": 0.14,
       "beta": 1.27,
-      "volatility": 39.82,
+      "volatility": 39.74,
       "earnings_days": null,
       "alert_news": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
       "returns": {
-        "1M": 16.05,
-        "3M": -1.76,
-        "YTD": 23.39,
-        "1Y": 28.48
+        "1M": 10.71,
+        "3M": -0.34,
+        "YTD": 23.56,
+        "1Y": 30.08
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 29.0,
+        "forwardPe": 29.1,
         "psgRatio": 0.43,
         "cashRunway": null
       },
@@ -568,6 +568,20 @@
         "NVDA": 132.161,
         "RKLB": 57.1103,
         "RR.L": 17.6288
+      },
+      "sp500": 7349.16015625
+    },
+    {
+      "date": "2026-12-22",
+      "prices_eur": {
+        "ABBN.SW": 74.49,
+        "BRK.B": 538.9718,
+        "GOOGL": 270.6893,
+        "JNJ": 237.3569,
+        "NEE": 76.7121,
+        "NVDA": 131.9489,
+        "RKLB": 57.0186,
+        "RR.L": 17.6416
       },
       "sp500": 7349.16015625
     }
