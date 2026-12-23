@@ -1,33 +1,33 @@
 {
-  "updated_at": "23/12 16:13 UTC",
+  "updated_at": "23/12 22:01 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06724,
-    "GBP": 0.83719,
-    "CHF": 0.92466
+    "USD": 1.06803,
+    "GBP": 0.83705,
+    "CHF": 0.92328
   },
   "sp500": {
-    "1M": 5.98,
-    "3M": -4.96,
-    "YTD": 6.78,
-    "1Y": 5.99
+    "1M": 6.77,
+    "3M": -4.25,
+    "YTD": 7.58,
+    "1Y": 6.44
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.08,
-      "price_eur": 75.79,
-      "day_chg": 1.24,
+      "price": 70.1,
+      "price_eur": 75.925,
+      "day_chg": 1.27,
       "beta": 1.05,
       "volatility": 31.57,
       "earnings_days": null,
       "alert_news": "Rotork (LSE:ROR) Stock Could Be 20% Overvalued As Takeover Clearance Lands",
       "returns": {
-        "1M": 7.09,
-        "3M": -12.6,
-        "YTD": 16.13,
-        "1Y": 20.25
+        "1M": 7.12,
+        "3M": -12.57,
+        "YTD": 16.16,
+        "1Y": 20.29
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 586.99,
-      "price_eur": 550.0075,
-      "day_chg": 1.6,
+      "price": 585.42,
+      "price_eur": 548.1307,
+      "day_chg": 1.33,
       "beta": 0.13,
-      "volatility": 15.21,
+      "volatility": 15.22,
       "earnings_days": null,
-      "alert_news": "Warren Buffett’s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire’s Stake Was Worth $76 Billion at Last Count",
+      "alert_news": "Five Years in Occidental Petroleum Turned $1,000 Into More Than $1,800. Ten Years Turned It Into Less Than $1,000",
       "returns": {
-        "1M": 2.98,
-        "3M": 15.74,
-        "YTD": 18.14,
-        "1Y": 17.28
+        "1M": 2.71,
+        "3M": 15.43,
+        "YTD": 17.83,
+        "1Y": 16.77
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 287.54,
-      "price_eur": 269.4239,
-      "day_chg": -0.9,
+      "price": 289.42,
+      "price_eur": 270.9849,
+      "day_chg": -0.26,
       "beta": 1.24,
-      "volatility": 34.99,
+      "volatility": 35.05,
       "earnings_days": null,
-      "alert_news": "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast",
+      "alert_news": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
       "returns": {
-        "1M": 8.47,
-        "3M": -14.82,
-        "YTD": -8.51,
-        "1Y": -8.28
+        "1M": 9.18,
+        "3M": -14.26,
+        "YTD": -7.91,
+        "1Y": -7.6
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,7 +133,7 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.7,
+        "forwardPe": 18.8,
         "psgRatio": 0.5,
         "cashRunway": null
       },
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 255.12,
-      "price_eur": 239.0512,
-      "day_chg": 0.27,
+      "price": 256.17,
+      "price_eur": 239.8528,
+      "day_chg": 0.68,
       "beta": -0.01,
-      "volatility": 21.6,
+      "volatility": 21.63,
       "earnings_days": null,
-      "alert_news": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
+      "alert_news": "Is Johnson & Johnson Stock A Safe Investment?",
       "returns": {
-        "1M": -5.2,
-        "3M": -4.75,
-        "YTD": 25.64,
-        "1Y": 26.6
+        "1M": -4.81,
+        "3M": -4.36,
+        "YTD": 26.16,
+        "1Y": 25.9
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,8 +177,8 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.82,
-        "forwardPe": 22.7,
-        "psgRatio": 1.02,
+        "forwardPe": 22.8,
+        "psgRatio": 1.03,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 83.4,
-      "price_eur": 78.1502,
-      "day_chg": 1.43,
+      "price": 83.53,
+      "price_eur": 78.2094,
+      "day_chg": 1.58,
       "beta": 0.13,
-      "volatility": 21.51,
+      "volatility": 21.55,
       "earnings_days": null,
       "alert_news": "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast",
       "returns": {
-        "1M": 0.68,
-        "3M": 9.09,
-        "YTD": 6.08,
-        "1Y": 7.6
+        "1M": 0.83,
+        "3M": 9.25,
+        "YTD": 6.24,
+        "1Y": 6.87
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.73,
+        "netDebtEbitda": 6.66,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 136.08,
-      "price_eur": 127.5065,
-      "day_chg": -3.79,
+      "price": 140.81,
+      "price_eur": 131.8409,
+      "day_chg": -0.45,
       "beta": 2.5,
-      "volatility": 54.89,
+      "volatility": 54.88,
       "earnings_days": null,
-      "alert_news": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+      "alert_news": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
       "returns": {
-        "1M": 8.58,
-        "3M": -39.56,
-        "YTD": -27.66,
-        "1Y": -27.8
+        "1M": 12.35,
+        "3M": -37.46,
+        "YTD": -25.14,
+        "1Y": -25.05
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 503.4,
         "dilution": -1.21,
-        "forwardPe": 8.2,
+        "forwardPe": 8.5,
         "psgRatio": 0.14,
         "cashRunway": null
       },
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 56.85,
-      "price_eur": 53.2701,
-      "day_chg": -6.98,
-      "beta": 3.19,
-      "volatility": 93.58,
+      "price": 57.4,
+      "price_eur": 53.7391,
+      "day_chg": -6.09,
+      "beta": 3.17,
+      "volatility": 93.71,
       "earnings_days": null,
-      "alert_news": "Sell Rocket Lab For Taxes Or Wait For January?",
+      "alert_news": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
       "returns": {
-        "1M": 25.17,
-        "3M": -19.14,
-        "YTD": -25.18,
-        "1Y": -26.34
+        "1M": 26.37,
+        "3M": -18.37,
+        "YTD": -24.47,
+        "1Y": -25.63
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 794.2,
-        "psgRatio": 1.14,
+        "forwardPe": 801.8,
+        "psgRatio": 1.15,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.97,
-      "price_eur": 17.8789,
-      "day_chg": 1.33,
+      "price": 14.94,
+      "price_eur": 17.8532,
+      "day_chg": 1.16,
       "beta": 1.27,
-      "volatility": 39.76,
+      "volatility": 39.75,
       "earnings_days": null,
       "alert_news": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
       "returns": {
-        "1M": 14.93,
-        "3M": 1.04,
-        "YTD": 25.06,
-        "1Y": 29.83
+        "1M": 14.74,
+        "3M": 0.88,
+        "YTD": 24.86,
+        "1Y": 29.62
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 29.2,
+        "forwardPe": 29.4,
         "psgRatio": 0.43,
         "cashRunway": null
       },
@@ -588,16 +588,16 @@
     {
       "date": "2026-12-23",
       "prices_eur": {
-        "ABBN.SW": 75.79,
-        "BRK.B": 550.0075,
-        "GOOGL": 269.4239,
-        "JNJ": 239.0512,
-        "NEE": 78.1502,
-        "NVDA": 127.5065,
-        "RKLB": 53.2701,
-        "RR.L": 17.8789
+        "ABBN.SW": 75.925,
+        "BRK.B": 548.1307,
+        "GOOGL": 270.9849,
+        "JNJ": 239.8528,
+        "NEE": 78.2094,
+        "NVDA": 131.8409,
+        "RKLB": 53.7391,
+        "RR.L": 17.8532
       },
-      "sp500": 7323.72998046875
+      "sp500": 7378.43994140625
     }
   ]
 }
