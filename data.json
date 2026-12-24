@@ -1,23 +1,23 @@
 {
-  "updated_at": "24/12 10:14 UTC",
+  "updated_at": "24/12 16:11 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.0686,
-    "GBP": 0.83658,
-    "CHF": 0.92445
+    "USD": 1.07089,
+    "GBP": 0.8365,
+    "CHF": 0.92331
   },
   "sp500": {
-    "1M": 1.95,
-    "3M": -4.23,
-    "YTD": 7.58,
-    "1Y": 6.44
+    "1M": 3.19,
+    "3M": -4.04,
+    "YTD": 8.34,
+    "1Y": 7.23
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 70.1,
-      "price_eur": 75.8289,
+      "price_eur": 75.9225,
       "day_chg": 1.27,
       "beta": 1.05,
       "volatility": 31.57,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 585.42,
-      "price_eur": 547.8383,
-      "day_chg": 0.21,
+      "price": 586.74,
+      "price_eur": 547.8994,
+      "day_chg": 0.23,
       "beta": 0.13,
-      "volatility": 15.17,
+      "volatility": 15.14,
       "earnings_days": null,
-      "alert_news": "Five Years in Occidental Petroleum Turned $1,000 Into More Than $1,800. Ten Years Turned It Into Less Than $1,000",
+      "alert_news": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
       "returns": {
-        "1M": 2.28,
-        "3M": 15.88,
-        "YTD": 17.83,
-        "1Y": 16.77
+        "1M": 1.65,
+        "3M": 16.08,
+        "YTD": 18.09,
+        "1Y": 17.75
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 289.42,
-      "price_eur": 270.8404,
-      "day_chg": -0.17,
+      "price": 292.6,
+      "price_eur": 273.226,
+      "day_chg": 1.1,
       "beta": 1.24,
-      "volatility": 34.98,
+      "volatility": 34.92,
       "earnings_days": null,
-      "alert_news": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+      "alert_news": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
       "returns": {
-        "1M": 2.67,
-        "3M": -15.4,
-        "YTD": -7.91,
-        "1Y": -7.6
+        "1M": 4.93,
+        "3M": -14.86,
+        "YTD": -6.9,
+        "1Y": -6.42
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.8,
-        "psgRatio": 0.5,
+        "forwardPe": 18.9,
+        "psgRatio": 0.51,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 256.17,
-      "price_eur": 239.7249,
-      "day_chg": 0.69,
+      "price": 257.26,
+      "price_eur": 240.2254,
+      "day_chg": 0.42,
       "beta": -0.01,
-      "volatility": 21.59,
+      "volatility": 21.55,
       "earnings_days": null,
-      "alert_news": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
+      "alert_news": "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
       "returns": {
-        "1M": -4.67,
-        "3M": -4.89,
-        "YTD": 26.16,
-        "1Y": 25.9
+        "1M": -6.95,
+        "3M": -4.68,
+        "YTD": 26.69,
+        "1Y": 26.52
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,7 +177,7 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.82,
-        "forwardPe": 22.8,
+        "forwardPe": 22.9,
         "psgRatio": 1.03,
         "cashRunway": null
       },
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 83.53,
-      "price_eur": 78.1677,
-      "day_chg": 0.59,
+      "price": 83.75,
+      "price_eur": 78.2106,
+      "day_chg": 0.27,
       "beta": 0.13,
-      "volatility": 21.48,
+      "volatility": 21.43,
       "earnings_days": null,
-      "alert_news": "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast",
+      "alert_news": "XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’",
       "returns": {
-        "1M": 0.21,
-        "3M": 11.27,
-        "YTD": 6.24,
-        "1Y": 6.87
+        "1M": -0.25,
+        "3M": 10.9,
+        "YTD": 6.53,
+        "1Y": 7.21
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,11 +217,11 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.66,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 19.1,
+        "forwardPe": 19.2,
         "psgRatio": 0.57,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 140.81,
-      "price_eur": 131.7705,
-      "day_chg": 4.36,
+      "price": 142.79,
+      "price_eur": 133.3424,
+      "day_chg": 1.41,
       "beta": 2.51,
-      "volatility": 55.13,
+      "volatility": 55.04,
       "earnings_days": null,
-      "alert_news": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+      "alert_news": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
       "returns": {
-        "1M": -14.55,
-        "3M": -37.2,
-        "YTD": -25.14,
-        "1Y": -25.05
+        "1M": -7.95,
+        "3M": -36.45,
+        "YTD": -24.09,
+        "1Y": -24.76
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 503.4,
         "dilution": -1.21,
-        "forwardPe": 8.5,
+        "forwardPe": 8.6,
         "psgRatio": 0.14,
         "cashRunway": null
       },
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 57.4,
-      "price_eur": 53.7105,
-      "day_chg": 2.05,
-      "beta": 3.19,
-      "volatility": 93.69,
+      "price": 56.73,
+      "price_eur": 52.9785,
+      "day_chg": -1.15,
+      "beta": 3.18,
+      "volatility": 93.51,
       "earnings_days": null,
-      "alert_news": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
+      "alert_news": "What Would A Short Seller Say About Rocket Lab?",
       "returns": {
-        "1M": 15.65,
-        "3M": -22.03,
-        "YTD": -24.47,
-        "1Y": -25.63
+        "1M": 23.39,
+        "3M": -23.28,
+        "YTD": -25.34,
+        "1Y": -19.7
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 801.8,
-        "psgRatio": 1.15,
+        "forwardPe": 792.7,
+        "psgRatio": 1.14,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 15.03,
-      "price_eur": 17.9708,
-      "day_chg": 0.6,
+      "price": 15.0,
+      "price_eur": 17.9319,
+      "day_chg": 0.37,
       "beta": 1.27,
       "volatility": 39.74,
       "earnings_days": null,
       "alert_news": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
       "returns": {
-        "1M": 20.16,
-        "3M": 1.97,
-        "YTD": 25.61,
-        "1Y": 30.74
+        "1M": 19.88,
+        "3M": 1.74,
+        "YTD": 25.32,
+        "1Y": 30.45
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,8 +361,8 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 29.6,
-        "psgRatio": 0.44,
+        "forwardPe": 29.3,
+        "psgRatio": 0.43,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -602,16 +602,16 @@
     {
       "date": "2026-12-24",
       "prices_eur": {
-        "ABBN.SW": 75.8289,
-        "BRK.B": 547.8383,
-        "GOOGL": 270.8404,
-        "JNJ": 239.7249,
-        "NEE": 78.1677,
-        "NVDA": 131.7705,
-        "RKLB": 53.7105,
-        "RR.L": 17.9708
+        "ABBN.SW": 75.9225,
+        "BRK.B": 547.8994,
+        "GOOGL": 273.226,
+        "JNJ": 240.2254,
+        "NEE": 78.2106,
+        "NVDA": 133.3424,
+        "RKLB": 52.9785,
+        "RR.L": 17.9319
       },
-      "sp500": 7378.43994140625
+      "sp500": 7430.7998046875
     }
   ]
 }
