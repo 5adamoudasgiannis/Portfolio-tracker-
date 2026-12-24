@@ -1,15 +1,15 @@
 {
-  "updated_at": "24/12 16:11 UTC",
+  "updated_at": "24/12 21:59 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07089,
-    "GBP": 0.8365,
-    "CHF": 0.92331
+    "USD": 1.07055,
+    "GBP": 0.8367,
+    "CHF": 0.9229
   },
   "sp500": {
     "1M": 3.19,
     "3M": -4.04,
-    "YTD": 8.34,
+    "YTD": 8.35,
     "1Y": 7.23
   },
   "stocks": {
@@ -17,7 +17,7 @@
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 70.1,
-      "price_eur": 75.9225,
+      "price_eur": 75.9562,
       "day_chg": 1.27,
       "beta": 1.05,
       "volatility": 31.57,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 586.74,
-      "price_eur": 547.8994,
-      "day_chg": 0.23,
+      "price": 587.84,
+      "price_eur": 549.101,
+      "day_chg": 0.41,
       "beta": 0.13,
-      "volatility": 15.14,
+      "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
+      "alert_news": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
       "returns": {
-        "1M": 1.65,
-        "3M": 16.08,
-        "YTD": 18.09,
-        "1Y": 17.75
+        "1M": 1.84,
+        "3M": 16.29,
+        "YTD": 18.31,
+        "1Y": 17.97
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -86,7 +86,7 @@
         "currentRatio": null,
         "interestCov": 19.1,
         "dilution": -0.01,
-        "forwardPe": 25.7,
+        "forwardPe": 25.8,
         "psgRatio": null,
         "cashRunway": null
       },
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 292.6,
-      "price_eur": 273.226,
-      "day_chg": 1.1,
+      "price": 292.91,
+      "price_eur": 273.607,
+      "day_chg": 1.21,
       "beta": 1.24,
-      "volatility": 34.92,
+      "volatility": 35.0,
       "earnings_days": null,
       "alert_news": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
       "returns": {
-        "1M": 4.93,
-        "3M": -14.86,
-        "YTD": -6.9,
-        "1Y": -6.42
+        "1M": 5.05,
+        "3M": -14.77,
+        "YTD": -6.8,
+        "1Y": -6.32
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,7 +133,7 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.9,
+        "forwardPe": 19.0,
         "psgRatio": 0.51,
         "cashRunway": null
       },
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 257.26,
-      "price_eur": 240.2254,
-      "day_chg": 0.42,
+      "price": 257.76,
+      "price_eur": 240.7734,
+      "day_chg": 0.62,
       "beta": -0.01,
-      "volatility": 21.55,
+      "volatility": 21.6,
       "earnings_days": null,
-      "alert_news": "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
+      "alert_news": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
       "returns": {
-        "1M": -6.95,
-        "3M": -4.68,
-        "YTD": 26.69,
-        "1Y": 26.52
+        "1M": -6.76,
+        "3M": -4.49,
+        "YTD": 26.94,
+        "1Y": 26.77
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 83.75,
-      "price_eur": 78.2106,
-      "day_chg": 0.27,
+      "price": 83.95,
+      "price_eur": 78.4176,
+      "day_chg": 0.5,
       "beta": 0.13,
-      "volatility": 21.43,
+      "volatility": 21.48,
       "earnings_days": null,
-      "alert_news": "XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’",
+      "alert_news": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal",
       "returns": {
-        "1M": -0.25,
-        "3M": 10.9,
-        "YTD": 6.53,
-        "1Y": 7.21
+        "1M": -0.02,
+        "3M": 11.16,
+        "YTD": 6.77,
+        "1Y": 7.46
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.73,
+        "netDebtEbitda": 6.66,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 142.79,
-      "price_eur": 133.3424,
-      "day_chg": 1.41,
+      "price": 141.83,
+      "price_eur": 132.4833,
+      "day_chg": 0.72,
       "beta": 2.51,
-      "volatility": 55.04,
+      "volatility": 55.13,
       "earnings_days": null,
-      "alert_news": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+      "alert_news": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
       "returns": {
-        "1M": -7.95,
-        "3M": -36.45,
-        "YTD": -24.09,
-        "1Y": -24.76
+        "1M": -8.57,
+        "3M": -36.88,
+        "YTD": -24.6,
+        "1Y": -25.27
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 503.4,
         "dilution": -1.21,
-        "forwardPe": 8.6,
+        "forwardPe": 8.5,
         "psgRatio": 0.14,
         "cashRunway": null
       },
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 56.73,
-      "price_eur": 52.9785,
-      "day_chg": -1.15,
+      "price": 56.44,
+      "price_eur": 52.7206,
+      "day_chg": -1.66,
       "beta": 3.18,
-      "volatility": 93.51,
+      "volatility": 93.31,
       "earnings_days": null,
-      "alert_news": "What Would A Short Seller Say About Rocket Lab?",
+      "alert_news": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
       "returns": {
-        "1M": 23.39,
-        "3M": -23.28,
-        "YTD": -25.34,
-        "1Y": -19.7
+        "1M": 22.75,
+        "3M": -23.68,
+        "YTD": -25.73,
+        "1Y": -20.11
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 792.7,
-        "psgRatio": 1.14,
+        "forwardPe": 788.5,
+        "psgRatio": 1.13,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -336,7 +336,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 15.0,
-      "price_eur": 17.9319,
+      "price_eur": 17.9276,
       "day_chg": 0.37,
       "beta": 1.27,
       "volatility": 39.74,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 29.3,
+        "forwardPe": 29.5,
         "psgRatio": 0.43,
         "cashRunway": null
       },
@@ -602,16 +602,16 @@
     {
       "date": "2026-12-24",
       "prices_eur": {
-        "ABBN.SW": 75.9225,
-        "BRK.B": 547.8994,
-        "GOOGL": 273.226,
-        "JNJ": 240.2254,
-        "NEE": 78.2106,
-        "NVDA": 133.3424,
-        "RKLB": 52.9785,
-        "RR.L": 17.9319
+        "ABBN.SW": 75.9562,
+        "BRK.B": 549.101,
+        "GOOGL": 273.607,
+        "JNJ": 240.7734,
+        "NEE": 78.4176,
+        "NVDA": 132.4833,
+        "RKLB": 52.7206,
+        "RR.L": 17.9276
       },
-      "sp500": 7430.7998046875
+      "sp500": 7430.93017578125
     }
   ]
 }
