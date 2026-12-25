@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12 10:11 UTC",
+  "updated_at": "25/12 16:02 UTC",
   "fx": {
     "EUR": 1.0,
     "USD": 1.07158,
@@ -66,7 +66,7 @@
       "beta": 0.13,
       "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "Warren Buffett Left His Omaha Staff $100,000 Each. Nebraska Would Normally Tax Those Gifts at 15%, but One Line in His Will Covers the Bill",
+      "alert_news": "This 1 Stock Hasn’t Had a Down Year Since 2008",
       "returns": {
         "1M": 1.84,
         "3M": 16.29,
@@ -113,7 +113,7 @@
       "beta": 1.24,
       "volatility": 35.0,
       "earnings_days": null,
-      "alert_news": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+      "alert_news": "NIQ Q3: Google Partnership and a New Buyback",
       "returns": {
         "1M": 5.05,
         "3M": -14.77,
@@ -157,7 +157,7 @@
       "beta": -0.01,
       "volatility": 21.6,
       "earnings_days": null,
-      "alert_news": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
+      "alert_news": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
       "returns": {
         "1M": -6.76,
         "3M": -4.49,
@@ -201,7 +201,7 @@
       "beta": 0.13,
       "volatility": 21.48,
       "earnings_days": null,
-      "alert_news": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
+      "alert_news": "Is Trending Stock NextEra Energy, Inc. (NEE) a Buy Now?",
       "returns": {
         "1M": -0.02,
         "3M": 11.16,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.73,
+        "netDebtEbitda": 6.66,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
@@ -247,7 +247,7 @@
       "beta": 2.51,
       "volatility": 55.13,
       "earnings_days": null,
-      "alert_news": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+      "alert_news": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
       "returns": {
         "1M": -8.57,
         "3M": -36.88,
@@ -299,7 +299,7 @@
       "beta": 3.18,
       "volatility": 93.31,
       "earnings_days": null,
-      "alert_news": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
+      "alert_news": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money?",
       "returns": {
         "1M": 22.75,
         "3M": -23.68,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 29.3,
+        "forwardPe": 29.5,
         "psgRatio": 0.43,
         "cashRunway": null
       },
