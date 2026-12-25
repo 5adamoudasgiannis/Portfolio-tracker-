@@ -1,10 +1,10 @@
 {
-  "updated_at": "24/12 21:59 UTC",
+  "updated_at": "25/12 10:11 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07055,
-    "GBP": 0.8367,
-    "CHF": 0.9229
+    "USD": 1.07158,
+    "GBP": 0.83606,
+    "CHF": 0.92231
   },
   "sp500": {
     "1M": 3.19,
@@ -17,7 +17,7 @@
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 70.1,
-      "price_eur": 75.9562,
+      "price_eur": 76.0048,
       "day_chg": 1.27,
       "beta": 1.05,
       "volatility": 31.57,
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 587.84,
-      "price_eur": 549.101,
+      "price_eur": 548.5732,
       "day_chg": 0.41,
       "beta": 0.13,
       "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+      "alert_news": "Warren Buffett Left His Omaha Staff $100,000 Each. Nebraska Would Normally Tax Those Gifts at 15%, but One Line in His Will Covers the Bill",
       "returns": {
         "1M": 1.84,
         "3M": 16.29,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 292.91,
-      "price_eur": 273.607,
+      "price_eur": 273.344,
       "day_chg": 1.21,
       "beta": 1.24,
       "volatility": 35.0,
       "earnings_days": null,
-      "alert_news": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+      "alert_news": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
       "returns": {
         "1M": 5.05,
         "3M": -14.77,
@@ -133,7 +133,7 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 19.0,
+        "forwardPe": 18.9,
         "psgRatio": 0.51,
         "cashRunway": null
       },
@@ -152,7 +152,7 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 257.76,
-      "price_eur": 240.7734,
+      "price_eur": 240.542,
       "day_chg": 0.62,
       "beta": -0.01,
       "volatility": 21.6,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 83.95,
-      "price_eur": 78.4176,
+      "price_eur": 78.3423,
       "day_chg": 0.5,
       "beta": 0.13,
       "volatility": 21.48,
       "earnings_days": null,
-      "alert_news": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal",
+      "alert_news": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
       "returns": {
         "1M": -0.02,
         "3M": 11.16,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.66,
+        "netDebtEbitda": 6.73,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
@@ -242,7 +242,7 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 141.83,
-      "price_eur": 132.4833,
+      "price_eur": 132.356,
       "day_chg": 0.72,
       "beta": 2.51,
       "volatility": 55.13,
@@ -294,7 +294,7 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 56.44,
-      "price_eur": 52.7206,
+      "price_eur": 52.6699,
       "day_chg": -1.66,
       "beta": 3.18,
       "volatility": 93.31,
@@ -336,7 +336,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 15.0,
-      "price_eur": 17.9276,
+      "price_eur": 17.9413,
       "day_chg": 0.37,
       "beta": 1.27,
       "volatility": 39.74,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 29.5,
+        "forwardPe": 29.3,
         "psgRatio": 0.43,
         "cashRunway": null
       },
@@ -610,6 +610,20 @@
         "NVDA": 132.4833,
         "RKLB": 52.7206,
         "RR.L": 17.9276
+      },
+      "sp500": 7430.93017578125
+    },
+    {
+      "date": "2026-12-25",
+      "prices_eur": {
+        "ABBN.SW": 76.0048,
+        "BRK.B": 548.5732,
+        "GOOGL": 273.344,
+        "JNJ": 240.542,
+        "NEE": 78.3423,
+        "NVDA": 132.356,
+        "RKLB": 52.6699,
+        "RR.L": 17.9413
       },
       "sp500": 7430.93017578125
     }
