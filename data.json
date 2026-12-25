@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12 16:02 UTC",
+  "updated_at": "25/12 21:58 UTC",
   "fx": {
     "EUR": 1.0,
     "USD": 1.07158,
@@ -66,7 +66,7 @@
       "beta": 0.13,
       "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "This 1 Stock Hasn’t Had a Down Year Since 2008",
+      "alert_news": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
       "returns": {
         "1M": 1.84,
         "3M": 16.29,
@@ -113,7 +113,7 @@
       "beta": 1.24,
       "volatility": 35.0,
       "earnings_days": null,
-      "alert_news": "NIQ Q3: Google Partnership and a New Buyback",
+      "alert_news": "Michael Burry is buying a chip supplier to Google",
       "returns": {
         "1M": 5.05,
         "3M": -14.77,
@@ -201,7 +201,7 @@
       "beta": 0.13,
       "volatility": 21.48,
       "earnings_days": null,
-      "alert_news": "Is Trending Stock NextEra Energy, Inc. (NEE) a Buy Now?",
+      "alert_news": "NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout",
       "returns": {
         "1M": -0.02,
         "3M": 11.16,
@@ -299,7 +299,7 @@
       "beta": 3.18,
       "volatility": 93.31,
       "earnings_days": null,
-      "alert_news": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money?",
+      "alert_news": "Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices",
       "returns": {
         "1M": 22.75,
         "3M": -23.68,
