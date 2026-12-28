@@ -1,10 +1,10 @@
 {
-  "updated_at": "25/12 21:58 UTC",
+  "updated_at": "28/12 10:23 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.07158,
-    "GBP": 0.83606,
-    "CHF": 0.92231
+    "USD": 1.06906,
+    "GBP": 0.83664,
+    "CHF": 0.9238
   },
   "sp500": {
     "1M": 3.19,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.1,
-      "price_eur": 76.0048,
-      "day_chg": 1.27,
+      "price": 70.26,
+      "price_eur": 76.0554,
+      "day_chg": 0.23,
       "beta": 1.05,
       "volatility": 31.57,
-      "earnings_days": null,
+      "earnings_days": 30,
       "alert_news": "Rotork (LSE:ROR) Stock Could Be 20% Overvalued As Takeover Clearance Lands",
       "returns": {
-        "1M": 7.12,
-        "3M": -12.57,
-        "YTD": 16.16,
-        "1Y": 20.29
+        "1M": 10.89,
+        "3M": -11.93,
+        "YTD": 16.43,
+        "1Y": 20.85
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 23.1,
+        "forwardPe": 23.2,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 587.84,
-      "price_eur": 548.5732,
+      "price_eur": 549.8663,
       "day_chg": 0.41,
       "beta": 0.13,
       "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+      "alert_news": "Warren Buffett's Successor Greg Abel Is Holding Coca-Cola and Kraft Heinz. Here's a Consumer Stock That Could Be an Even Better Buy in 2027.",
       "returns": {
         "1M": 1.84,
         "3M": 16.29,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 292.91,
-      "price_eur": 273.344,
+      "price_eur": 273.9884,
       "day_chg": 1.21,
       "beta": 1.24,
       "volatility": 35.0,
       "earnings_days": null,
-      "alert_news": "Michael Burry is buying a chip supplier to Google",
+      "alert_news": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
       "returns": {
         "1M": 5.05,
         "3M": -14.77,
@@ -152,12 +152,12 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 257.76,
-      "price_eur": 240.542,
+      "price_eur": 241.109,
       "day_chg": 0.62,
       "beta": -0.01,
       "volatility": 21.6,
-      "earnings_days": null,
-      "alert_news": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
+      "earnings_days": 28,
+      "alert_news": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
       "returns": {
         "1M": -6.76,
         "3M": -4.49,
@@ -196,12 +196,12 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 83.95,
-      "price_eur": 78.3423,
+      "price_eur": 78.5269,
       "day_chg": 0.5,
       "beta": 0.13,
       "volatility": 21.48,
-      "earnings_days": null,
-      "alert_news": "NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout",
+      "earnings_days": 29,
+      "alert_news": "The Zacks Analyst Blog Highlights NextEra, Union Pacific, Lockheed Martin, Smith-Midland and Solesence",
       "returns": {
         "1M": -0.02,
         "3M": 11.16,
@@ -242,12 +242,12 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 141.83,
-      "price_eur": 132.356,
+      "price_eur": 132.668,
       "day_chg": 0.72,
       "beta": 2.51,
       "volatility": 55.13,
       "earnings_days": null,
-      "alert_news": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+      "alert_news": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027?",
       "returns": {
         "1M": -8.57,
         "3M": -36.88,
@@ -294,12 +294,12 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 56.44,
-      "price_eur": 52.6699,
+      "price_eur": 52.794,
       "day_chg": -1.66,
       "beta": 3.18,
       "volatility": 93.31,
       "earnings_days": null,
-      "alert_news": "Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+      "alert_news": "RKLB Stock Heads For December Win — Rocket Lab Seals 2026 With Record 26 Electron Launches, Retail Says ‘Insane Cheap’",
       "returns": {
         "1M": 22.75,
         "3M": -23.68,
@@ -336,7 +336,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 15.0,
-      "price_eur": 17.9413,
+      "price_eur": 17.9289,
       "day_chg": 0.37,
       "beta": 1.27,
       "volatility": 39.74,
@@ -624,6 +624,20 @@
         "NVDA": 132.356,
         "RKLB": 52.6699,
         "RR.L": 17.9413
+      },
+      "sp500": 7430.93017578125
+    },
+    {
+      "date": "2026-12-28",
+      "prices_eur": {
+        "ABBN.SW": 76.0554,
+        "BRK.B": 549.8663,
+        "GOOGL": 273.9884,
+        "JNJ": 241.109,
+        "NEE": 78.5269,
+        "NVDA": 132.668,
+        "RKLB": 52.794,
+        "RR.L": 17.9289
       },
       "sp500": 7430.93017578125
     }
