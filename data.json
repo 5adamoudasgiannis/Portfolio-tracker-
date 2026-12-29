@@ -1,33 +1,33 @@
 {
-  "updated_at": "28/12 10:23 UTC",
+  "updated_at": "29/12 00:15 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06906,
-    "GBP": 0.83664,
-    "CHF": 0.9238
+    "USD": 1.06769,
+    "GBP": 0.83539,
+    "CHF": 0.92249
   },
   "sp500": {
-    "1M": 3.19,
-    "3M": -4.04,
-    "YTD": 8.35,
-    "1Y": 7.23
+    "1M": 3.29,
+    "3M": -3.45,
+    "YTD": 8.17,
+    "1Y": 7.43
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.26,
-      "price_eur": 76.0554,
-      "day_chg": 0.23,
+      "price": 70.1,
+      "price_eur": 75.99,
+      "day_chg": 1.27,
       "beta": 1.05,
-      "volatility": 31.57,
-      "earnings_days": 30,
-      "alert_news": "Rotork (LSE:ROR) Stock Could Be 20% Overvalued As Takeover Clearance Lands",
+      "volatility": 31.63,
+      "earnings_days": 29,
+      "alert_news": "What ABB (SWX:ABBN) Bulls Got Right",
       "returns": {
-        "1M": 10.89,
-        "3M": -11.93,
-        "YTD": 16.43,
-        "1Y": 20.85
+        "1M": 7.12,
+        "3M": -12.57,
+        "YTD": 16.16,
+        "1Y": 20.57
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 587.84,
-      "price_eur": 549.8663,
-      "day_chg": 0.41,
+      "price": 589.19,
+      "price_eur": 551.8362,
+      "day_chg": 0.23,
       "beta": 0.13,
       "volatility": 15.16,
       "earnings_days": null,
-      "alert_news": "Warren Buffett's Successor Greg Abel Is Holding Coca-Cola and Kraft Heinz. Here's a Consumer Stock That Could Be an Even Better Buy in 2027.",
+      "alert_news": "Would Warren Buffett Buy Nvidia Right Now?",
       "returns": {
-        "1M": 1.84,
-        "3M": 16.29,
-        "YTD": 18.31,
-        "1Y": 17.97
+        "1M": 1.7,
+        "3M": 17.11,
+        "YTD": 18.59,
+        "1Y": 17.59
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 292.91,
-      "price_eur": 273.9884,
-      "day_chg": 1.21,
+      "price": 290.16,
+      "price_eur": 271.7643,
+      "day_chg": -0.94,
       "beta": 1.24,
-      "volatility": 35.0,
+      "volatility": 35.01,
       "earnings_days": null,
-      "alert_news": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+      "alert_news": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
       "returns": {
-        "1M": 5.05,
-        "3M": -14.77,
-        "YTD": -6.8,
-        "1Y": -6.32
+        "1M": 6.33,
+        "3M": -15.28,
+        "YTD": -7.68,
+        "1Y": -7.21
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.9,
-        "psgRatio": 0.51,
+        "forwardPe": 18.8,
+        "psgRatio": 0.5,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 257.76,
-      "price_eur": 241.109,
-      "day_chg": 0.62,
+      "price": 259.13,
+      "price_eur": 242.7015,
+      "day_chg": 0.53,
       "beta": -0.01,
       "volatility": 21.6,
-      "earnings_days": 28,
-      "alert_news": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+      "earnings_days": 27,
+      "alert_news": "You Could Have Seen Halozyme Stock's Run Coming",
       "returns": {
-        "1M": -6.76,
-        "3M": -4.49,
-        "YTD": 26.94,
-        "1Y": 26.77
+        "1M": -5.41,
+        "3M": -4.24,
+        "YTD": 27.62,
+        "1Y": 27.49
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,8 +177,8 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.82,
-        "forwardPe": 22.9,
-        "psgRatio": 1.03,
+        "forwardPe": 23.0,
+        "psgRatio": 1.04,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 83.95,
-      "price_eur": 78.5269,
-      "day_chg": 0.5,
+      "price": 84.14,
+      "price_eur": 78.8056,
+      "day_chg": 0.23,
       "beta": 0.13,
       "volatility": 21.48,
-      "earnings_days": 29,
-      "alert_news": "The Zacks Analyst Blog Highlights NextEra, Union Pacific, Lockheed Martin, Smith-Midland and Solesence",
+      "earnings_days": 28,
+      "alert_news": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
       "returns": {
-        "1M": -0.02,
-        "3M": 11.16,
-        "YTD": 6.77,
-        "1Y": 7.46
+        "1M": -0.76,
+        "3M": 12.28,
+        "YTD": 7.02,
+        "1Y": 7.9
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -221,7 +221,7 @@
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 19.2,
+        "forwardPe": 19.3,
         "psgRatio": 0.57,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 141.83,
-      "price_eur": 132.668,
-      "day_chg": 0.72,
+      "price": 141.85,
+      "price_eur": 132.8569,
+      "day_chg": 0.01,
       "beta": 2.51,
-      "volatility": 55.13,
+      "volatility": 55.12,
       "earnings_days": null,
-      "alert_news": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027?",
+      "alert_news": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
       "returns": {
-        "1M": -8.57,
-        "3M": -36.88,
-        "YTD": -24.6,
-        "1Y": -25.27
+        "1M": -4.84,
+        "3M": -37.92,
+        "YTD": -24.59,
+        "1Y": -24.34
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 56.44,
-      "price_eur": 52.794,
-      "day_chg": -1.66,
+      "price": 54.21,
+      "price_eur": 50.7685,
+      "day_chg": -3.96,
       "beta": 3.18,
-      "volatility": 93.31,
+      "volatility": 93.39,
       "earnings_days": null,
-      "alert_news": "RKLB Stock Heads For December Win — Rocket Lab Seals 2026 With Record 26 Electron Launches, Retail Says ‘Insane Cheap’",
+      "alert_news": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
       "returns": {
-        "1M": 22.75,
-        "3M": -23.68,
-        "YTD": -25.73,
-        "1Y": -20.11
+        "1M": 15.28,
+        "3M": -24.91,
+        "YTD": -28.67,
+        "1Y": -22.7
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 788.5,
-        "psgRatio": 1.13,
+        "forwardPe": 757.3,
+        "psgRatio": 1.09,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -336,7 +336,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 15.0,
-      "price_eur": 17.9289,
+      "price_eur": 17.9557,
       "day_chg": 0.37,
       "beta": 1.27,
       "volatility": 39.74,
@@ -640,6 +640,20 @@
         "RR.L": 17.9289
       },
       "sp500": 7430.93017578125
+    },
+    {
+      "date": "2026-12-29",
+      "prices_eur": {
+        "ABBN.SW": 75.99,
+        "BRK.B": 551.8362,
+        "GOOGL": 271.7643,
+        "JNJ": 242.7015,
+        "NEE": 78.8056,
+        "NVDA": 132.8569,
+        "RKLB": 50.7685,
+        "RR.L": 17.9557
+      },
+      "sp500": 7418.97021484375
     }
   ]
 }
