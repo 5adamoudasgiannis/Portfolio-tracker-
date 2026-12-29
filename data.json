@@ -1,33 +1,33 @@
 {
-  "updated_at": "29/12 00:15 UTC",
+  "updated_at": "29/12 17:27 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06769,
-    "GBP": 0.83539,
-    "CHF": 0.92249
+    "USD": 1.06417,
+    "GBP": 0.83497,
+    "CHF": 0.92304
   },
   "sp500": {
-    "1M": 3.29,
-    "3M": -3.45,
-    "YTD": 8.17,
-    "1Y": 7.43
+    "1M": 1.3,
+    "3M": -3.63,
+    "YTD": 7.78,
+    "1Y": 7.19
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.1,
-      "price_eur": 75.99,
-      "day_chg": 1.27,
+      "price": 70.76,
+      "price_eur": 76.6597,
+      "day_chg": 0.6,
       "beta": 1.05,
-      "volatility": 31.63,
+      "volatility": 31.51,
       "earnings_days": 29,
       "alert_news": "What ABB (SWX:ABBN) Bulls Got Right",
       "returns": {
-        "1M": 7.12,
-        "3M": -12.57,
-        "YTD": 16.16,
-        "1Y": 20.57
+        "1M": 8.46,
+        "3M": -12.4,
+        "YTD": 17.26,
+        "1Y": 21.25
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 23.2,
+        "forwardPe": 23.3,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 589.19,
-      "price_eur": 551.8362,
-      "day_chg": 0.23,
+      "price": 588.57,
+      "price_eur": 553.0789,
+      "day_chg": -0.11,
       "beta": 0.13,
-      "volatility": 15.16,
+      "volatility": 15.13,
       "earnings_days": null,
-      "alert_news": "Would Warren Buffett Buy Nvidia Right Now?",
+      "alert_news": "Warren Buffett’s Favorite Consumer Stock Has 64 Straight Dividend Raises and Is Up 34% This Year. Here’s What a $10,000 Investment Could Generate in Passive Income Next Year.",
       "returns": {
-        "1M": 1.7,
-        "3M": 17.11,
-        "YTD": 18.59,
-        "1Y": 17.59
+        "1M": 1.34,
+        "3M": 17.16,
+        "YTD": 18.46,
+        "1Y": 16.85
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 290.16,
-      "price_eur": 271.7643,
-      "day_chg": -0.94,
+      "price": 286.96,
+      "price_eur": 269.6604,
+      "day_chg": -1.1,
       "beta": 1.24,
-      "volatility": 35.01,
+      "volatility": 34.96,
       "earnings_days": null,
-      "alert_news": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+      "alert_news": "Wall St slips as AI jitters, rising yields curb risk appetite",
       "returns": {
-        "1M": 6.33,
-        "3M": -15.28,
-        "YTD": -7.68,
-        "1Y": -7.21
+        "1M": 4.45,
+        "3M": -15.76,
+        "YTD": -8.7,
+        "1Y": -8.32
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,7 +133,7 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.8,
+        "forwardPe": 18.6,
         "psgRatio": 0.5,
         "cashRunway": null
       },
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 259.13,
-      "price_eur": 242.7015,
-      "day_chg": 0.53,
+      "price": 258.68,
+      "price_eur": 243.0815,
+      "day_chg": -0.17,
       "beta": -0.01,
-      "volatility": 21.6,
+      "volatility": 21.56,
       "earnings_days": 27,
-      "alert_news": "You Could Have Seen Halozyme Stock's Run Coming",
+      "alert_news": "J&J moves forward with $5.5B talc cancer settlement",
       "returns": {
-        "1M": -5.41,
-        "3M": -4.24,
-        "YTD": 27.62,
-        "1Y": 27.49
+        "1M": -6.11,
+        "3M": -2.84,
+        "YTD": 27.39,
+        "1Y": 27.66
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 84.14,
-      "price_eur": 78.8056,
-      "day_chg": 0.23,
+      "price": 83.79,
+      "price_eur": 78.7421,
+      "day_chg": -0.41,
       "beta": 0.13,
-      "volatility": 21.48,
+      "volatility": 21.44,
       "earnings_days": 28,
-      "alert_news": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
+      "alert_news": "Dominion Energy Stock Is Now A Growth Bet",
       "returns": {
-        "1M": -0.76,
-        "3M": 12.28,
-        "YTD": 7.02,
-        "1Y": 7.9
+        "1M": -1.36,
+        "3M": 11.23,
+        "YTD": 6.58,
+        "1Y": 7.11
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -221,7 +221,7 @@
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 19.3,
+        "forwardPe": 19.2,
         "psgRatio": 0.57,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 141.85,
-      "price_eur": 132.8569,
-      "day_chg": 0.01,
+      "price": 140.37,
+      "price_eur": 131.9009,
+      "day_chg": -1.05,
       "beta": 2.51,
-      "volatility": 55.12,
+      "volatility": 55.02,
       "earnings_days": null,
-      "alert_news": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+      "alert_news": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
       "returns": {
-        "1M": -4.84,
-        "3M": -37.92,
-        "YTD": -24.59,
-        "1Y": -24.34
+        "1M": -6.58,
+        "3M": -38.12,
+        "YTD": -25.38,
+        "1Y": -24.86
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -267,7 +267,7 @@
         "currentRatio": 4.59,
         "interestCov": 503.4,
         "dilution": -1.21,
-        "forwardPe": 8.5,
+        "forwardPe": 8.4,
         "psgRatio": 0.14,
         "cashRunway": null
       },
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 54.21,
-      "price_eur": 50.7685,
-      "day_chg": -3.96,
+      "price": 54.84,
+      "price_eur": 51.5331,
+      "day_chg": 1.17,
       "beta": 3.18,
-      "volatility": 93.39,
+      "volatility": 93.21,
       "earnings_days": null,
-      "alert_news": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
+      "alert_news": "Rocket Lab's Real Risk Is The Price You Pay",
       "returns": {
-        "1M": 15.28,
-        "3M": -24.91,
-        "YTD": -28.67,
-        "1Y": -22.7
+        "1M": 7.78,
+        "3M": -21.32,
+        "YTD": -27.83,
+        "1Y": -22.16
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 757.3,
-        "psgRatio": 1.09,
+        "forwardPe": 766.1,
+        "psgRatio": 1.1,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 15.0,
-      "price_eur": 17.9557,
-      "day_chg": 0.37,
+      "price": 15.02,
+      "price_eur": 17.9911,
+      "day_chg": 0.15,
       "beta": 1.27,
-      "volatility": 39.74,
+      "volatility": 39.72,
       "earnings_days": null,
       "alert_news": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
       "returns": {
-        "1M": 19.88,
-        "3M": 1.74,
-        "YTD": 25.32,
-        "1Y": 30.45
+        "1M": 16.05,
+        "3M": 1.42,
+        "YTD": 25.51,
+        "1Y": 25.51
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -644,16 +644,16 @@
     {
       "date": "2026-12-29",
       "prices_eur": {
-        "ABBN.SW": 75.99,
-        "BRK.B": 551.8362,
-        "GOOGL": 271.7643,
-        "JNJ": 242.7015,
-        "NEE": 78.8056,
-        "NVDA": 132.8569,
-        "RKLB": 50.7685,
-        "RR.L": 17.9557
+        "ABBN.SW": 76.6597,
+        "BRK.B": 553.0789,
+        "GOOGL": 269.6604,
+        "JNJ": 243.0815,
+        "NEE": 78.7421,
+        "NVDA": 131.9009,
+        "RKLB": 51.5331,
+        "RR.L": 17.9911
       },
-      "sp500": 7418.97021484375
+      "sp500": 7392.22998046875
     }
   ]
 }
