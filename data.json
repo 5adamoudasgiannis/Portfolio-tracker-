@@ -1,33 +1,33 @@
 {
-  "updated_at": "29/12 17:27 UTC",
+  "updated_at": "30/12 02:00 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06417,
-    "GBP": 0.83497,
-    "CHF": 0.92304
+    "USD": 1.06281,
+    "GBP": 0.83489,
+    "CHF": 0.92174
   },
   "sp500": {
-    "1M": 1.3,
-    "3M": -3.63,
-    "YTD": 7.78,
-    "1Y": 7.19
+    "1M": 1.31,
+    "3M": -3.62,
+    "YTD": 7.8,
+    "1Y": 7.21
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.76,
-      "price_eur": 76.6597,
-      "day_chg": 0.6,
+      "price": 70.34,
+      "price_eur": 76.3122,
+      "day_chg": 0.34,
       "beta": 1.05,
-      "volatility": 31.51,
-      "earnings_days": 29,
+      "volatility": 31.57,
+      "earnings_days": 28,
       "alert_news": "What ABB (SWX:ABBN) Bulls Got Right",
       "returns": {
-        "1M": 8.46,
-        "3M": -12.4,
-        "YTD": 17.26,
-        "1Y": 21.25
+        "1M": 11.02,
+        "3M": -11.83,
+        "YTD": 16.56,
+        "1Y": 20.98
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 588.57,
-      "price_eur": 553.0789,
-      "day_chg": -0.11,
+      "price": 589.19,
+      "price_eur": 554.37,
+      "day_chg": 0.23,
       "beta": 0.13,
-      "volatility": 15.13,
+      "volatility": 15.18,
       "earnings_days": null,
-      "alert_news": "Warren Buffett’s Favorite Consumer Stock Has 64 Straight Dividend Raises and Is Up 34% This Year. Here’s What a $10,000 Investment Could Generate in Passive Income Next Year.",
+      "alert_news": "Berkshire’s BNSF Could Add “Almost $600 Million a Year” Without a Single New Customer, per Kyle Grieve",
       "returns": {
-        "1M": 1.34,
-        "3M": 17.16,
-        "YTD": 18.46,
-        "1Y": 16.85
+        "1M": 1.7,
+        "3M": 17.11,
+        "YTD": 18.59,
+        "1Y": 16.97
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -86,7 +86,7 @@
         "currentRatio": null,
         "interestCov": 19.1,
         "dilution": -0.01,
-        "forwardPe": 25.8,
+        "forwardPe": 25.9,
         "psgRatio": null,
         "cashRunway": null
       },
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 286.96,
-      "price_eur": 269.6604,
-      "day_chg": -1.1,
+      "price": 290.16,
+      "price_eur": 273.0121,
+      "day_chg": -0.94,
       "beta": 1.24,
-      "volatility": 34.96,
+      "volatility": 35.08,
       "earnings_days": null,
-      "alert_news": "Wall St slips as AI jitters, rising yields curb risk appetite",
+      "alert_news": "Asia shares stumble, dollar steady ahead of Fed minutes",
       "returns": {
-        "1M": 4.45,
-        "3M": -15.76,
-        "YTD": -8.7,
-        "1Y": -8.32
+        "1M": 6.33,
+        "3M": -15.28,
+        "YTD": -7.68,
+        "1Y": -7.3
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.6,
-        "psgRatio": 0.5,
+        "forwardPe": 18.5,
+        "psgRatio": 0.49,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 258.68,
-      "price_eur": 243.0815,
-      "day_chg": -0.17,
+      "price": 259.13,
+      "price_eur": 243.8159,
+      "day_chg": 0.53,
       "beta": -0.01,
-      "volatility": 21.56,
-      "earnings_days": 27,
-      "alert_news": "J&J moves forward with $5.5B talc cancer settlement",
+      "volatility": 21.64,
+      "earnings_days": 26,
+      "alert_news": "Own Cooper Companies? You Own A Contact Lens Business",
       "returns": {
-        "1M": -6.11,
-        "3M": -2.84,
-        "YTD": 27.39,
-        "1Y": 27.66
+        "1M": -5.41,
+        "3M": -4.24,
+        "YTD": 27.62,
+        "1Y": 27.89
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,7 +177,7 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.82,
-        "forwardPe": 23.0,
+        "forwardPe": 23.1,
         "psgRatio": 1.04,
         "cashRunway": null
       },
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 83.79,
-      "price_eur": 78.7421,
-      "day_chg": -0.41,
+      "price": 84.14,
+      "price_eur": 79.1675,
+      "day_chg": 0.23,
       "beta": 0.13,
-      "volatility": 21.44,
-      "earnings_days": 28,
+      "volatility": 21.52,
+      "earnings_days": 27,
       "alert_news": "Dominion Energy Stock Is Now A Growth Bet",
       "returns": {
-        "1M": -1.36,
-        "3M": 11.23,
-        "YTD": 6.58,
-        "1Y": 7.11
+        "1M": -0.76,
+        "3M": 12.28,
+        "YTD": 7.02,
+        "1Y": 7.55
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -221,7 +221,7 @@
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
-        "forwardPe": 19.2,
+        "forwardPe": 19.3,
         "psgRatio": 0.57,
         "cashRunway": null
       },
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 140.37,
-      "price_eur": 131.9009,
-      "day_chg": -1.05,
+      "price": 141.85,
+      "price_eur": 133.4669,
+      "day_chg": 0.01,
       "beta": 2.51,
-      "volatility": 55.02,
+      "volatility": 55.23,
       "earnings_days": null,
-      "alert_news": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
+      "alert_news": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
       "returns": {
-        "1M": -6.58,
-        "3M": -38.12,
-        "YTD": -25.38,
-        "1Y": -24.86
+        "1M": -4.84,
+        "3M": -37.92,
+        "YTD": -24.59,
+        "1Y": -24.06
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 54.84,
-      "price_eur": 51.5331,
-      "day_chg": 1.17,
+      "price": 54.21,
+      "price_eur": 51.0016,
+      "day_chg": -3.96,
       "beta": 3.18,
-      "volatility": 93.21,
+      "volatility": 93.58,
       "earnings_days": null,
-      "alert_news": "Rocket Lab's Real Risk Is The Price You Pay",
+      "alert_news": "Rocket Lab wraps record year with a massive test ahead",
       "returns": {
-        "1M": 7.78,
-        "3M": -21.32,
-        "YTD": -27.83,
-        "1Y": -22.16
+        "1M": 15.28,
+        "3M": -24.91,
+        "YTD": -28.67,
+        "1Y": -23.06
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,8 +319,8 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 766.1,
-        "psgRatio": 1.1,
+        "forwardPe": 749.8,
+        "psgRatio": 1.08,
         "cashRunway": 169.8
       },
       "fundamentals_meta": {
@@ -336,7 +336,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 15.02,
-      "price_eur": 17.9911,
+      "price_eur": 17.9928,
       "day_chg": 0.15,
       "beta": 1.27,
       "volatility": 39.72,
@@ -654,6 +654,20 @@
         "RR.L": 17.9911
       },
       "sp500": 7392.22998046875
+    },
+    {
+      "date": "2026-12-30",
+      "prices_eur": {
+        "ABBN.SW": 76.3122,
+        "BRK.B": 554.37,
+        "GOOGL": 273.0121,
+        "JNJ": 243.8159,
+        "NEE": 79.1675,
+        "NVDA": 133.4669,
+        "RKLB": 51.0016,
+        "RR.L": 17.9928
+      },
+      "sp500": 7393.39990234375
     }
   ]
 }
