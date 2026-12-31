@@ -1,10 +1,10 @@
 {
-  "updated_at": "30/12 21:07 UTC",
+  "updated_at": "31/12 01:49 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.06011,
-    "GBP": 0.8345,
-    "CHF": 0.9209
+    "USD": 1.05988,
+    "GBP": 0.83463,
+    "CHF": 0.92116
   },
   "sp500": {
     "1M": -0.18,
@@ -16,18 +16,18 @@
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
-      "price": 70.52,
-      "price_eur": 76.5773,
-      "day_chg": -0.34,
+      "price": 70.76,
+      "price_eur": 76.8162,
+      "day_chg": 0.6,
       "beta": 1.05,
-      "volatility": 31.51,
-      "earnings_days": 28,
+      "volatility": 31.57,
+      "earnings_days": 27,
       "alert_news": "Is ABB (ABBNY) Outperforming Other Industrial Products Stocks This Year?",
       "returns": {
-        "1M": 7.27,
-        "3M": -11.21,
-        "YTD": 16.86,
-        "1Y": 16.86
+        "1M": 8.46,
+        "3M": -12.4,
+        "YTD": 17.26,
+        "1Y": 21.25
       },
       "fundamentals": {
         "revGrowth": 8.62,
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 590.96,
-      "price_eur": 557.4516,
-      "day_chg": 0.01,
+      "price": 590.88,
+      "price_eur": 557.4971,
+      "day_chg": 0.29,
       "beta": 0.13,
-      "volatility": 15.15,
+      "volatility": 15.18,
       "earnings_days": null,
       "alert_news": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
       "returns": {
-        "1M": 2.93,
-        "3M": 18.68,
-        "YTD": 18.94,
-        "1Y": 17.57
+        "1M": 1.74,
+        "3M": 17.62,
+        "YTD": 18.93,
+        "1Y": 17.55
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 282.05,
-      "price_eur": 266.0573,
-      "day_chg": -1.23,
-      "beta": 1.25,
-      "volatility": 35.07,
+      "price": 285.55,
+      "price_eur": 269.4173,
+      "day_chg": -1.59,
+      "beta": 1.24,
+      "volatility": 35.11,
       "earnings_days": null,
-      "alert_news": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+      "alert_news": "Nvidia-linked stock hits 52-week high despite declining revenue",
       "returns": {
-        "1M": -4.37,
-        "3M": -17.96,
-        "YTD": -10.26,
-        "1Y": -9.64
+        "1M": 3.93,
+        "3M": -16.18,
+        "YTD": -9.15,
+        "1Y": -8.52
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 257.93,
-      "price_eur": 243.3049,
-      "day_chg": -0.72,
+      "price": 259.8,
+      "price_eur": 245.1221,
+      "day_chg": 0.26,
       "beta": -0.01,
-      "volatility": 21.61,
-      "earnings_days": 26,
-      "alert_news": "J&J Will Start Paying $3 Billion in Talc Claims in Early 2027",
+      "volatility": 21.64,
+      "earnings_days": 25,
+      "alert_news": "J&J's costly baby powder battle reaches a major turning point",
       "returns": {
-        "1M": -4.81,
-        "3M": -2.09,
-        "YTD": 27.02,
-        "1Y": 27.27
+        "1M": -5.7,
+        "3M": -2.42,
+        "YTD": 27.95,
+        "1Y": 28.19
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 83.07,
-      "price_eur": 78.3598,
-      "day_chg": -1.28,
+      "price": 84.15,
+      "price_eur": 79.3958,
+      "day_chg": 0.01,
       "beta": 0.13,
       "volatility": 21.52,
-      "earnings_days": 27,
+      "earnings_days": 26,
       "alert_news": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off",
       "returns": {
-        "1M": -2.27,
-        "3M": 10.48,
-        "YTD": 5.65,
-        "1Y": 6.51
+        "1M": -0.94,
+        "3M": 11.7,
+        "YTD": 7.03,
+        "1Y": 7.89
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 136.67,
-      "price_eur": 128.9206,
-      "day_chg": -2.46,
-      "beta": 2.52,
-      "volatility": 55.18,
+      "price": 140.11,
+      "price_eur": 132.1942,
+      "day_chg": -1.23,
+      "beta": 2.51,
+      "volatility": 55.24,
       "earnings_days": null,
-      "alert_news": "In a record year for inflows, who were 2026's biggest ETF winners?",
+      "alert_news": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
       "returns": {
-        "1M": -10.27,
-        "3M": -40.06,
-        "YTD": -27.35,
-        "1Y": -26.43
+        "1M": -6.75,
+        "3M": -38.24,
+        "YTD": -25.52,
+        "1Y": -24.58
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 53.46,
-      "price_eur": 50.4287,
-      "day_chg": -0.39,
+      "price": 53.67,
+      "price_eur": 50.6378,
+      "day_chg": -0.99,
       "beta": 3.18,
-      "volatility": 93.39,
+      "volatility": 93.58,
       "earnings_days": null,
       "alert_news": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
       "returns": {
-        "1M": -1.49,
-        "3M": -23.28,
-        "YTD": -29.65,
-        "1Y": -23.37
+        "1M": 5.48,
+        "3M": -23.0,
+        "YTD": -29.37,
+        "1Y": -23.06
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.97,
-      "price_eur": 17.9341,
-      "day_chg": -0.37,
+      "price": 15.02,
+      "price_eur": 17.9984,
+      "day_chg": 0.15,
       "beta": 1.27,
-      "volatility": 39.7,
+      "volatility": 39.78,
       "earnings_days": null,
       "alert_news": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
       "returns": {
-        "1M": 14.24,
-        "3M": 2.39,
-        "YTD": 25.04,
-        "1Y": 21.54
+        "1M": 16.05,
+        "3M": 1.42,
+        "YTD": 25.51,
+        "1Y": 25.51
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -666,6 +666,20 @@
         "NVDA": 128.9206,
         "RKLB": 50.4287,
         "RR.L": 17.9341
+      },
+      "sp500": 7331.43994140625
+    },
+    {
+      "date": "2026-12-31",
+      "prices_eur": {
+        "ABBN.SW": 76.8162,
+        "BRK.B": 557.4971,
+        "GOOGL": 269.4173,
+        "JNJ": 245.1221,
+        "NEE": 79.3958,
+        "NVDA": 132.1942,
+        "RKLB": 50.6378,
+        "RR.L": 17.9984
       },
       "sp500": 7331.43994140625
     }
