@@ -1,27 +1,27 @@
 {
-  "updated_at": "31/12 17:25 UTC",
+  "updated_at": "01/01 01:58 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.05552,
-    "GBP": 0.83187,
-    "CHF": 0.92185
+    "USD": 1.05971,
+    "GBP": 0.83151,
+    "CHF": 0.9207
   },
   "sp500": {
-    "1M": -2.22,
-    "3M": -5.56,
-    "YTD": 5.56,
-    "1Y": 5.56
+    "1M": -1.87,
+    "3M": -5.23,
+    "YTD": 5.94,
+    "1Y": 5.94
   },
   "stocks": {
     "ABBN.SW": {
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 70.52,
-      "price_eur": 76.4983,
+      "price_eur": 76.5939,
       "day_chg": -0.34,
       "beta": 1.05,
       "volatility": 31.51,
-      "earnings_days": 27,
+      "earnings_days": 26,
       "alert_news": "Is ABB (ABBNY) Outperforming Other Industrial Products Stocks This Year?",
       "returns": {
         "1M": 7.27,
@@ -42,7 +42,7 @@
         "currentRatio": 1.43,
         "interestCov": 29.7,
         "dilution": -0.71,
-        "forwardPe": 23.3,
+        "forwardPe": 23.5,
         "psgRatio": 0.4,
         "cashRunway": null
       },
@@ -60,18 +60,18 @@
     "BRK.B": {
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
-      "price": 585.64,
-      "price_eur": 554.8308,
-      "day_chg": -0.97,
+      "price": 591.36,
+      "price_eur": 558.0394,
+      "day_chg": 0.08,
       "beta": 0.13,
-      "volatility": 15.15,
+      "volatility": 15.13,
       "earnings_days": null,
-      "alert_news": "Retiring Early? Leaving Too Soon Can Cost $30,000",
+      "alert_news": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
       "returns": {
-        "1M": 2.08,
-        "3M": 17.01,
-        "YTD": 17.87,
-        "1Y": 17.87
+        "1M": 3.0,
+        "3M": 18.76,
+        "YTD": 19.02,
+        "1Y": 19.02
       },
       "fundamentals": {
         "revGrowth": 0.0,
@@ -107,18 +107,18 @@
     "GOOGL": {
       "name": "Alphabet Inc.",
       "currency": "USD",
-      "price": 278.91,
-      "price_eur": 264.2394,
-      "day_chg": -1.11,
+      "price": 282.05,
+      "price_eur": 266.1577,
+      "day_chg": -1.23,
       "beta": 1.24,
-      "volatility": 35.01,
+      "volatility": 35.13,
       "earnings_days": null,
       "alert_news": "A hacker stole Gemini AI code from Google. What comes next?",
       "returns": {
-        "1M": -6.95,
-        "3M": -17.48,
-        "YTD": -11.26,
-        "1Y": -11.26
+        "1M": -4.37,
+        "3M": -17.96,
+        "YTD": -10.26,
+        "1Y": -10.26
       },
       "fundamentals": {
         "revGrowth": 15.09,
@@ -133,8 +133,8 @@
         "currentRatio": 2.79,
         "interestCov": 51.0,
         "dilution": 1.35,
-        "forwardPe": 18.0,
-        "psgRatio": 0.48,
+        "forwardPe": 18.2,
+        "psgRatio": 0.49,
         "cashRunway": null
       },
       "fundamentals_meta": {
@@ -151,18 +151,18 @@
     "JNJ": {
       "name": "Johnson & Johnson",
       "currency": "USD",
-      "price": 256.73,
-      "price_eur": 243.2252,
-      "day_chg": -0.47,
-      "beta": -0.0,
-      "volatility": 21.58,
-      "earnings_days": 25,
-      "alert_news": "Jim Cramer: J&J Has a “AAA Balance Sheet, Maybe the Only One.” That Makes a $5.5 Billion Talc Bill Affordable",
+      "price": 257.93,
+      "price_eur": 243.3968,
+      "day_chg": -0.72,
+      "beta": -0.01,
+      "volatility": 21.65,
+      "earnings_days": 24,
+      "alert_news": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
       "returns": {
-        "1M": -3.42,
-        "3M": -0.25,
-        "YTD": 26.43,
-        "1Y": 26.43
+        "1M": -4.81,
+        "3M": -2.09,
+        "YTD": 27.02,
+        "1Y": 27.02
       },
       "fundamentals": {
         "revGrowth": 6.05,
@@ -177,7 +177,7 @@
         "currentRatio": 1.02,
         "interestCov": 25.9,
         "dilution": 0.82,
-        "forwardPe": 22.8,
+        "forwardPe": 22.9,
         "psgRatio": 1.03,
         "cashRunway": null
       },
@@ -195,18 +195,18 @@
     "NEE": {
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
-      "price": 82.12,
-      "price_eur": 77.8053,
-      "day_chg": -1.2,
-      "beta": 0.14,
-      "volatility": 21.51,
-      "earnings_days": 26,
-      "alert_news": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off",
+      "price": 83.12,
+      "price_eur": 78.4366,
+      "day_chg": -1.22,
+      "beta": 0.13,
+      "volatility": 21.54,
+      "earnings_days": 25,
+      "alert_news": "NextEra Energy (NEE) Suffers a Larger Drop Than the General Market: Key Insights",
       "returns": {
-        "1M": -4.21,
-        "3M": 8.35,
-        "YTD": 4.45,
-        "1Y": 4.45
+        "1M": -2.21,
+        "3M": 10.55,
+        "YTD": 5.72,
+        "1Y": 5.72
       },
       "fundamentals": {
         "revGrowth": 10.74,
@@ -217,7 +217,7 @@
         "capex": 10732.0,
         "fcf": 4089.0,
         "capexOcfRatio": 72.4,
-        "netDebtEbitda": 6.73,
+        "netDebtEbitda": 6.66,
         "currentRatio": 0.53,
         "interestCov": 1.8,
         "dilution": 1.3,
@@ -241,18 +241,18 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "currency": "USD",
-      "price": 134.66,
-      "price_eur": 127.5817,
-      "day_chg": -1.47,
+      "price": 136.67,
+      "price_eur": 128.9692,
+      "day_chg": -2.46,
       "beta": 2.51,
-      "volatility": 55.09,
+      "volatility": 55.27,
       "earnings_days": null,
       "alert_news": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
       "returns": {
-        "1M": -13.91,
-        "3M": -41.57,
-        "YTD": -28.41,
-        "1Y": -28.41
+        "1M": -10.27,
+        "3M": -40.06,
+        "YTD": -27.35,
+        "1Y": -27.35
       },
       "fundamentals": {
         "revGrowth": 65.47,
@@ -293,18 +293,18 @@
     "RKLB": {
       "name": "Rocket Lab Corporation",
       "currency": "USD",
-      "price": 51.55,
-      "price_eur": 48.8385,
-      "day_chg": -3.57,
+      "price": 53.46,
+      "price_eur": 50.4478,
+      "day_chg": -0.39,
       "beta": 3.17,
-      "volatility": 93.28,
+      "volatility": 93.15,
       "earnings_days": null,
-      "alert_news": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+      "alert_news": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
       "returns": {
-        "1M": -11.41,
-        "3M": -26.84,
-        "YTD": -32.16,
-        "1Y": -32.16
+        "1M": -1.49,
+        "3M": -23.28,
+        "YTD": -29.65,
+        "1Y": -29.65
       },
       "fundamentals": {
         "revGrowth": 37.96,
@@ -319,7 +319,7 @@
         "currentRatio": 8.55,
         "interestCov": -10.5,
         "dilution": 23.37,
-        "forwardPe": 720.2,
+        "forwardPe": 725.8,
         "psgRatio": 1.04,
         "cashRunway": 169.8
       },
@@ -335,18 +335,18 @@
     "RR.L": {
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
-      "price": 14.78,
-      "price_eur": 17.7672,
-      "day_chg": -1.24,
+      "price": 14.97,
+      "price_eur": 17.9986,
+      "day_chg": -0.37,
       "beta": 1.27,
-      "volatility": 39.72,
+      "volatility": 39.78,
       "earnings_days": null,
       "alert_news": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
       "returns": {
-        "1M": 11.94,
-        "3M": 0.42,
-        "YTD": 23.49,
-        "1Y": 18.77
+        "1M": 14.24,
+        "3M": 2.39,
+        "YTD": 25.04,
+        "1Y": 21.54
       },
       "fundamentals": {
         "revGrowth": 12.15,
@@ -361,7 +361,7 @@
         "currentRatio": 1.24,
         "interestCov": 14.6,
         "dilution": 0.11,
-        "forwardPe": 28.8,
+        "forwardPe": 29.1,
         "psgRatio": 0.43,
         "cashRunway": null
       },
@@ -682,6 +682,20 @@
         "RR.L": 17.7672
       },
       "sp500": 7240.10986328125
+    },
+    {
+      "date": "2027-01-01",
+      "prices_eur": {
+        "ABBN.SW": 76.5939,
+        "BRK.B": 558.0394,
+        "GOOGL": 266.1577,
+        "JNJ": 243.3968,
+        "NEE": 78.4366,
+        "NVDA": 128.9692,
+        "RKLB": 50.4478,
+        "RR.L": 17.9986
+      },
+      "sp500": 7265.60986328125
     }
   ]
 }
