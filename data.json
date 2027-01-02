@@ -1,10 +1,10 @@
 {
-  "updated_at": "01/01 17:38 UTC",
+  "updated_at": "02/01 02:05 UTC",
   "fx": {
     "EUR": 1.0,
-    "USD": 1.05519,
-    "GBP": 0.83152,
-    "CHF": 0.92142
+    "USD": 1.05971,
+    "GBP": 0.83435,
+    "CHF": 0.9207
   },
   "sp500": {
     "1M": -1.87,
@@ -17,11 +17,11 @@
       "name": "ABB LTD N",
       "currency": "CHF",
       "price": 70.52,
-      "price_eur": 76.534,
+      "price_eur": 76.5939,
       "day_chg": -0.34,
       "beta": 1.05,
       "volatility": 31.51,
-      "earnings_days": 26,
+      "earnings_days": 25,
       "alert_news": "Is ABB (ABBNY) Outperforming Other Industrial Products Stocks This Year?",
       "returns": {
         "1M": 7.27,
@@ -61,12 +61,12 @@
       "name": "Berkshire Hathaway Inc. New",
       "currency": "USD",
       "price": 587.01,
-      "price_eur": 556.3074,
+      "price_eur": 553.9346,
       "day_chg": -0.74,
       "beta": 0.13,
       "volatility": 15.12,
       "earnings_days": null,
-      "alert_news": "Pay Cash For A $50,000 Car, Or Borrow?",
+      "alert_news": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
       "returns": {
         "1M": 2.32,
         "3M": 17.28,
@@ -108,12 +108,12 @@
       "name": "Alphabet Inc.",
       "currency": "USD",
       "price": 281.25,
-      "price_eur": 266.5397,
+      "price_eur": 265.4028,
       "day_chg": -0.28,
       "beta": 1.24,
       "volatility": 35.06,
       "earnings_days": null,
-      "alert_news": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
+      "alert_news": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
       "returns": {
         "1M": -6.17,
         "3M": -16.78,
@@ -152,11 +152,11 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "price": 257.09,
-      "price_eur": 243.6433,
+      "price_eur": 242.6041,
       "day_chg": -0.33,
       "beta": -0.01,
       "volatility": 21.62,
-      "earnings_days": 24,
+      "earnings_days": 23,
       "alert_news": "Too Much Merck Can Cost 5 Years Of Spending",
       "returns": {
         "1M": -3.28,
@@ -196,11 +196,11 @@
       "name": "NextEra Energy, Inc.",
       "currency": "USD",
       "price": 82.25,
-      "price_eur": 77.948,
+      "price_eur": 77.6156,
       "day_chg": -1.05,
       "beta": 0.13,
       "volatility": 21.53,
-      "earnings_days": 25,
+      "earnings_days": 24,
       "alert_news": "A 72-Year-Old With $350,000 in Dominion, H&R Block and American Homes 4 Rent Collects $1,169 a Month in Dividends. How Safe Is Each Check?",
       "returns": {
         "1M": -4.06,
@@ -242,7 +242,7 @@
       "name": "NVIDIA Corporation",
       "currency": "USD",
       "price": 134.85,
-      "price_eur": 127.7969,
+      "price_eur": 127.2518,
       "day_chg": -1.33,
       "beta": 2.51,
       "volatility": 55.18,
@@ -294,7 +294,7 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "price": 51.95,
-      "price_eur": 49.2328,
+      "price_eur": 49.0228,
       "day_chg": -2.82,
       "beta": 3.17,
       "volatility": 93.01,
@@ -336,7 +336,7 @@
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
       "currency": "GBP",
       "price": 14.78,
-      "price_eur": 17.7747,
+      "price_eur": 17.7144,
       "day_chg": -1.24,
       "beta": 1.27,
       "volatility": 39.72,
@@ -694,6 +694,20 @@
         "NVDA": 127.7969,
         "RKLB": 49.2328,
         "RR.L": 17.7747
+      },
+      "sp500": 7265.60986328125
+    },
+    {
+      "date": "2027-01-02",
+      "prices_eur": {
+        "ABBN.SW": 76.5939,
+        "BRK.B": 553.9346,
+        "GOOGL": 265.4028,
+        "JNJ": 242.6041,
+        "NEE": 77.6156,
+        "NVDA": 127.2518,
+        "RKLB": 49.0228,
+        "RR.L": 17.7144
       },
       "sp500": 7265.60986328125
     }
